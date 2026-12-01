@@ -1,0 +1,83 @@
+{
+  "eyebrow": {
+    "reason": "Appeal",
+    "form": "Appeal",
+    "track": "តាមដាន Appeal"
+  },
+  "title": {
+    "reason": "ហេតុអ្វី Chatbot នេះត្រូវបានបិទ?",
+    "form": "ដាក់ Appeal",
+    "track": "ស្ថានភាព Appeal",
+    "approved": "Appeal ត្រូវបានអនុម័ត"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected"
+  },
+  "actions": {
+    "submitAppeal": "ដាក់ Appeal",
+    "submitNewAppeal": "ដាក់ Appeal ថ្មី",
+    "resumeChatbot": "បន្តដំណើរការ Chatbot",
+    "sending": "កំពុងផ្ញើ…"
+  },
+  "reason": {
+    "title": "មូលហេតុពី Admin",
+    "recapTitle": "មូលហេតុរបស់ Admin",
+    "disabledOn": "បិទនៅថ្ងៃ",
+    "disabledBy": "បិទដោយ",
+    "guestsSee": "ភ្ញៀវឃើញ",
+    "appealStatus": "ស្ថានភាព Appeal",
+    "noAppealYet": "មិនទាន់បានដាក់ Appeal នៅឡើយ",
+    "previousAppeal": "Appeal មុន៖ {{status}} នៅ {{date}}",
+    "whatNextTitle": "អ្វីដែលនឹងកើតឡើងបន្ទាប់",
+    "whatNext": "សូមដោះស្រាយបញ្ហានៅក្នុង Knowledge Base ឬការកំណត់របស់អ្នក រួចដាក់ Appeal។ Admin នឹងពិនិត្យ ហើយអ្នកនឹងទទួលបានដំណឹងតាមអ៊ីមែល និងក្នុងកម្មវិធី។"
+  },
+  "form": {
+    "label": "សារ Appeal",
+    "placeholder": "សូមពន្យល់ថាហេតុអ្វី Chatbot នេះគួរត្រូវបានបើកវិញ និងអ្វីដែលអ្នកបានកែប្រែ…",
+    "helper": "សូមសរសេរឱ្យច្បាស់លាស់។ Admin ពិនិត្យ Appeal ក្នុងរយៈពេល 2 ថ្ងៃធ្វើការ។",
+    "counter": "{{length}} / {{max}}",
+    "onePending": "Appeal កំពុងរង់ចាំបានច្រើនបំផុត 1 ក្នុងមួយ Chatbot",
+    "errorRequired": "កំហុស៖ ត្រូវបញ្ចូលសារ (ច្រើនបំផុត {{max}} តួអក្សរ)",
+    "errorTooLong": "កំហុស៖ សារវែងពេក (ច្រើនបំផុត {{max}} តួអក្សរ)"
+  },
+  "track": {
+    "submittedTitle": "បានដាក់ Appeal",
+    "submittedText": "Appeal របស់អ្នកសម្រាប់ {{name}} បានទៅដល់ Admin ហើយ។ អ្នកមិនអាចផ្ញើមួយទៀតបានទេ រហូតដល់បណ្ដឹងនេះត្រូវបានពិនិត្យ។",
+    "approvedTitle": "Chatbot របស់អ្នកត្រូវបានស្ដារវិញ",
+    "approvedText": "Admin បានអនុម័ត Appeal របស់អ្នក។ ឥឡូវនេះ {{name}} ស្ថិតក្នុងស្ថានភាព PAUSED — អ្នកអាចគ្រប់គ្រងវាបានវិញ ហើយចុច «បន្តដំណើរការ» នៅពេលអ្នកត្រៀមរួចរាល់។",
+    "rejectionTitle": "មូលហេតុនៃការបដិសេធ",
+    "waitingTitle": "កំពុងរង់ចាំ Admin ពិនិត្យ",
+    "waitingText": "Appeal របស់អ្នកកំពុងរង់ចាំការពិនិត្យ។ ជាធម្មតា Admin ឆ្លើយតបក្នុងរយៈពេល 2 ថ្ងៃធ្វើការ។ អ្នកនឹងទទួលបានដំណឹងតាមអ៊ីមែល និងក្នុងកម្មវិធី នៅពេលមានការសម្រេច។",
+    "appealId": "លេខ Appeal",
+    "submitted": "បានដាក់នៅ",
+    "status": "ស្ថានភាព",
+    "yourMessage": "សារ Appeal របស់អ្នក"
+  },
+  "timeline": {
+    "submitted": "បានដាក់ Appeal",
+    "underReview": "Admin កំពុងពិនិត្យ",
+    "inProgress": "កំពុងដំណើរការ",
+    "reviewed": "Admin បានពិនិត្យ",
+    "decision": "ការសម្រេច",
+    "decisionPending": "Pending",
+    "approved": "ការសម្រេច៖ បានអនុម័ត",
+    "approvedDetail": "ស្ថានភាពបានប្ដូរពី DISABLED → PAUSED",
+    "rejected": "ការសម្រេច៖ បានបដិសេធ",
+    "rejectedDetail": "Chatbot នៅតែ DISABLED"
+  },
+  "submitError": {
+    "appealPending": "Chatbot នេះមាន Appeal មួយកំពុងរង់ចាំការពិនិត្យរួចហើយ។ សូមផ្ទុកទំព័រឡើងវិញ ដើម្បីមើលស្ថានភាពរបស់វា។",
+    "notAllowed": "អាចដាក់ Appeal បានតែចំពោះ Chatbot ដែល Admin បានបិទប៉ុណ្ណោះ។ សូមផ្ទុកទំព័រឡើងវិញ ដើម្បីមើលស្ថានភាពរបស់វា។",
+    "validation": "សូមសរសេរសារមិនឱ្យលើសពី {{max}} តួអក្សរ រួចផ្ញើម្ដងទៀត។",
+    "chatbotNotFound": "Chatbot នេះលែងមានទៀតហើយ។",
+    "sessionEnded": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "network": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ។",
+    "fallback": "យើងមិនអាចផ្ញើ Appeal របស់អ្នកបានទេ។ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ។"
+  },
+  "loadError": {
+    "title": "មិនអាចផ្ទុកស្ថានភាព Appeal បានទេ",
+    "text": "សូមផ្ទុកទំព័រឡើងវិញ ដើម្បីព្យាយាមម្ដងទៀត។ ប្រសិនបើអ្នកបានផ្ញើ Appeal រួចហើយ សូមកុំផ្ញើមួយទៀត។"
+  }
+}

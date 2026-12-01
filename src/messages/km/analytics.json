@@ -1,0 +1,205 @@
+{
+  "title": "Analytics",
+  "tabsLabel": "ផ្នែក Analytics",
+  "tabs": {
+    "overview": "Overview",
+    "answer-quality": "គុណភាពចម្លើយ",
+    "usage": "ការប្រើប្រាស់ និង Quota"
+  },
+  "descriptions": {
+    "bot": "សារ Session និងសកម្មភាពតាម Channel សម្រាប់ Chatbot របស់អ្នក។",
+    "usage": "ការប្រើប្រាស់ និង Quota សម្រាប់គណនីទាំងមូល លើ Chatbot ទាំងអស់របស់អ្នក។"
+  },
+  "channels": {
+    "public-link": "Public Link",
+    "web-widget": "Web Widget",
+    "telegram": "Telegram",
+    "playground": "Playground"
+  },
+  "chatbotStatus": {
+    "DRAFT": "DRAFT",
+    "PENDING": "PENDING",
+    "ACTIVE": "ACTIVE",
+    "PAUSED": "PAUSED",
+    "DISABLED": "DISABLED"
+  },
+  "reportStatus": {
+    "OPEN": "OPEN",
+    "RESOLVED": "RESOLVED",
+    "DISMISSED": "DISMISSED"
+  },
+  "reportStatusOption": {
+    "OPEN": "បើក",
+    "RESOLVED": "បានដោះស្រាយ",
+    "DISMISSED": "បានច្រានចោល"
+  },
+  "reportReason": {
+    "INACCURATE": "INACCURATE",
+    "UNHELPFUL": "UNHELPFUL"
+  },
+  "reportReasonOption": {
+    "INACCURATE": "មិនត្រឹមត្រូវ",
+    "UNHELPFUL": "មិនមានប្រយោជន៍"
+  },
+  "common": {
+    "clearFilters": "សម្អាតតម្រង",
+    "all": "ទាំងអស់",
+    "allChatbots": "Chatbot ទាំងអស់",
+    "noChatbots": "អ្នកមិនទាន់មាន Chatbot នៅឡើយទេ។ សូមបង្កើតមួយ ដើម្បីមើល Analytics របស់វានៅទីនេះ។",
+    "loading": "កំពុងផ្ទុក Analytics...",
+    "loadFailed": "យើងមិនអាចផ្ទុក Analytics របស់អ្នកបានទេ។ សូមព្យាយាមម្ដងទៀត។",
+    "sectionFailed": "យើងមិនអាចផ្ទុកផ្នែកនេះបានទេ។",
+    "unavailable": "មិនមាន",
+    "retry": "ព្យាយាមម្ដងទៀត",
+    "signInAgain": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "signIn": "ចូលគណនី",
+    "close": "បិទ",
+    "chatbot": "Chatbot",
+    "chatbotPrefix": "Chatbot៖",
+    "status": "ស្ថានភាព",
+    "statusPrefix": "ស្ថានភាព៖",
+    "reason": "មូលហេតុ",
+    "reasonPrefix": "មូលហេតុ៖",
+    "page": "ទំព័រ {{page, number}}",
+    "prev": "មុន",
+    "next": "បន្ទាប់",
+    "previousPage": "ទៅទំព័រមុន",
+    "nextPage": "ទៅទំព័របន្ទាប់",
+    "utc": "(UTC)",
+    "noValue": "—"
+  },
+  "filter": {
+    "showingData": "កំពុងបង្ហាញទិន្នន័យសម្រាប់ {{scope}}",
+    "showingReports": "កំពុងបង្ហាញរបាយការណ៍សម្រាប់ {{scope}}",
+    "allScope_other": "Chatbot ទាំង {{count, number}}"
+  },
+  "overview": {
+    "totalMessages": "សារសរុប",
+    "last12Weeks": "12 សប្ដាហ៍ចុងក្រោយ",
+    "answered": "បានឆ្លើយ",
+    "unansweredReplies": "ចម្លើយដែលមិនបានឆ្លើយ",
+    "activeSessions": "Session សកម្ម",
+    "live": "ផ្ទាល់",
+    "liveNow": "កំពុងជជែកឥឡូវនេះ",
+    "sessions": "Session",
+    "guestsThisMonth": "ភ្ញៀវខែនេះ",
+    "knowledgeBase": "Knowledge Base",
+    "indexed": "បាន Index",
+    "documents": "ឯកសារ",
+    "accountStorage": "ទំហំផ្ទុកគណនីដែលបានប្រើ",
+    "indexSize": "ទំហំ Index",
+    "channelBreakdown": "ការបែងចែកតាម Channel",
+    "noComparison": "ថ្មី",
+    "updated": "បានធ្វើបច្ចុប្បន្នភាព {{ago}}",
+    "justNow": "អម្បាញ់មិញ",
+    "ago": {
+      "minutes": "{{count, number}} នាទីមុន",
+      "hours": "{{count, number}} ម៉ោងមុន",
+      "days_other": "{{count, number}} ថ្ងៃមុន"
+    }
+  },
+  "trend": {
+    "title": "និន្នាការសារ",
+    "subtitle": "សារ និង Session · {{period}}",
+    "messages": "សារ",
+    "sessions": "Session",
+    "timeRange": "រយៈពេល",
+    "daily": "ប្រចាំថ្ងៃ",
+    "weekly": "ប្រចាំសប្ដាហ៍",
+    "monthly": "ប្រចាំខែ",
+    "periodDaily": "14 ថ្ងៃចុងក្រោយ",
+    "periodWeekly": "8 សប្ដាហ៍ចុងក្រោយ",
+    "periodMonthly": "6 ខែចុងក្រោយ",
+    "utc": "(UTC)"
+  },
+  "channelBreakdown": {
+    "title": "ការបែងចែកតាម Channel",
+    "subtitle": "សារ និង Session តាម Channel នីមួយៗ · 14 ថ្ងៃចុងក្រោយ",
+    "messagesShare_other": "សារ {{count, number}} · {{percent}}%",
+    "sessions_other": "Session {{count, number}}",
+    "messages": "សារ"
+  },
+  "languages": {
+    "km": "ខ្មែរ",
+    "en": "អង់គ្លេស",
+    "ko": "កូរ៉េ"
+  },
+  "languageBreakdown": {
+    "title": "ការបែងចែកតាមភាសា",
+    "subtitle": "សារភ្ញៀវតាមភាសាដែលបានឆ្លើយ · 14 ថ្ងៃចុងក្រោយ",
+    "messagesShare_one": "{{count, number}} សារ · {{percent}}%",
+    "messagesShare_other": "{{count, number}} សារ · {{percent}}%",
+    "messages": "សារ"
+  },
+  "answerQuality": {
+    "feedbackTitle": "មតិលើចម្លើយ",
+    "feedbackSubtitle": "ការវាយតម្លៃរបស់ភ្ញៀវ · 14 ថ្ងៃចុងក្រោយ",
+    "unansweredTitle": "សំណួរដែលមិនទាន់បានឆ្លើយ",
+    "unansweredSubtitle": "Chatbot បានឆ្លើយថា \"រកមិនឃើញ\"",
+    "questionsCount_other": "សំណួរ {{count, number}}",
+    "timesCount_other": "{{count, number}} ដង",
+    "viewAll": "មើលសំណួរដែលមិនទាន់បានឆ្លើយទាំងអស់",
+    "noUnanswered": "មិនទាន់មានសំណួរដែលមិនបានឆ្លើយនៅឡើយទេ។",
+    "helpfulRate": "អត្រាមានប្រយោជន៍",
+    "helpful": "មានប្រយោជន៍",
+    "notHelpful": "មិនមានប្រយោជន៍",
+    "reportedTitle": "ចម្លើយដែលត្រូវបានរាយការណ៍",
+    "reportedSummary": "របាយការណ៍ពីភ្ញៀវ · បើក {{open, number}}, បានដោះស្រាយ {{resolved, number}}, បានច្រានចោល {{dismissed, number}}",
+    "noReports": "មិនទាន់មានចម្លើយដែលត្រូវបានរាយការណ៍នៅឡើយទេ។",
+    "noMatch": "គ្មានចម្លើយដែលត្រូវបានរាយការណ៍ត្រូវនឹងតម្រងទាំងនេះទេ។",
+    "noComment": "គ្មានមតិ",
+    "columns": {
+      "question": "សំណួរ",
+      "botAnswer": "ចម្លើយរបស់ Chatbot",
+      "comment": "មតិ",
+      "reason": "មូលហេតុ",
+      "channel": "Channel",
+      "date": "កាលបរិច្ឆេទ",
+      "status": "ស្ថានភាព"
+    }
+  },
+  "reportDrawer": {
+    "title": "ចម្លើយដែលត្រូវបានរាយការណ៍",
+    "noComment": "ភ្ញៀវមិនបានដាក់មតិទេ។"
+  },
+  "usage": {
+    "planUsage": "ការប្រើប្រាស់ Plan",
+    "byChatbot": "ការប្រើប្រាស់តាម Chatbot",
+    "byChatbotSubtitle": "ឯកសារ ទំហំផ្ទុក ទំហំ Index និងសារ តាម Chatbot នីមួយៗ",
+    "total": "សរុប",
+    "chatbots": "Chatbot",
+    "storage": "ទំហំផ្ទុក",
+    "botsQuota": "/ Chatbot {{max, number}}",
+    "remaining": "នៅសល់ {{count, number}} ក្នុង Plan របស់អ្នក",
+    "free": "នៅសល់ {{value}}",
+    "columns": {
+      "chatbot": "Chatbot",
+      "documents": "ឯកសារ",
+      "storage": "ទំហំផ្ទុក",
+      "indexSize": "ទំហំ Index",
+      "messages": "សារ"
+    }
+  },
+  "unanswered": {
+    "title": "សំណួរដែលមិនទាន់បានឆ្លើយទាំងអស់",
+    "subtitle": "សំណួរដែល Chatbot របស់អ្នកមិនអាចឆ្លើយពី Knowledge Base បាន",
+    "total": "សរុប {{count}}",
+    "dateRange": "ចន្លោះកាលបរិច្ឆេទ",
+    "datePrefix": "កាលបរិច្ឆេទ៖",
+    "ranges": {
+      "7d": "7 ថ្ងៃចុងក្រោយ",
+      "30d": "30 ថ្ងៃចុងក្រោយ",
+      "90d": "90 ថ្ងៃចុងក្រោយ"
+    },
+    "noMatch": "គ្មានសំណួរដែលមិនបានឆ្លើយត្រូវនឹងតម្រងទាំងនេះទេ។",
+    "itemLabel": "សំណួរ",
+    "columns": {
+      "question": "សំណួរ",
+      "lastBotReply": "ចម្លើយចុងក្រោយរបស់ Chatbot",
+      "channel": "Channel",
+      "times": "ចំនួនដង",
+      "lastAsked": "សួរចុងក្រោយ"
+    },
+    "showing": "កំពុងបង្ហាញ {{shown}} ក្នុងចំណោម {{total}} សំណួរ"
+  }
+}

@@ -1,0 +1,18 @@
+# Installed and built inside the image, never copied from the host
+node_modules
+.next
+out
+
+# Secrets: pass env vars at runtime instead
+.env
+.env*.local
+
+# Not needed in the image
+.git
+.dockerignore
+reports
+*.md
+npm-debug.log*
+.DS_Store
+
+# update

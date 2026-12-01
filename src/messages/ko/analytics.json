@@ -1,0 +1,205 @@
+{
+  "title": "분석",
+  "tabsLabel": "분석 섹션",
+  "tabs": {
+    "overview": "개요",
+    "answer-quality": "답변 품질",
+    "usage": "사용량 및 할당량"
+  },
+  "descriptions": {
+    "bot": "챗봇의 메시지, 세션, 채널 활동입니다.",
+    "usage": "모든 챗봇에 걸친 계정 전체 사용량과 할당량입니다."
+  },
+  "channels": {
+    "public-link": "공개 링크",
+    "web-widget": "웹 위젯",
+    "telegram": "Telegram",
+    "playground": "플레이그라운드"
+  },
+  "chatbotStatus": {
+    "DRAFT": "초안",
+    "PENDING": "대기 중",
+    "ACTIVE": "활성",
+    "PAUSED": "일시 중지됨",
+    "DISABLED": "비활성화됨"
+  },
+  "reportStatus": {
+    "OPEN": "열림",
+    "RESOLVED": "해결됨",
+    "DISMISSED": "기각됨"
+  },
+  "reportStatusOption": {
+    "OPEN": "열림",
+    "RESOLVED": "해결됨",
+    "DISMISSED": "기각됨"
+  },
+  "reportReason": {
+    "INACCURATE": "부정확함",
+    "UNHELPFUL": "도움이 안 됨"
+  },
+  "reportReasonOption": {
+    "INACCURATE": "부정확함",
+    "UNHELPFUL": "도움이 안 됨"
+  },
+  "common": {
+    "clearFilters": "필터 지우기",
+    "all": "전체",
+    "allChatbots": "모든 챗봇",
+    "noChatbots": "아직 챗봇이 없습니다. 챗봇을 만들면 여기에서 분석을 볼 수 있습니다.",
+    "loading": "분석 불러오는 중...",
+    "loadFailed": "분석을 불러올 수 없습니다. 다시 시도하세요.",
+    "sectionFailed": "이 부분을 불러올 수 없습니다.",
+    "unavailable": "사용할 수 없음",
+    "retry": "다시 시도",
+    "signInAgain": "세션이 만료되었습니다. 다시 로그인하세요.",
+    "signIn": "로그인",
+    "close": "닫기",
+    "chatbot": "챗봇",
+    "chatbotPrefix": "챗봇:",
+    "status": "상태",
+    "statusPrefix": "상태:",
+    "reason": "사유",
+    "reasonPrefix": "사유:",
+    "page": "{{page, number}}페이지",
+    "prev": "이전",
+    "next": "다음",
+    "previousPage": "이전 페이지로 이동",
+    "nextPage": "다음 페이지로 이동",
+    "utc": "(UTC)",
+    "noValue": "—"
+  },
+  "filter": {
+    "showingData": "{{scope}}의 데이터 표시 중",
+    "showingReports": "{{scope}}의 신고 표시 중",
+    "allScope_other": "챗봇 {{count, number}}개 전체"
+  },
+  "overview": {
+    "totalMessages": "전체 메시지",
+    "last12Weeks": "최근 12주",
+    "answered": "답변함",
+    "unansweredReplies": "답변하지 못한 응답",
+    "activeSessions": "활성 채팅 세션",
+    "live": "실시간",
+    "liveNow": "지금 대화 중",
+    "sessions": "세션",
+    "guestsThisMonth": "이번 달 게스트",
+    "knowledgeBase": "지식 베이스",
+    "indexed": "색인됨",
+    "documents": "문서",
+    "accountStorage": "계정 저장 공간 사용량",
+    "indexSize": "색인 크기",
+    "channelBreakdown": "채널별 현황",
+    "noComparison": "신규",
+    "updated": "{{ago}} 업데이트됨",
+    "justNow": "방금",
+    "ago": {
+      "minutes": "{{count, number}}분 전",
+      "hours": "{{count, number}}시간 전",
+      "days_other": "{{count, number}}일 전"
+    }
+  },
+  "trend": {
+    "title": "메시지 추이",
+    "subtitle": "메시지 및 세션 · {{period}}",
+    "messages": "메시지",
+    "sessions": "세션",
+    "timeRange": "기간",
+    "daily": "일별",
+    "weekly": "주별",
+    "monthly": "월별",
+    "periodDaily": "최근 14일",
+    "periodWeekly": "최근 8주",
+    "periodMonthly": "최근 6개월",
+    "utc": "(UTC)"
+  },
+  "channelBreakdown": {
+    "title": "채널별 현황",
+    "subtitle": "채널별 메시지 및 세션 · 최근 14일",
+    "messagesShare_other": "메시지 {{count, number}}개 · {{percent}}%",
+    "sessions_other": "세션 {{count, number}}개",
+    "messages": "메시지"
+  },
+  "languages": {
+    "km": "크메르어",
+    "en": "영어",
+    "ko": "한국어"
+  },
+  "languageBreakdown": {
+    "title": "언어별 분석",
+    "subtitle": "답변 언어별 게스트 메시지 · 최근 14일",
+    "messagesShare_one": "메시지 {{count, number}}개 · {{percent}}%",
+    "messagesShare_other": "메시지 {{count, number}}개 · {{percent}}%",
+    "messages": "메시지"
+  },
+  "answerQuality": {
+    "feedbackTitle": "답변 피드백",
+    "feedbackSubtitle": "게스트 평가 · 최근 14일",
+    "unansweredTitle": "답변하지 못한 질문",
+    "unansweredSubtitle": "챗봇이 \"찾을 수 없습니다\"라고 답한 질문",
+    "questionsCount_other": "질문 {{count, number}}개",
+    "timesCount_other": "{{count, number}}회",
+    "viewAll": "답변하지 못한 질문 모두 보기",
+    "noUnanswered": "아직 답변하지 못한 질문이 없습니다.",
+    "helpfulRate": "도움이 된 비율",
+    "helpful": "도움이 됨",
+    "notHelpful": "도움이 안 됨",
+    "reportedTitle": "신고된 답변",
+    "reportedSummary": "게스트 신고 · 열림 {{open, number}}, 해결 {{resolved, number}}, 기각 {{dismissed, number}}",
+    "noReports": "아직 신고된 답변이 없습니다.",
+    "noMatch": "이 필터와 일치하는 신고된 답변이 없습니다.",
+    "noComment": "의견 없음",
+    "columns": {
+      "question": "질문",
+      "botAnswer": "챗봇 답변",
+      "comment": "의견",
+      "reason": "사유",
+      "channel": "채널",
+      "date": "날짜",
+      "status": "상태"
+    }
+  },
+  "reportDrawer": {
+    "title": "신고된 답변",
+    "noComment": "게스트가 의견을 남기지 않았습니다."
+  },
+  "usage": {
+    "planUsage": "요금제 사용량",
+    "byChatbot": "챗봇별 사용량",
+    "byChatbotSubtitle": "챗봇별 문서, 저장 공간, 색인 크기, 메시지",
+    "total": "합계",
+    "chatbots": "챗봇",
+    "storage": "저장 공간",
+    "botsQuota": "/ 챗봇 {{max, number}}개",
+    "remaining": "요금제에서 {{count, number}}개 남음",
+    "free": "{{value}} 남음",
+    "columns": {
+      "chatbot": "챗봇",
+      "documents": "문서",
+      "storage": "저장 공간",
+      "indexSize": "색인 크기",
+      "messages": "메시지"
+    }
+  },
+  "unanswered": {
+    "title": "답변하지 못한 질문 전체",
+    "subtitle": "챗봇이 지식 베이스에서 답하지 못한 질문",
+    "total": "총 {{count}}개",
+    "dateRange": "기간",
+    "datePrefix": "날짜:",
+    "ranges": {
+      "7d": "최근 7일",
+      "30d": "최근 30일",
+      "90d": "최근 90일"
+    },
+    "noMatch": "이 필터와 일치하는 답변하지 못한 질문이 없습니다.",
+    "itemLabel": "질문",
+    "columns": {
+      "question": "질문",
+      "lastBotReply": "마지막 챗봇 답변",
+      "channel": "채널",
+      "times": "횟수",
+      "lastAsked": "마지막 질문 시각"
+    },
+    "showing": "총 {{total}}개 질문 중 {{shown}}개 표시"
+  }
+}

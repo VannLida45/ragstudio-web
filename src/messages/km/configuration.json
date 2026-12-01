@@ -1,0 +1,167 @@
+{
+  "loading": "កំពុងផ្ទុក Configuration",
+  "loadErrorTitle": "យើងមិនអាចផ្ទុក Chatbot នេះបានទេ",
+  "form": {
+    "title": "Model និងឥរិយាបថ",
+    "description": "ជ្រើសរើស Model និងរបៀបដែល Chatbot របស់អ្នកឆ្លើយ។ ការកំណត់ដែលបានរក្សាទុក ត្រូវបានប្រើលើគ្រប់ Channel និងក្នុង Playground។",
+    "unsaved": "អ្នកមានការផ្លាស់ប្ដូរដែលមិនទាន់រក្សាទុក។",
+    "allSaved": "ការផ្លាស់ប្ដូរទាំងអស់ត្រូវបានរក្សាទុក។",
+    "justSaved": "បានរក្សាទុកការផ្លាស់ប្ដូរ",
+    "discard": "បោះបង់ការផ្លាស់ប្ដូរ"
+  },
+  "aside": {
+    "title": "Chatbot នេះ",
+    "note": "ការផ្លាស់ប្ដូរមានប្រសិទ្ធភាពលើគ្រប់ Channel ភ្លាមៗ ពេលអ្នករក្សាទុក។",
+    "disabledNote": "Admin បានបិទ Chatbot នេះ។ អ្នកនៅតែអាចកែការកំណត់បាន ប៉ុន្តែមិនអាច Publish ឬបន្តដំណើរការវាបានទេ។",
+    "dangerZone": "តំបន់គ្រោះថ្នាក់",
+    "deleteChatbot": "លុប Chatbot"
+  },
+  "models": {
+    "title": "Model",
+    "chatModel": "Chat Model",
+    "chatModelHint": "ពីក្នុងចំណោម Model ដែល Admin អនុញ្ញាត។",
+    "embeddingModel": "Embedding Model",
+    "embeddingLocked": "មិនអាចប្ដូរបានទេក្រោយពេលបង្កើត ដើម្បីការពារភាពត្រឹមត្រូវនៃ Index វ៉ិចទ័រ។",
+    "notAvailable": "មិនមាន"
+  },
+  "behavior": {
+    "title": "ឥរិយាបថ",
+    "systemInstructions": "System Instructions",
+    "systemInstructionsHint": "ប្រាប់ Chatbot ថាវាជានរណា និងត្រូវឆ្លើយដោយរបៀបណា។",
+    "systemInstructionsPlaceholder": "អ្នកគឺជាជំនួយការផ្នែកជំនួយអតិថិជនរបស់ Acme។ សូមឆ្លើយតែពីឯកសារប៉ុណ្ណោះ។",
+    "tonePreset": "Tone",
+    "customTone": "Custom Tone",
+    "customTonePlaceholder": "រួសរាយ និងខ្លី។ ប្រើពាក្យសាមញ្ញ។ កុំប្រើពាក្យបច្ចេកទេស។"
+  },
+  "answer": {
+    "title": "ឥរិយាបថនៃចម្លើយ",
+    "answerLength": "ប្រវែងចម្លើយ",
+    "formatting": "ទម្រង់អត្ថបទ",
+    "language": "ភាសា",
+    "languageHint": "គាំទ្រ៖ ខ្មែរ អង់គ្លេស កូរ៉េ។ ការរកឃើញដោយស្វ័យប្រវត្តិឆ្លើយជាភាសារបស់ភ្ញៀវ។ បើអត្ថបទមានភាសាចម្រុះ ភាសាដែលមានច្រើនជាងគេត្រូវបានប្រើ។",
+    "sourceVisibility": "ការបង្ហាញប្រភព",
+    "sourceVisibilityHint": "ឈ្មោះប៉ុណ្ណោះ៖ ភ្ញៀវឃើញឈ្មោះឯកសារ និងទីតាំង ប៉ុន្តែមិនអាចបើកបានទេ។ លាក់៖ ភ្ញៀវមិនឃើញសញ្ញាប្រភព ឬបញ្ជីប្រភពទាំងអស់ទេ (ម្ចាស់នៅតែឃើញក្នុង Playground)។"
+  },
+  "options": {
+    "tone": {
+      "PROFESSIONAL": "វិជ្ជាជីវៈ",
+      "FRIENDLY": "រួសរាយ",
+      "CASUAL": "ធម្មតា",
+      "FORMAL": "ផ្លូវការ",
+      "CUSTOM": "ផ្ទាល់ខ្លួន"
+    },
+    "answerLength": {
+      "CONCISE": "ខ្លី",
+      "DETAILED": "លម្អិត"
+    },
+    "answerFormat": {
+      "MARKDOWN": "អត្ថបទមានទម្រង់",
+      "PLAIN": "អត្ថបទធម្មតាប៉ុណ្ណោះ"
+    },
+    "language": {
+      "AUTO": "រកឃើញដោយស្វ័យប្រវត្តិ (លំនាំដើម)",
+      "KM": "ខ្មែរ",
+      "EN": "អង់គ្លេស",
+      "KO": "កូរ៉េ"
+    },
+    "sourceVisibility": {
+      "FULL": "ឯកសារពេញ",
+      "NAME_ONLY": "ឈ្មោះប៉ុណ្ណោះ (លំនាំដើម)",
+      "HIDDEN": "លាក់"
+    },
+    "searchMode": {
+      "SEMANTIC": "តាមអត្ថន័យ",
+      "KEYWORD": "តាមពាក្យគន្លឹះ",
+      "HYBRID": "ចម្រុះ (លំនាំដើម)"
+    }
+  },
+  "starter": {
+    "label": "Starter Question",
+    "hint": "សំណួរគំរូដែលបង្ហាញដល់ភ្ញៀវ ពេលចាប់ផ្ដើមការសន្ទនាថ្មី។ រហូតដល់ {{max}} សំណួរ — អូសដើម្បីរៀបលំដាប់។",
+    "reorder": "រៀបលំដាប់ Starter Question ទី {{number}}។ ប្រើគ្រាប់ចុចព្រួញឡើងលើ និងចុះក្រោម។",
+    "question": "Starter Question ទី {{number}}",
+    "placeholder": "តើខ្ញុំអាចស្នើសុំប្រាក់សងវិញដោយរបៀបណា?",
+    "remove": "ដក Starter Question ទី {{number}} ចេញ",
+    "add": "+ បន្ថែមសំណួរ ({{used}} នៃ {{max}})"
+  },
+  "advanced": {
+    "title": "ការកំណត់កម្រិតខ្ពស់",
+    "hintCreate": "ស្រេចចិត្ត។ តម្លៃលំនាំដើមដំណើរការបានល្អសម្រាប់ Chatbot ភាគច្រើន។ អ្នកអាចប្ដូរវាពេលក្រោយក្នុងការកំណត់។",
+    "hintEdit": "ស្រេចចិត្ត។ តម្លៃលំនាំដើមដំណើរការបានល្អសម្រាប់ Chatbot ភាគច្រើន។",
+    "generation": "កម្រិតខ្ពស់ · ការបង្កើតចម្លើយ",
+    "retrieval": "កម្រិតខ្ពស់ · ការស្វែងរកឯកសារ",
+    "chunking": "កម្រិតខ្ពស់ · Chunking",
+    "temperature": "Temperature",
+    "temperatureHint": "ទាបគឺច្បាស់លាស់ជាង។ ខ្ពស់គឺចម្រុះជាង។",
+    "maxResponseTokens": "ប្រវែងចម្លើយអតិបរមា",
+    "maxResponseTokensHint": "ចម្លើយវែងបំផុត គិតជា token។",
+    "topK": "លទ្ធផល Top K",
+    "topKHint": "ចំនួន Chunk អត្ថបទដែលត្រូវអានមុនពេលឆ្លើយ។",
+    "searchMode": "របៀបស្វែងរក",
+    "searchModeHint": "របៀបចម្រុះដំណើរការល្អបំផុតសម្រាប់ Knowledge Base ភាគច្រើន។",
+    "maxContextTokens": "ទំហំបរិបទអតិបរមា",
+    "maxContextTokensHint": "ចំនួនអត្ថបទឯកសារច្រើនបំផុតដែលផ្ញើទៅ Model គិតជា token។",
+    "chunkSize": "Chunk size",
+    "chunkSizeHint": "ចំនួន Token ក្នុងមួយ Chunk។",
+    "chunkOverlap": "Chunk overlap",
+    "chunkOverlapHint": "ចំនួន Token ដែលជាន់គ្នារវាង Chunk។",
+    "chunkingNote": "Chunk size និងការត្រួតគ្នា ត្រូវបានប្រើពេលឯកសាររបស់អ្នកត្រូវបានបញ្ចូលលើកដំបូង។ ការប្ដូរវាពេលក្រោយ នឹង Index ឯកសារទាំងអស់ឡើងវិញ។"
+  },
+  "reindex": {
+    "title": "Index ឯកសារទាំងអស់ឡើងវិញ?",
+    "warning": "ការប្ដូរ Chunk size ឬការត្រួតគ្នា នឹង Index ឯកសារទាំងអស់ក្នុង Knowledge Base ឡើងវិញ។ ចម្លើយអាចយឺតជាងធម្មតា រហូតដល់វាបញ្ចប់។",
+    "chunkSizeChange": "Chunk size {{from}} → {{to}}",
+    "chunkOverlapChange": "Chunk overlap {{from}} → {{to}}",
+    "allDocuments": "ឯកសារទាំងអស់នឹងត្រូវ Index ឡើងវិញ។",
+    "documents_other": "ឯកសារ {{count, number}} នឹងត្រូវ Index ឡើងវិញ។",
+    "confirm": "រក្សាទុក និង Index ឡើងវិញ"
+  },
+  "validation": {
+    "nameRequired": "សូមបញ្ចូលឈ្មោះ Chatbot",
+    "nameCharacters": "ប្រើតែអក្សរ លេខ ដកឃ្លា និង - / & @ # ' . , ប៉ុណ្ណោះ",
+    "nameTaken": "Chatbot ឈ្មោះ \"{{name}}\" មានរួចហើយ។ សូមប្រើឈ្មោះផ្សេង។",
+    "maxCharacters": "អតិបរមា {{max}} តួអក្សរ",
+    "maxStarterQuestions": "Starter Question អតិបរមា {{max}}",
+    "chatModelRequired": "សូមជ្រើសរើស Chat Model",
+    "embeddingModelRequired": "សូមជ្រើសរើស Embedding Model",
+    "outOfRange": "បញ្ចូលលេខពី {{min}} ដល់ {{max}}",
+    "overlapTooBig": "Chunk overlap ត្រូវតែតូចជាង Chunk size",
+    "customToneRequired": "សូមពណ៌នា Tone ដែលអ្នកចង់បាន",
+    "contextTooSmall": "តូចពេក៖ {{topK}} passages × {{chunkSize}} tokens ត្រូវការយ៉ាងហោចណាស់ {{needed}}។ សូមបង្កើន Max context ឬបន្ថយ Top K ឬ Chunk size។"
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "Chatbot នេះលែងមានទៀតហើយ។",
+    "MODEL_NOT_FOUND": "Model នោះលែងមានទៀតហើយ។ សូមជ្រើសរើស Model ផ្សេង។",
+    "MODEL_DISABLED": "Model នោះត្រូវបានបិទ។ សូមជ្រើសរើស Model ផ្សេង។",
+    "CONTEXT_WINDOW_EXCEEDED": "ទំហំបរិបទធំជាងអ្វីដែល Model អនុញ្ញាត។ សូមបន្ថយវាក្នុងការកំណត់កម្រិតខ្ពស់។",
+    "SETTING_OUT_OF_RANGE": "ការកំណត់កម្រិតខ្ពស់មួយស្ថិតនៅក្រៅដែនកំណត់របស់វា។",
+    "SETTING_NOT_ALLOWED": "ការកំណត់មួយមិនត្រូវបានអនុញ្ញាតសម្រាប់ Chatbot នេះទេ។",
+    "STARTER_QUESTION_LIMIT_REACHED": "Chatbot នេះមាន Starter Question គ្រប់ចំនួនដែលអនុញ្ញាតហើយ។ សូមដកមួយចេញជាមុនសិន។",
+    "STARTER_QUESTION_ORDER_INVALID": "Starter Question បានផ្លាស់ប្ដូរពេលកំពុងរក្សាទុក។ សូមផ្ទុកទំព័រឡើងវិញ រួចរក្សាទុកម្ដងទៀត។",
+    "STARTER_QUESTION_NOT_FOUND": "Starter Question មួយត្រូវបានដកចេញពេលកំពុងរក្សាទុក។ សូមផ្ទុកទំព័រឡើងវិញ រួចរក្សាទុកម្ដងទៀត។",
+    "CUSTOM_TONE_REQUIRED": "សូមពណ៌នា Tone ដែលអ្នកចង់បាន ឬជ្រើសរើស Tone ដែលមានស្រាប់។",
+    "CONTEXT_TOO_SMALL": "Max context តូចពេកសម្រាប់ Top K × Chunk size។ សូមបង្កើនវាក្នុងការកំណត់កម្រិតខ្ពស់។",
+    "VALIDATION_FAILED": "សូមពិនិត្យការកំណត់ រួចរក្សាទុកម្ដងទៀត។",
+    "NETWORK_ERROR": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INTERNAL_ERROR": "ម៉ាស៊ីនមេមិនអាចបញ្ចប់ការងារនោះបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INVALID_RESPONSE": "ម៉ាស៊ីនមេបានផ្ញើចម្លើយដែលយើងអានមិនបាន។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "UNAUTHENTICATED": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "UNAUTHORIZED": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "HTTP_401": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "USER_NOT_REGISTERED": "គណនីរបស់អ្នកមិនទាន់រៀបចំរួចរាល់ទេ។ សូមចាកចេញ រួចចូលគណនីម្ដងទៀត។",
+    "fallback": "មានបញ្ហាកើតឡើងនៅខាងយើង។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។"
+  },
+  "warnings": {
+    "temperatureHigh": "ខ្ពស់៖ ចម្លើយអាចខុសពីពាក្យពេចន៍ក្នុងឯកសាររបស់អ្នក",
+    "maxResponseTokensLow": "ខ្លី៖ ចម្លើយវែងអាចត្រូវកាត់ផ្ដាច់",
+    "maxResponseTokensHigh": "វែង៖ ចម្លើយអាចចំណាយពេលយូរជាងមុនច្រើន",
+    "topKLow": "Chunk តិច៖ ចម្លើយអាចខ្វះព័ត៌មាន",
+    "topKHigh": "Chunk ច្រើន៖ ចម្លើយយឺត និងមិនសូវចំចំណុច",
+    "maxContextTokensLow": "តូច៖ Model អាចមើលមិនឃើញអត្ថបទគ្រប់គ្រាន់",
+    "maxContextTokensHigh": "ធំ៖ ចម្លើយនឹងយឺតជាងមុន",
+    "chunkSizeLow": "Chunk តូច៖ បរិបទតិចក្នុងមួយប្រភពយោង",
+    "chunkSizeHigh": "Chunk ធំ៖ ការស្វែងរក និងប្រភពយោងមិនសូវច្បាស់លាស់",
+    "chunkOverlapLow": "គ្មាន Overlap៖ ប្រយោគអាចត្រូវបំបែករវាង Chunk",
+    "chunkOverlapHigh": "Overlap ធំ៖ ត្រូវរក្សាទុកអត្ថបទជាន់គ្នាច្រើន"
+  }
+}

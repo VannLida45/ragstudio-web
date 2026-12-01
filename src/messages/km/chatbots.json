@@ -1,0 +1,447 @@
+{
+  "page": {
+    "title": "Chatbot",
+    "description": "បង្កើត គ្រប់គ្រង និងកំណត់ជំនួយការ AI របស់អ្នក។"
+  },
+  "actions": {
+    "create": "បង្កើត Chatbot",
+    "delete": "លុប Chatbot"
+  },
+  "statusLabel": {
+    "DRAFT": "Draft",
+    "PENDING": "Pending",
+    "ACTIVE": "Active",
+    "PAUSED": "Paused",
+    "DISABLED": "Disabled"
+  },
+  "documentStatus": {
+    "QUEUED": "QUEUED",
+    "PROCESSING": "PROCESSING",
+    "READY": "READY",
+    "FAILED": "FAILED"
+  },
+  "channelName": {
+    "LINK": "Public Link",
+    "WIDGET": "Web Widget",
+    "TELEGRAM": "Telegram"
+  },
+  "tone": {
+    "PROFESSIONAL": "វិជ្ជាជីវៈ",
+    "FRIENDLY": "រួសរាយ",
+    "CASUAL": "សាមញ្ញ",
+    "FORMAL": "ផ្លូវការ",
+    "CUSTOM": "ផ្ទាល់ខ្លួន"
+  },
+  "language": {
+    "AUTO": "រកឃើញដោយស្វ័យប្រវត្តិ",
+    "KM": "ខ្មែរ",
+    "EN": "អង់គ្លេស",
+    "KO": "កូរ៉េ"
+  },
+  "answerLength": {
+    "CONCISE": "ខ្លី",
+    "DETAILED": "លម្អិត"
+  },
+  "formatting": {
+    "RICH_TEXT": "អត្ថបទមានទម្រង់",
+    "PLAIN_TEXT": "អត្ថបទធម្មតាប៉ុណ្ណោះ"
+  },
+  "searchMode": {
+    "HYBRID": "ចម្រុះ",
+    "SEMANTIC": "តាមអត្ថន័យ",
+    "KEYWORD": "តាមពាក្យគន្លឹះ"
+  },
+  "dates": {
+    "created": "បានបង្កើត {{date}}",
+    "updated": "បានកែ {{date}}",
+    "paused": "Paused {{date}}",
+    "disabled": "Disabled {{date}}"
+  },
+  "modelNotAvailable": "មិនមាន",
+  "tabs": {
+    "label": "ផ្នែកនៃ Chatbot",
+    "overview": "Overview",
+    "knowledgeBase": "Knowledge Base",
+    "configuration": "Configuration",
+    "analytics": "Analytics"
+  },
+  "breadcrumb": {
+    "label": "ផ្លូវទំព័រ"
+  },
+  "loading": {
+    "list": "កំពុងផ្ទុក Chatbot",
+    "create": "កំពុងផ្ទុកទម្រង់បង្កើត Chatbot",
+    "chatbot": "កំពុងផ្ទុក Chatbot",
+    "overview": "កំពុងផ្ទុក Overview"
+  },
+  "loadError": {
+    "listTitle": "យើងមិនអាចផ្ទុក Chatbot របស់អ្នកបានទេ",
+    "detailTitle": "យើងមិនអាចផ្ទុក Chatbot នេះបានទេ",
+    "createTitle": "យើងមិនអាចបើកទម្រង់បង្កើតបានទេ",
+    "signedOut": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "offline": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "notRegistered": "គណនីរបស់អ្នកមិនទាន់រៀបចំរួចទេ។ សូមចាកចេញ ហើយចូលគណនីម្ដងទៀត។",
+    "other": "មានបញ្ហានៅខាងយើង។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "retry": "ព្យាយាមម្ដងទៀត",
+    "signIn": "ចូលគណនីម្ដងទៀត"
+  },
+  "errors": {
+    "fallback": "មានបញ្ហានៅខាងយើង។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "PUBLISH_CHECKLIST_FAILED": "Chatbot នេះមិនទាន់អាច Publish បានទេ។ វាត្រូវការឯកសារដែលរួចរាល់ Model និង Channel។",
+    "INVALID_STATUS_TRANSITION": "មិនអាចធ្វើបែបនេះបានទេ ពីស្ថានភាពបច្ចុប្បន្នរបស់ Chatbot។ សូមផ្ទុកទំព័រឡើងវិញ ហើយព្យាយាមម្ដងទៀត។",
+    "CHATBOT_NOT_FOUND": "Chatbot នេះលែងមានទៀតហើយ។",
+    "QUOTA_EXCEEDED": "អ្នកបានដល់ចំនួន Chatbot អតិបរមាហើយ។ សូមលុបមួយចេញ មុននឹងបង្កើតថ្មី។",
+    "MODEL_NOT_FOUND": "Model នោះលែងមានទៀតហើយ។ សូមជ្រើសរើសមួយផ្សេង។",
+    "MODEL_DISABLED": "Model នោះត្រូវបានបិទ។ សូមជ្រើសរើសមួយផ្សេង។",
+    "CONTEXT_WINDOW_EXCEEDED": "ទំហំបរិបទធំជាងអ្វីដែល Model អនុញ្ញាត។ សូមបន្ថយវាក្នុងការកំណត់កម្រិតខ្ពស់។",
+    "SETTING_OUT_OF_RANGE": "ការកំណត់កម្រិតខ្ពស់មួយនៅក្រៅដែនកំណត់របស់វា។",
+    "STARTER_QUESTION_LIMIT_REACHED": "Chatbot នេះមាន Starter Question គ្រប់ចំនួនដែលអនុញ្ញាតហើយ។ សូមដកមួយចេញសិន។",
+    "STARTER_QUESTION_ORDER_INVALID": "Starter Question បានផ្លាស់ប្ដូរពេលកំពុងរក្សាទុក។ សូមផ្ទុកទំព័រឡើងវិញ ហើយរក្សាទុកម្ដងទៀត។",
+    "STARTER_QUESTION_NOT_FOUND": "Starter Question មួយត្រូវបានដកចេញពេលកំពុងរក្សាទុក។ សូមផ្ទុកទំព័រឡើងវិញ ហើយរក្សាទុកម្ដងទៀត។",
+    "SETTING_NOT_ALLOWED": "ការកំណត់មួយមិនត្រូវបានអនុញ្ញាតសម្រាប់ Chatbot នេះទេ។",
+    "CUSTOM_TONE_REQUIRED": "សូមពណ៌នា Tone ដែលអ្នកចង់បាន ឬជ្រើសរើស Tone ដែលមានស្រាប់។",
+    "ACCOUNT_SERVICE_UNAVAILABLE": "យើងមិនអាចពិនិត្យ Plan របស់អ្នកបានទេនៅពេលនេះ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "NAME_CONFIRMATION_MISMATCH": "ឈ្មោះដែលអ្នកវាយមិនត្រូវនឹងឈ្មោះ Chatbot ទេ។",
+    "VALIDATION_FAILED": "សូមពិនិត្យឈ្មោះ និងការពិពណ៌នា រួចរក្សាទុកម្ដងទៀត។",
+    "NETWORK_ERROR": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "INTERNAL_ERROR": "ម៉ាស៊ីនមេមិនអាចបញ្ចប់ការងារនោះបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "INVALID_RESPONSE": "ម៉ាស៊ីនមេបានផ្ញើចម្លើយដែលយើងអានមិនបាន។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "UPLOAD_FAILED": "មិនអាចផ្ញើឯកសារបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក ហើយព្យាយាមម្ដងទៀត។",
+    "STORAGE_LIMIT_REACHED": "ទំហំផ្ទុកពេញហើយ។ សូមលុបឯកសារមួយ ដើម្បីមានកន្លែងទំនេរ។",
+    "FILE_TOO_LARGE": "ឯកសារនោះធំជាង 20 MB។",
+    "UNSUPPORTED_FILE_TYPE": "ប្រភេទឯកសារនោះមិនអាច Index បានទេ។",
+    "SCRAPE_TIMEOUT": "ការ Scrape ចំណាយពេលយូរជាងការរំពឹងទុក។ សូមពិនិត្យ Knowledge Base បន្តិចទៀតនេះ។",
+    "SCRAPE_FAILED": "មិនអាចអានទំព័របានទេ។ សូមពិនិត្យថាទំព័រនីមួយៗជាសាធារណៈ ហើយមិនតម្រូវឱ្យចូលគណនី។",
+    "UNAUTHENTICATED": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "USER_NOT_REGISTERED": "គណនីរបស់អ្នកមិនទាន់រៀបចំរួចទេ។ សូមចាកចេញ ហើយចូលគណនីម្ដងទៀត។",
+    "UNAUTHORIZED": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "HTTP_401": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។"
+  },
+  "list": {
+    "allTitle": "Chatbot ទាំងអស់",
+    "allDescription": "ស្វែងរក ត្រង និងគ្រប់គ្រងជំនួយការ AI របស់អ្នក",
+    "noResults": "គ្មាន Chatbot ណាត្រូវនឹងការស្វែងរករបស់អ្នកទេ។",
+    "emptyTitle": "អ្នកមិនទាន់មាន Chatbot នៅឡើយទេ។",
+    "emptyText": "បង្កើត Chatbot បន្ថែមឯកសាររបស់អ្នក ហើយវានឹងឆ្លើយតែពីឯកសារទាំងនោះ ដោយមានឯកសារយោង។",
+    "createFirst": "បង្កើត Chatbot ដំបូងរបស់អ្នក",
+    "itemLabel": "Chatbot",
+    "showing": "កំពុងបង្ហាញ {{shown}} ក្នុងចំណោម Chatbot {{total}}"
+  },
+  "stats": {
+    "total": "Chatbot សរុប",
+    "totalHint": "លើគ្រប់ Channel",
+    "active": "សកម្ម",
+    "activeHint": "{{percent}}% នៃ Chatbot",
+    "notLive": "មិនទាន់ដំណើរការ",
+    "notLiveHint": "Pending, Paused ឬ Draft",
+    "disabled": "Disabled",
+    "disabledHint": "បិទដោយ Admin"
+  },
+  "toolbar": {
+    "search": "ស្វែងរកតាមឈ្មោះ Chatbot",
+    "filterByStatus": "ត្រងតាមស្ថានភាព",
+    "statusPrefix": "ស្ថានភាព៖",
+    "allStatuses": "ស្ថានភាពទាំងអស់",
+    "allShort": "ទាំងអស់",
+    "sortLabel": "តម្រៀប Chatbot",
+    "sortPrefix": "តម្រៀប៖",
+    "sort": {
+      "CREATED_DESC": "ថ្មីបំផុតមុន",
+      "CREATED_ASC": "ចាស់បំផុតមុន",
+      "NAME_ASC": "ឈ្មោះ (A–Z)",
+      "NAME_DESC": "ឈ្មោះ (Z–A)",
+      "MESSAGES_DESC": "សារ (ច្រើន–តិច)",
+      "MESSAGES_ASC": "សារ (តិច–ច្រើន)"
+    },
+    "clearFilters": "សម្អាតតម្រង",
+    "viewLabel": "ទិដ្ឋភាពបញ្ជី ឬកាត",
+    "listView": "ទិដ្ឋភាពបញ្ជី",
+    "cardView": "ទិដ្ឋភាពកាត"
+  },
+  "table": {
+    "caption": "Chatbot របស់អ្នក",
+    "chatbot": "Chatbot",
+    "status": "ស្ថានភាព",
+    "knowledgeBase": "Knowledge Base",
+    "messages": "សារ",
+    "created": "បានបង្កើត",
+    "updated": "កែចុងក្រោយ",
+    "docs_other": "ឯកសារ {{count, number}}",
+    "ready": "រួចរាល់",
+    "addDocuments": "បន្ថែមឯកសារ",
+    "channels": "Channel",
+    "noChannels": "គ្មាន",
+    "channel_PUBLIC_LINK": "Link",
+    "channel_WIDGET": "Widget",
+    "channel_TELEGRAM": "Telegram"
+  },
+  "card": {
+    "messages": "សារ",
+    "documentsReady": "ឯកសាររួចរាល់",
+    "viewDetails": "មើលលម្អិត",
+    "ofName": "របស់ {{name}}"
+  },
+  "rowMenu": {
+    "actionsFor": "សកម្មភាពសម្រាប់ {{name}}"
+  },
+  "header": {
+    "openPlayground": "បើក Playground",
+    "moreActions": "សកម្មភាពផ្សេងទៀត",
+    "moreActionsFor": "សកម្មភាពផ្សេងទៀតសម្រាប់ {{name}}",
+    "viewAppeal": "មើលស្ថានភាព Appeal",
+    "edit": "កែឈ្មោះ និងការពិពណ៌នា",
+    "chatModel": "Chat Model",
+    "language": "ភាសា",
+    "tone": "Tone",
+    "knowledgeBase": "Knowledge Base",
+    "channels": "Channel",
+    "documentsReady_other": "ឯកសាររួចរាល់ {{count, number}}",
+    "offline": "ក្រៅបណ្ដាញ",
+    "noChannels": "គ្មាន Channel",
+    "channelCount_other": "Channel {{count, number}}",
+    "publish": "Publish",
+    "pause": "ផ្អាក",
+    "resume": "បន្តដំណើរការ",
+    "requestAppeal": "ដាក់ Appeal",
+    "needsDocument": "សូមបន្ថែមឯកសារដែលរួចរាល់ (READY) យ៉ាងហោចមួយ មុនពេល Publish។",
+    "needsChannel": "សូមភ្ជាប់ Channel យ៉ាងហោចមួយ មុនពេល Publish។",
+    "notReadyYet": "Chatbot នេះនៅជា Draft នៅលើម៉ាស៊ីនមេនៅឡើយ។ វាអាច Publish បាន ពេលឯកសាររបស់វាត្រូវបាន Index រួច — សូមផ្ទុកឡើងវិញបន្តិចទៀតនេះ។"
+  },
+  "statusDialog": {
+    "publish": {
+      "title": "Publish {{name}}?",
+      "withChannels": "Chatbot នឹងចាប់ដំណើរការលើ Channel ដែលបានភ្ជាប់ ហើយចាប់ផ្ដើមឆ្លើយភ្ញៀវ។",
+      "noChannels": "Chatbot នឹងចាប់ដំណើរការ។ សូមភ្ជាប់ Channel មួយ ដើម្បីឱ្យភ្ញៀវអាចប្រើវាបាន។",
+      "confirm": "Publish"
+    },
+    "pause": {
+      "title": "ផ្អាក {{name}}?",
+      "withChannels": "Chatbot នឹងឈប់ឆ្លើយលើគ្រប់ Channel។ ភ្ញៀវនឹងឃើញ “This chatbot is paused”។ អ្នកអាចបន្តវិញបានគ្រប់ពេល។",
+      "noChannels": "Chatbot នឹងឈប់ឆ្លើយ។ អ្នកអាចបន្តវិញបានគ្រប់ពេល។",
+      "confirm": "ផ្អាក Chatbot"
+    },
+    "resume": {
+      "title": "បន្ត {{name}}?",
+      "withChannels": "Chatbot នឹងចាប់ផ្ដើមឆ្លើយម្ដងទៀតលើ Channel ដែលបានភ្ជាប់។",
+      "noChannels": "Chatbot នឹងចាប់ផ្ដើមឆ្លើយម្ដងទៀត។",
+      "confirm": "បន្ត Chatbot"
+    }
+  },
+  "deleteDialog": {
+    "title": "លុប Chatbot?",
+    "warningTitle": "សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ",
+    "warningText_other": "ការលុប {{name}} នឹងដកឯកសារទាំងអស់របស់វា Chunk វ៉ិចទ័រ និងកំណត់ត្រាសន្ទនាទាំងអស់ (សារ {{count, number}}) ចេញជាអចិន្ត្រៃយ៍។ Channel ភ្ញៀវដែលកំពុងដំណើរការ (Public Link Web Widget) នឹងបង្ហាញ៖ “This chatbot is no longer available!”",
+    "typeToConfirm": "វាយ {{name}} ដើម្បីបញ្ជាក់",
+    "matches": "ឈ្មោះត្រូវគ្នាហើយ អ្នកអាចលុប Chatbot នេះបាន។",
+    "hint": "សូមបញ្ចូលឈ្មោះ Chatbot ឱ្យដូចដែលបានបង្ហាញ។"
+  },
+  "editDialog": {
+    "title": "កែឈ្មោះ និងការពិពណ៌នា",
+    "description": "ការកំណត់ផ្សេងទៀតនៅក្នុងផ្ទាំង ការកំណត់។",
+    "nameLabel": "ឈ្មោះ Chatbot",
+    "namePlaceholder": "បញ្ចូលឈ្មោះ Chatbot",
+    "nameRequired": "ត្រូវការឈ្មោះ Chatbot។",
+    "nameMax": "អតិបរមា {{max}} តួអក្សរ។",
+    "descriptionLabel": "ការពិពណ៌នា",
+    "optional": "(ស្រេចចិត្ត)",
+    "descriptionHint": "អតិបរមា {{max}} តួអក្សរ។ បង្ហាញដល់អ្នកនៅក្នុងផ្ទាំងគ្រប់គ្រង។"
+  },
+  "dangerZone": {
+    "title": "តំបន់គ្រោះថ្នាក់",
+    "text": "ការលុបនឹងដក {{name}} ឯកសាររបស់វា Chunk វ៉ិចទ័រ និងកំណត់ត្រាសន្ទនាចេញជាអចិន្ត្រៃយ៍។ Channel ភ្ញៀវនឹងបង្ហាញ “This chatbot is no longer available!”"
+  },
+  "overview": {
+    "stats": {
+      "messages": "សារ",
+      "noMessages": "មិនទាន់មានសារទេ",
+      "vsLastWeek": "+{{percent}}% ធៀបនឹងសប្ដាហ៍មុន",
+      "documentsReady": "ឯកសាររួចរាល់",
+      "noneYet": "មិនទាន់មានទេ",
+      "readyToAnswer": "រួចរាល់សម្រាប់ឆ្លើយ",
+      "channels": "Channel",
+      "unanswered": "មិនបានឆ្លើយ",
+      "noQuestions": "មិនទាន់មានសំណួរទេ",
+      "ofQuestions": "{{percent}}% នៃសំណួរ"
+    },
+    "channelHint": {
+      "notConnected": "មិនទាន់ភ្ជាប់",
+      "ACTIVE": "ដំណើរការទាំងអស់",
+      "PAUSED": "Paused – មិនឆ្លើយ",
+      "DISABLED": "Disabled – មិនឆ្លើយ",
+      "PENDING": "កំពុងរង់ចាំការអនុម័ត",
+      "DRAFT": "មិនទាន់ Publish"
+    },
+    "knowledgeBase": {
+      "title": "Knowledge Base",
+      "manage": "គ្រប់គ្រងឯកសារ",
+      "caption": "ឯកសារក្នុង Knowledge Base នេះ",
+      "empty": "មិនទាន់មានឯកសារទេ។",
+      "showing": "កំពុងបង្ហាញ {{shown}} ក្នុងចំណោមឯកសារ {{total}}",
+      "name": "ឈ្មោះ",
+      "type": "ប្រភេទ",
+      "size": "ទំហំ",
+      "chunks": "Chunk",
+      "status": "ស្ថានភាព"
+    },
+    "starter": {
+      "title": "Starter Question",
+      "edit": "កែសម្រួល",
+      "empty": "មិនទាន់មាន Starter Question ទេ។"
+    },
+    "channels": {
+      "title": "Channel · បានភ្ជាប់ {{connected}} ក្នុងចំណោម {{total}}",
+      "manage": "គ្រប់គ្រង",
+      "notConnected": "មិនទាន់ភ្ជាប់",
+      "live": "កំពុងដំណើរការ",
+      "messages_other": "សារ {{count, number}} ក្នុងរយៈពេល {{days}} ថ្ងៃចុងក្រោយ"
+    },
+    "config": {
+      "title": "Configuration",
+      "edit": "កែសម្រួល",
+      "chatModel": "Chat Model",
+      "embeddingModel": "Embedding Model",
+      "locked": "{{name}} · បានចាក់សោ",
+      "tone": "Tone",
+      "answerLength": "ប្រវែងចម្លើយ",
+      "formatting": "ទម្រង់អត្ថបទ",
+      "language": "ភាសា",
+      "autoDetect": "រកឃើញដោយស្វ័យប្រវត្តិ · KM / EN / KO",
+      "temperature": "Temperature",
+      "topKSearch": "Top K · ការស្វែងរក",
+      "maxResponse": "ប្រវែងចម្លើយអតិបរមា",
+      "maxContext": "ទំហំបរិបទអតិបរមា",
+      "tokens": "{{value}} Token",
+      "chunking": "Chunk size / ការត្រួតគ្នា",
+      "chunkingValue": "{{size}} / {{overlap}} Token",
+      "starterQuestions": "Starter Question",
+      "starterCount": "{{used}} ក្នុងចំណោម {{max}}"
+    }
+  },
+  "messagesCard": {
+    "title": "សារ",
+    "period": "{{days}} ថ្ងៃចុងក្រោយ · {{from}} – {{to}}",
+    "periodEmpty": "{{days}} ថ្ងៃចុងក្រោយ",
+    "rangeLabel": "ចន្លោះកាលបរិច្ឆេទ",
+    "range": {
+      "7d": "7 ថ្ងៃ",
+      "14d": "14 ថ្ងៃ",
+      "30d": "30 ថ្ងៃ"
+    },
+    "totalVsPrevious": "សារសរុប · ធៀបនឹង {{days}} ថ្ងៃមុន",
+    "avgPerDay": "មធ្យម / ថ្ងៃ",
+    "peak": "ខ្ពស់បំផុត",
+    "today": "ថ្ងៃនេះ",
+    "tooltip_other": "សារ {{count, number}}"
+  },
+  "wizard": {
+    "description": "បីជំហាន។ អ្នកអាចប្ដូរគ្រប់ការកំណត់ពេលក្រោយបាន។",
+    "steps": {
+      "basicTitle": "ព័ត៌មានមូលដ្ឋាន",
+      "basicHint": "ឈ្មោះ និងការពិពណ៌នា",
+      "modelTitle": "Model និងឥរិយាបថ",
+      "modelHint": "Model Tone ភាសា",
+      "knowledgeTitle": "Knowledge Base",
+      "knowledgeHint": "ស្រេចចិត្ត អាចរំលងបាន"
+    },
+    "stepper": {
+      "step": "ជំហាន {{number}}",
+      "current": "ជំហាន {{number}} · បច្ចុប្បន្ន"
+    },
+    "stepOf": "ជំហាន {{step}} នៃ {{total}}",
+    "skip": "រំលងសិន",
+    "creating": "កំពុងបង្កើត…",
+    "linksFailed": "មិនអាចនាំចូល Link {{failed}} ក្នុងចំណោម {{total}} បានទេ។",
+    "settingsNotSaved": "Chatbot ត្រូវបានបង្កើតហើយ ប៉ុន្តែការកំណត់ Model និងឥរិយាបថរបស់វាមិនបានរក្សាទុកទេ។ សូមបើកផ្ទាំង ការកំណត់ ហើយរក្សាទុកម្ដងទៀត។",
+    "basic": {
+      "intro": "ដាក់ឈ្មោះ Chatbot ដែលភ្ញៀវនឹងឃើញ ហើយប្រាប់ថាវាឆ្លើយអំពីអ្វី។",
+      "nameLabel": "ឈ្មោះ Chatbot",
+      "nameHint": "អក្សរ លេខ និងដកឃ្លាប៉ុណ្ណោះ។ អតិបរមា {{max}} តួអក្សរ។",
+      "namePlaceholder": "ជំនួយអតិថិជន",
+      "descriptionLabel": "ការពិពណ៌នា",
+      "descriptionHint": "អតិបរមា {{max}} តួអក្សរ។ បង្ហាញដល់អ្នក មិនបង្ហាញដល់ភ្ញៀវទេ។",
+      "descriptionPlaceholder": "ឆ្លើយសំណួរអំពីវិក្កយបត្រ ការសងប្រាក់វិញ និងគណនី។",
+      "draftNote": "Chatbot ថ្មីមិនទាន់ដំណើរការទេ។ គ្មានអ្វីដំណើរការទេ រហូតដល់អ្នក Publish វា។"
+    },
+    "model": {
+      "intro": "ជ្រើសរើស Model និងរបៀបដែល Chatbot របស់អ្នកឆ្លើយ។"
+    },
+    "knowledge": {
+      "skippable": "អ្នកអាចរំលងជំហាននេះ ហើយបន្ថែមឯកសារពេលក្រោយបាន។ Chatbot ត្រូវការឯកសារដែលរួចរាល់យ៉ាងហោចមួយ មុនពេលអ្នកអាច Publish វាបាន។",
+      "note": "ការបន្ថែមឯកសារ ឬ Link ដំបូង នឹងរក្សាទុក Chatbot នេះជា Draft ដូច្នេះការ Index ចាប់ផ្ដើមភ្លាមៗ។",
+      "dropzone": "អូសឯកសារមកទីនេះ ឬជ្រើសរើសពីឧបករណ៍",
+      "fileRules": "{{types}} រហូតដល់ {{size}} MB ក្នុងមួយឯកសារ។",
+      "rejectedType": "មិនមែនជាឯកសារ {{types}} ទេ",
+      "rejectedSize": "ធំជាង {{size}} MB",
+      "importLabel": "នាំចូលពី URL",
+      "urlRules": "បន្ថែម Link {{min}}–{{max}}។ Link មួយគឺទំព័រមួយ — ទំព័រដែលវាភ្ជាប់ទៅ មិនត្រូវបាន Scrape ទេ។",
+      "linkLabel": "Link {{number}}",
+      "removeLink": "ដក Link {{number}} ចេញ",
+      "addUrl": "បន្ថែម URL មួយទៀត",
+      "importNone": "នាំចូល Link",
+      "import_other": "នាំចូល Link {{count}}",
+      "uploading": "កំពុងបង្ហោះ… {{sent}} នៃ {{total}}",
+      "finishing": "កំពុងបញ្ចប់…",
+      "webPage": "ទំព័រគេហទំព័រ"
+    },
+    "aside": {
+      "preview": "មើលជាមុន",
+      "untitled": "Chatbot គ្មានឈ្មោះ",
+      "noDescription": "មិនទាន់មានការពិពណ៌នាទេ",
+      "checklistTitle": "បញ្ជីត្រួតពិនិត្យមុន Publish",
+      "document": "ឯកសារយ៉ាងហោច 1",
+      "documentHint": "ជំហាន 3",
+      "model": "បានជ្រើសរើស Model",
+      "modelHint": "ជំហាន 2",
+      "channel": "Channel យ៉ាងហោច 1",
+      "channelHint": "ក្រោយបង្កើត",
+      "done": "(រួចរាល់)",
+      "notDone": "(មិនទាន់រួច)",
+      "publishDisabled": "Publish (សូមបញ្ចប់ការរៀបចំសិន)",
+      "chatModel": "Chat Model",
+      "tone": "Tone",
+      "documents": "ឯកសារ",
+      "documentsAdded": "បានបន្ថែម {{count}}",
+      "status": "ស្ថានភាព"
+    }
+  },
+  "sources": {
+    "title": "ប្រភពដែលបានបន្ថែម ({{count}})",
+    "caption": "ឯកសារ និងទំព័រដែលបានបន្ថែមទៅ Chatbot នេះ",
+    "name": "ឈ្មោះ",
+    "type": "ប្រភេទ",
+    "size": "ទំហំ",
+    "status": "ស្ថានភាព",
+    "actions": "សកម្មភាព",
+    "remove": "ដក {{name}} ចេញ",
+    "uploading": "កំពុងបង្ហោះ",
+    "scraping": "កំពុង Scrape",
+    "countByStatus": "{{status}} {{count}}"
+  },
+  "created": {
+    "title": "{{name}} ត្រូវបានបង្កើតហើយ",
+    "introNoDocuments": "{{name}} មានស្ថានភាព {{status}} — សូមបន្ថែមឯកសារយ៉ាងហោចមួយ រួចរៀបចំ Channel ហើយ Publish។",
+    "introIndexing_other": "{{name}} មានស្ថានភាព {{status}} — ឯកសារ {{count}} កំពុងត្រូវបាន Index។ សូមរៀបចំ Channel រួច Publish។",
+    "introReady_other": "ឯកសារ {{ready}} ក្នុងចំណោម {{count}} រួចរាល់ហើយ។ សូមរៀបចំ Channel រួច Publish។",
+    "nextSteps": "ជំហានបន្ទាប់",
+    "documentsAdded": "បានបន្ថែមឯកសារទៅ Knowledge Base",
+    "documentsAddedHint": "បានបន្ថែម {{count}} · កំពុង Index",
+    "view": "មើល",
+    "addDocuments": "បន្ថែមឯកសារទៅ Knowledge Base",
+    "addDocumentsHint": "Chatbot មិនអាចឆ្លើយបានទេ បើគ្មានឯកសារ",
+    "add": "បន្ថែម",
+    "channel": "រៀបចំ Channel យ៉ាងហោច 1",
+    "channelHint": "Public Link Web Widget ឬ Telegram",
+    "setUp": "រៀបចំ",
+    "playground": "សាកល្បងចម្លើយក្នុង Playground",
+    "playgroundHint": "ស្រេចចិត្ត ប៉ុន្តែគួរធ្វើ",
+    "afterDocuments": "ក្រោយមានឯកសារ",
+    "optional": "ស្រេចចិត្ត",
+    "publish": "Publish Chatbot របស់អ្នក",
+    "publishHint": "ដំណើរការលើគ្រប់ Channel ដែលបានភ្ជាប់",
+    "afterSetup": "ក្រោយរៀបចំរួច",
+    "readyProgress": "រួចរាល់ {{done}} ក្នុងចំណោម {{total}}",
+    "backToList": "ត្រឡប់ទៅ Chatbot",
+    "setUpChannel": "រៀបចំ Channel",
+    "open": "បើក Chatbot"
+  }
+}

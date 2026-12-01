@@ -1,0 +1,117 @@
+{
+  "title": "Playground",
+  "description": "Test how your chatbot answers before you publish.",
+  "loading": "Loading playground",
+  "loadErrorTitle": "We could not load your chatbots",
+  "modelNotAvailable": "Not available",
+  "breadcrumb": {
+    "chatbots": "Chatbots",
+    "playground": "Test Playground"
+  },
+  "picker": {
+    "label": "Selected chatbot",
+    "placeholder": "Select a chatbot...",
+    "search": "Search chatbots…",
+    "noMatch": "No chatbot matches."
+  },
+  "empty": {
+    "title": "Select a chatbot to start testing",
+    "description": "Choose one of your chatbots to chat with it and check its answers and sources before you share it.",
+    "recent": "Or pick a recent chatbot",
+    "test": "Test"
+  },
+  "bot": {
+    "note": "Uses this chatbot's saved settings · Playground counts as its own channel in analytics",
+    "reset": "Reset conversation",
+    "newChat": "New chat"
+  },
+  "chat": {
+    "label": "Conversation",
+    "startTitle": "Ask a question to start testing",
+    "startDescription": "Answers come only from this chatbot's knowledge base, with citations."
+  },
+  "composer": {
+    "label": "Question",
+    "placeholder": "Ask a question...",
+    "placeholderNoChatbot": "Select a chatbot first...",
+    "send": "Send question",
+    "stop": "Stop answering",
+    "voice": {
+      "start": "Speak your question",
+      "stop": "Stop and use what I said",
+      "listening": "Listening",
+      "denied": "Allow the microphone in the browser to speak.",
+      "unsupported": "Voice input does not work in this browser.",
+      "unavailable": "Voice input is unavailable right now. Please type.",
+      "noSpeech": "Nothing was heard. Try again."
+    }
+  },
+  "answer": {
+    "answering": "Answering…",
+    "noAnswer": "No answer",
+    "fromDocuments": "Answer from documents only",
+    "searching": "Searching knowledge base…",
+    "hideSources": "Hide sources",
+    "viewSources": "Sources ({{total}})",
+    "status": {
+      "UNDERSTANDING": "Understanding your question…",
+      "CHECKING_CONVERSATION": "Checking our conversation…",
+      "SEARCHING": "Searching the documents…",
+      "READING": "Reading the sources…",
+      "WRITING": "Writing the answer…",
+      "STILL_WORKING": "Still working on it…",
+      "READING_COUNT_one": "Reading {{count, number}} source…",
+      "READING_COUNT_other": "Reading {{count, number}} sources…"
+    },
+    "stopped": "Stopped",
+    "copy": "Copy answer",
+    "sourcesCount_one": "{{count, number}} source",
+    "sourcesCount_other": "{{count, number}} sources"
+  },
+  "sources": {
+    "title": "Sources",
+    "passages_one": "{{count, number}} passage",
+    "passages_other": "{{count, number}} passages",
+    "documents_one": "{{count, number}} document",
+    "documents_other": "{{count, number}} documents",
+    "description": {
+      "FULL_DOCUMENT": "Source documents and the passages matched for this answer.",
+      "NAME_ONLY": "The documents this answer came from. Passages are hidden by this chatbot's source visibility.",
+      "HIDDEN": "This chatbot does not show its sources."
+    },
+    "noLocation": "Location not given",
+    "open": "Open",
+    "opensInNewTab": "{{name}} (opens in a new tab)"
+  },
+  "resetDialog": {
+    "title": "Reset conversation?",
+    "description": "This clears all messages in this test session. Your chatbot and its knowledge base are not affected."
+  },
+  "toast": {
+    "clearedTitle": "Conversation cleared",
+    "clearedDescription": "All messages in this test session were removed."
+  },
+  "unavailable": {
+    "draftTitle": "Playground is not available for draft chatbots",
+    "disabledTitle": "Playground is not available for disabled chatbots",
+    "draftReason": "Add a document and publish this chatbot to test it here.",
+    "disabledReason": "This chatbot was disabled by an admin, so it cannot be tested."
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "This chatbot no longer exists.",
+    "MODEL_NOT_FOUND": "That model is not available any more. Pick another one.",
+    "MODEL_DISABLED": "That model is switched off. Pick another one.",
+    "NETWORK_ERROR": "The server could not be reached. Please try again in a moment.",
+    "INTERNAL_ERROR": "The server could not finish that. Please try again in a moment.",
+    "INVALID_RESPONSE": "The server sent an answer we could not read. Please try again in a moment.",
+    "UNAUTHENTICATED": "Your session has ended. Please sign in again.",
+    "UNAUTHORIZED": "Your session has ended. Please sign in again.",
+    "HTTP_401": "Your session has ended. Please sign in again.",
+    "USER_NOT_REGISTERED": "Your account is not set up yet. Please sign out and sign in again.",
+    "LLM_UNAVAILABLE": "The assistant is busy right now. Please try again in a minute.",
+    "LLM_INTERRUPTED": "The answer stopped before it finished. Please ask again.",
+    "RETRIEVAL_FAILED": "We could not search the documents just now. Please try again in a moment.",
+    "UPSTREAM_UNAVAILABLE": "The assistant took too long to answer. Please try again in a minute.",
+    "fallback": "Something went wrong on our side. Please try again in a moment."
+  }
+}

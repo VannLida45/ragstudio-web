@@ -1,0 +1,391 @@
+{
+  "topBar": {
+    "title": "Account and security",
+    "description": "Manage your profile, password and active sessions."
+  },
+  "eyebrow": "Account and security · {{section}}",
+  "tabsLabel": "Account sections",
+  "tabs": {
+    "profile": "Profile",
+    "security": "Security",
+    "sessions": "Sessions",
+    "linkedAccounts": "Linked accounts",
+    "deleteAccount": "Delete account"
+  },
+  "descriptions": {
+    "profile": "How you appear across RAGStudio.",
+    "security": "Password and multi-factor authentication for {{email}}.",
+    "sessions": "Devices currently signed in to your account.",
+    "linkedAccounts": "Ways you can sign in to RAGStudio.",
+    "deleteAccount": "Permanently remove your account and everything in it."
+  },
+  "loading": {
+    "profile": "Loading profile",
+    "security": "Loading security",
+    "sessions": "Loading sessions",
+    "linkedAccounts": "Loading linked accounts",
+    "deleteAccount": "Loading delete account",
+    "adminSecurity": "Loading security setting"
+  },
+  "loadError": "We couldn't load your account. Please try again in a moment.",
+  "shared": {
+    "password": "Password",
+    "mfa": "Multi-Factor Authentication",
+    "pleaseWait": "Please wait…",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "profile": {
+    "discard": "Discard",
+    "removing": "Removing…",
+    "changePhoto": "Change photo",
+    "uploadPhoto": "Upload photo",
+    "infoTitle": "Personal information",
+    "infoDescription": "Your name, photo and regional preferences",
+    "fullName": "Full name",
+    "nameRequired": "Enter your full name.",
+    "email": "Email",
+    "expired": "Expired",
+    "verified": "Verified",
+    "change": "Change",
+    "linkExpiredHint": "Link expired · {{email}} wasn't confirmed",
+    "emailHint": "Used for sign-in and notifications",
+    "emailHintVerified": "Verified · used for sign-in and notifications",
+    "language": "Language",
+    "timezone": "Timezone",
+    "role": "Role",
+    "roles": {
+      "user": "User",
+      "admin": "Admin"
+    },
+    "roleHint": "Read-only · assigned automatically at sign-up",
+    "detailsTitle": "Account",
+    "detailsDescription": "Read-only details",
+    "memberSince": "Member since",
+    "signInMethods": "Sign-in methods",
+    "status": "Account status",
+    "chatbots": "Chatbots",
+    "chatbotsUsed": "{{used}} of {{limit}}",
+    "toast": {
+      "emailUpdated": "Email updated",
+      "emailUpdatedDescription": "Sign in with {{email}} from now on.",
+      "saved": "Profile saved",
+      "savedDescription": "Your changes are live.",
+      "photoRemoved": "Photo removed",
+      "photoRemovedDescription": "Your initials are shown instead.",
+      "photoUpdated": "Photo updated",
+      "linkSent": "Verification link sent",
+      "linkSentDescription": "Open the link we sent to {{email}} to finish the change."
+    },
+    "viewPhoto": "View profile photo"
+  },
+  "emailExpired": {
+    "title": "Your verification link has expired",
+    "body": "We couldn't confirm {{newEmail}} within {{hours}} hours. Your current email, {{currentEmail}}, still works.",
+    "useDifferent": "Use a different email",
+    "sending": "Sending…",
+    "resend": "Resend link"
+  },
+  "restore": {
+    "title": "Your account is scheduled for deletion",
+    "body": "It will be permanently deleted on {{date}}. Restore it before then to keep it.",
+    "action": "Restore account",
+    "restoring": "Restoring…",
+    "success": "Account restored"
+  },
+  "password": {
+    "descriptionHas": "Used with your email to sign in.",
+    "descriptionNone": "You sign in with Google or GitHub. Set a password to also sign in with your email.",
+    "lastChanged": "Last changed {{date}}",
+    "none": "No password yet",
+    "change": "Change password",
+    "set": "Set password",
+    "toast": {
+      "updated": "Password updated",
+      "updatedDescription": "Use your new password next time you sign in.",
+      "set": "Password set",
+      "setDescription": "You can now sign in with your email and password too."
+    },
+    "dialog": {
+      "rule": "Use {{min}}–{{max}} characters.",
+      "setDescription": "Then you can also sign in with your email and this password. Use {{min}}–{{max}} characters.",
+      "current": "Current password",
+      "currentPlaceholder": "Enter current password",
+      "new": "New password",
+      "newPlaceholder": "{{min}}–{{max}} characters",
+      "newHint": "Avoid common passwords.",
+      "sameAsCurrent": "Use a password that is different from your current one.",
+      "confirm": "Confirm new password",
+      "confirmPlaceholder": "Re-enter new password",
+      "mismatch": "Passwords don't match.",
+      "updating": "Updating…",
+      "update": "Update password"
+    }
+  },
+  "security": {
+    "mfaDescription": "Add a second step when you sign in: a {{digits}}-digit code from your authenticator app.",
+    "authenticator": "Authenticator app",
+    "mfaAdded": "Added {{date}} · You'll enter a {{digits}}-digit code when you sign in.",
+    "mfaApps": "Use Google Authenticator, Microsoft Authenticator or 1Password.",
+    "setUp": "Set up",
+    "overview": "Security overview",
+    "protectionsOn": "{{on}} of {{total}} protections on",
+    "viewSessions": "View sessions",
+    "devices_one": "{{count}} device",
+    "devices_other": "{{count}} devices",
+    "toast": {
+      "added": "Authenticator app added",
+      "addedDescription": "Multi-Factor Authentication is now on.",
+      "removed": "Authenticator app removed",
+      "removedDescription": "Multi-Factor Authentication is now off."
+    },
+    "removeDialog": {
+      "title": "Remove authenticator app?",
+      "description": "You'll sign in with just your password, which makes your account less secure.",
+      "keep": "Keep it on",
+      "confirm": "Remove authenticator"
+    }
+  },
+  "mfaSetup": {
+    "title": "Set up authenticator app",
+    "codeTitle": "Enter the {{digits}}-digit code",
+    "scanDescription": "Scan the QR code with your authenticator app, then enter the {{digits}}-digit code it shows.",
+    "codeDescription": "Open your authenticator app and type the code for RAGStudio.",
+    "qrLabel": "QR code for your authenticator app",
+    "cantScan": "Can't scan it?",
+    "manualKey": "Enter this setup key manually in your app.",
+    "copyKey": "Copy setup key",
+    "keyCopied": "Setup key copied",
+    "codeLabel": "{{digits}}-digit code",
+    "codeHint": "Codes refresh every 30 seconds. Enter the newest one from your app.",
+    "checking": "Checking…",
+    "verify": "Verify and turn on",
+    "stepsLabel": "Setup steps",
+    "stepScan": "Scan QR code",
+    "stepCode": "Enter code",
+    "stepDone": "(done)"
+  },
+  "sessions": {
+    "title": "Active sessions",
+    "onlyThis": "Only this device is signed in",
+    "signedIn_one": "{{count}} device signed in to your account",
+    "signedIn_other": "{{count}} devices signed in to your account",
+    "logOutOthers": "Log out all other sessions",
+    "device": "Device",
+    "address": "Address",
+    "location": "Location",
+    "lastActive": "Last active",
+    "actions": "Actions",
+    "live": "• Live",
+    "thisDevice": "This device",
+    "logOut": "Log out",
+    "logOutName": "Log out {{name}}",
+    "tip": "Don't recognize a device? Log it out and change your password.",
+    "logOutDialog": {
+      "title": "Log out “{{name}}”?",
+      "description": "That device will be logged out and will need to sign in again.",
+      "confirm": "Log out device"
+    },
+    "logOutAllDialog": {
+      "title": "Log out all other sessions?",
+      "description_one": "You'll stay signed in here. {{count}} other device will be logged out right away.",
+      "description_other": "You'll stay signed in here. {{count}} other devices will be logged out right away.",
+      "confirm_one": "Log out {{count}} session",
+      "confirm_other": "Log out {{count}} sessions"
+    },
+    "toast": {
+      "loggedOut": "Device logged out",
+      "othersLoggedOut": "Other sessions logged out",
+      "othersDescription_one": "{{count}} device was logged out.",
+      "othersDescription_other": "{{count}} devices were logged out."
+    },
+    "time": {
+      "activeNow": "Active now",
+      "justNow": "Just now",
+      "minutesAgo": "{{minutes}} min ago",
+      "hoursAgo": "{{hours}} h ago"
+    },
+    "name": {
+      "browserOn": "{{browser}} on {{os}}",
+      "browser": "Browser",
+      "computer": "Computer",
+      "phoneOrTablet": "Phone or tablet"
+    }
+  },
+  "linked": {
+    "cardTitle": "Linked social accounts",
+    "cardDescription": "Connect Google or GitHub to sign in with one click.",
+    "connected": "Connected",
+    "connectedOn": "Connected {{date}}",
+    "notConnected": "Not connected",
+    "connect": "Connect",
+    "connecting": "Connecting…",
+    "disconnect": "Disconnect",
+    "howTitle": "How linking works",
+    "how": {
+      "sameEmailTitle": "Same email",
+      "sameEmailText": "If the social account uses your email, just approve the Google or GitHub sign-in. No password needed.",
+      "keepOneTitle": "Keep one way in",
+      "notAdminTitle": "Not for admin accounts",
+      "notAdminText": "Admins sign in with a password and multi-factor authentication only."
+    },
+    "toast": {
+      "connected": "{{provider}} connected",
+      "disconnected": "{{provider}} disconnected"
+    },
+    "dialog": {
+      "title": "Disconnect {{provider}}?",
+      "description": "You won't be able to sign in with {{provider}} anymore. You'll still sign in with {{others}}.",
+      "confirm": "Disconnect {{provider}}",
+      "account": "Account",
+      "connected": "Connected",
+      "otherMethod": "Other sign-in method"
+    }
+  },
+  "delete": {
+    "cardTitle": "Delete your account",
+    "cardDescription": "You have {{days}} days to change your mind. After that, deletion is permanent.",
+    "timeline": {
+      "nowTitle": "Immediately",
+      "nowText": "Your account becomes PENDING DELETION and all published chatbots go offline. Guests see “{{message}}”.",
+      "withinTitle": "Within {{days}} days",
+      "withinText": "Sign in to see a “Restore account” screen. Restored chatbots come back as PAUSED until you resume them.",
+      "afterTitle": "After {{days}} days",
+      "afterText": "Your account, chatbots, documents, indexes and conversation logs are permanently deleted."
+    },
+    "retypeNote": "You'll be asked to retype your email to confirm.",
+    "button": "Delete account",
+    "summary": {
+      "title": "What will be deleted",
+      "description": "Everything in your workspace",
+      "chatbots": "Chatbots",
+      "chatbotsValue": "{{total, number}} ({{live, number}} live)",
+      "documents": "Documents",
+      "files_one": "{{count, number}} file",
+      "files_other": "{{count, number}} files",
+      "indexes": "Indexes",
+      "logs": "Conversation logs",
+      "messages_one": "{{count, number}} message",
+      "messages_other": "{{count, number}} messages"
+    },
+    "dialog": {
+      "title": "Delete your account?",
+      "liveOffline_one": "Your {{count}} live chatbot goes offline right away.",
+      "liveOffline_other": "Your {{count}} live chatbots go offline right away.",
+      "restoreNote": "You can restore your account by signing in within {{days}} days.",
+      "typeToConfirm": "Type {{email}} to confirm",
+      "confirm": "Delete my account"
+    }
+  },
+  "changeEmail": {
+    "title": "Change email",
+    "step1": "Step 1 of 2 · Enter the new email you want to use.",
+    "current": "Current email",
+    "new": "New email",
+    "newHint": "You will sign in with this email from now on.",
+    "again": "Type the new email again",
+    "againHint": "A typo could lock you out of your account.",
+    "mismatch": "The two emails don't match.",
+    "confirmTitle": "Confirm it's you",
+    "step2": "Step 2 of 2 · Change your email to {{email}}.",
+    "warningsTitle": "When you change your email:",
+    "warnings": {
+      "immediate": "Your email changes right away.",
+      "unlinked": "Google and GitHub are unlinked from this account.",
+      "signedOut": "You are signed out on every device. Sign in again with the new email and your password."
+    },
+    "setPassword": "Set a password",
+    "currentPassword": "Current password",
+    "passwordPlaceholder": "Enter your current password",
+    "passwordHint": "Enter your password to confirm the change.",
+    "changing": "Changing…",
+    "submit": "Change email"
+  },
+  "photo": {
+    "title": "Change profile photo",
+    "description": "JPG or PNG, up to {{size}}. Square photos work best.",
+    "cropTitle": "Crop your photo",
+    "cropDescription": "Drag to reposition. The circle is what others see.",
+    "current": "Current photo. It stays until you save a new one.",
+    "chooseAnother": "Choose another",
+    "save": "Save photo",
+    "tooLarge": "This photo is {{size}}. The limit is {{limit}}.",
+    "cantOpen": "This file can't be opened as a photo.",
+    "dragHere": "Drag a photo here",
+    "orChoose": "or choose one from your device",
+    "chooseFile": "Choose file",
+    "chooseLabel": "Choose a photo",
+    "positionLabel": "Photo position. Drag, or use the arrow keys, to move the photo.",
+    "zoom": "Zoom",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "reset": "Reset position and zoom",
+    "preview": "Preview",
+    "previewTitle": "Profile photo"
+  },
+  "admin": {
+    "title": "Security setting",
+    "description": "Password and sessions for {{email}}.",
+    "descriptionLoading": "Password and sessions",
+    "enabled": "Enabled",
+    "disabled": "Disabled"
+  },
+  "errors": {
+    "password": {
+      "INVALID_CURRENT_PASSWORD": "Your current password is incorrect.",
+      "PASSWORD_POLICY_VIOLATION": "This password doesn't meet the password rules. Try a different one.",
+      "PASSWORD_CHANGE_FAILED": "We couldn't update your password. Please try again.",
+      "PASSWORD_ALREADY_SET": "Your account already has a password. Reload the page to change it."
+    },
+    "email": {
+      "INVALID_CURRENT_PASSWORD": "Your current password is incorrect.",
+      "EMAIL_IN_USE": "This email is already in use.",
+      "EMAIL_INVALID": "Enter a valid email address.",
+      "EMAIL_CHANGE_FAILED": "We couldn't change your email. Please try again.",
+      "EMAIL_UNCHANGED": "This is already your email.",
+      "PASSWORD_REQUIRED": "Set a password for your account first, then change your email.",
+      "ACCOUNT_NOT_ACTIVE": "Restore your account first, then change your email.",
+      "EMAIL_CHANGE_UNAVAILABLE": "We couldn't change your email right now. Try again later.",
+      "UNAUTHENTICATED": "Your session has ended. Sign in again, then change your email."
+    },
+    "profile": {
+      "VALIDATION_FAILED": "Some of these details aren't valid. Check them and try again.",
+      "PROFILE_SAVE_FAILED": "We couldn't save your profile. Please try again."
+    },
+    "session": {
+      "SESSIONS_LOAD_FAILED": "We couldn't load your sessions. Please try again in a moment.",
+      "SESSION_LOGOUT_FAILED": "We couldn't log out that session. Please try again."
+    },
+    "delete": {
+      "EMAIL_MISMATCH": "That doesn’t match your account email.",
+      "INVALID_STATUS_TRANSITION": "This account can’t be deleted right now.",
+      "ADMIN_ACCOUNT_DELETION_NOT_ALLOWED": "Admin accounts can’t be deleted here.",
+      "DELETE_FAILED": "We couldn't delete your account. Please try again."
+    },
+    "restore": {
+      "RESTORE_WINDOW_EXPIRED": "The time to restore this account has passed.",
+      "INVALID_STATUS_TRANSITION": "This account can’t be restored right now.",
+      "RESTORE_FAILED": "We couldn't restore your account. Please try again."
+    },
+    "photo": {
+      "AVATAR_TOO_LARGE": "This photo is too large. The limit is 2 MB.",
+      "UNSUPPORTED_AVATAR_TYPE": "Choose a JPG or PNG photo.",
+      "VALIDATION_FAILED": "This photo can't be used. Try another one.",
+      "STORAGE_UNAVAILABLE": "Photos can't be saved right now. Please try again later.",
+      "PHOTO_SAVE_FAILED": "We couldn't save your photo. Please try again.",
+      "PHOTO_REMOVE_FAILED": "We couldn't remove your photo. Please try again."
+    },
+    "mfaSetup": {
+      "MFA_CODE_INVALID": "That code didn't work. Enter the newest code from your app.",
+      "MFA_ALREADY_ON": "An authenticator app is already set up on this account.",
+      "MFA_SETUP_FAILED": "We couldn't set up the authenticator app. Please try again."
+    },
+    "link": {
+      "LAST_SIGN_IN_METHOD": "You can't disconnect your only sign-in method. Set a password first.",
+      "LINK_FAILED": "We couldn't connect that account. Please try again.",
+      "UNLINK_FAILED": "We couldn't disconnect that account. Please try again.",
+      "MFA_REMOVE_FAILED": "We couldn't remove the authenticator app. Please try again.",
+      "LINKED_LOAD_FAILED": "We couldn't load your linked accounts. Please try again in a moment."
+    }
+  }
+}

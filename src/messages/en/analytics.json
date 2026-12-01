@@ -1,0 +1,211 @@
+{
+  "title": "Analytics",
+  "tabsLabel": "Analytics sections",
+  "tabs": {
+    "overview": "Overview",
+    "answer-quality": "Answer quality",
+    "usage": "Usage and quota"
+  },
+  "descriptions": {
+    "bot": "Messages, sessions and channel activity for your chatbot.",
+    "usage": "Account-wide usage and quota across all your chatbots."
+  },
+  "channels": {
+    "public-link": "Public link",
+    "web-widget": "Web widget",
+    "telegram": "Telegram",
+    "playground": "Playground"
+  },
+  "chatbotStatus": {
+    "DRAFT": "DRAFT",
+    "PENDING": "PENDING",
+    "ACTIVE": "ACTIVE",
+    "PAUSED": "PAUSED",
+    "DISABLED": "DISABLED"
+  },
+  "reportStatus": {
+    "OPEN": "OPEN",
+    "RESOLVED": "RESOLVED",
+    "DISMISSED": "DISMISSED"
+  },
+  "reportStatusOption": {
+    "OPEN": "Open",
+    "RESOLVED": "Resolved",
+    "DISMISSED": "Dismissed"
+  },
+  "reportReason": {
+    "INACCURATE": "INACCURATE",
+    "UNHELPFUL": "UNHELPFUL"
+  },
+  "reportReasonOption": {
+    "INACCURATE": "Inaccurate",
+    "UNHELPFUL": "Unhelpful"
+  },
+  "common": {
+    "clearFilters": "Clear filters",
+    "all": "All",
+    "allChatbots": "All chatbots",
+    "noChatbots": "You have no chatbots yet. Create one to see its analytics here.",
+    "loading": "Loading analytics",
+    "loadFailed": "We couldn't load your analytics. Please try again.",
+    "sectionFailed": "We couldn't load this part.",
+    "unavailable": "Unavailable",
+    "retry": "Try again",
+    "signInAgain": "Your session has expired. Please sign in again.",
+    "signIn": "Sign in",
+    "close": "Close",
+    "chatbot": "Chatbot",
+    "chatbotPrefix": "Chatbot:",
+    "status": "Status",
+    "statusPrefix": "Status:",
+    "reason": "Reason",
+    "reasonPrefix": "Reason:",
+    "page": "Page {{page, number}}",
+    "prev": "Prev",
+    "next": "Next",
+    "previousPage": "Go to previous page",
+    "nextPage": "Go to next page",
+    "utc": "(UTC)",
+    "noValue": "—"
+  },
+  "filter": {
+    "showingData": "Showing data for {{scope}}",
+    "showingReports": "Showing reports for {{scope}}",
+    "allScope_one": "all {{count, number}} chatbot",
+    "allScope_other": "all {{count, number}} chatbots"
+  },
+  "overview": {
+    "totalMessages": "Total messages",
+    "last12Weeks": "last 12 weeks",
+    "answered": "Answered",
+    "unansweredReplies": "Unanswered replies",
+    "activeSessions": "Active chat sessions",
+    "live": "Live",
+    "liveNow": "chatting right now",
+    "sessions": "Sessions",
+    "guestsThisMonth": "Guests this month",
+    "knowledgeBase": "Knowledge base",
+    "indexed": "Indexed",
+    "documents": "documents",
+    "accountStorage": "Account storage used",
+    "indexSize": "Index size",
+    "channelBreakdown": "Channel breakdown",
+    "noComparison": "New",
+    "updated": "Updated {{ago}}",
+    "justNow": "just now",
+    "ago": {
+      "minutes": "{{count, number}} min ago",
+      "hours": "{{count, number}} hr ago",
+      "days_one": "{{count, number}} day ago",
+      "days_other": "{{count, number}} days ago"
+    }
+  },
+  "trend": {
+    "title": "Message trend",
+    "subtitle": "Messages and sessions · {{period}}",
+    "messages": "Messages",
+    "sessions": "Sessions",
+    "timeRange": "Time range",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "periodDaily": "last 14 days",
+    "periodWeekly": "last 8 weeks",
+    "periodMonthly": "last 6 months",
+    "utc": "(UTC)"
+  },
+  "channelBreakdown": {
+    "title": "Channel breakdown",
+    "subtitle": "Messages and sessions per channel · last 14 days",
+    "messagesShare_one": "{{count, number}} message · {{percent}}%",
+    "messagesShare_other": "{{count, number}} messages · {{percent}}%",
+    "sessions_one": "{{count, number}} session",
+    "sessions_other": "{{count, number}} sessions",
+    "messages": "messages"
+  },
+  "languages": {
+    "km": "Khmer",
+    "en": "English",
+    "ko": "Korean"
+  },
+  "languageBreakdown": {
+    "title": "Language breakdown",
+    "subtitle": "Guest messages per reply language · last 14 days",
+    "messagesShare_one": "{{count, number}} message · {{percent}}%",
+    "messagesShare_other": "{{count, number}} messages · {{percent}}%",
+    "messages": "messages"
+  },
+  "answerQuality": {
+    "feedbackTitle": "Answer feedback",
+    "feedbackSubtitle": "Guest ratings · last 14 days",
+    "unansweredTitle": "Unanswered questions",
+    "unansweredSubtitle": "Bot replied \"I couldn't find that\"",
+    "questionsCount_one": "{{count, number}} question",
+    "questionsCount_other": "{{count, number}} questions",
+    "timesCount_one": "{{count, number}} time",
+    "timesCount_other": "{{count, number}} times",
+    "viewAll": "View all unanswered questions",
+    "noUnanswered": "No unanswered questions yet.",
+    "helpfulRate": "helpful rate",
+    "helpful": "Helpful",
+    "notHelpful": "Not helpful",
+    "reportedTitle": "Reported answers",
+    "reportedSummary": "Guest reports · {{open, number}} open, {{resolved, number}} resolved, {{dismissed, number}} dismissed",
+    "noReports": "No reported answers yet.",
+    "noMatch": "No reported answers match these filters.",
+    "noComment": "No comment",
+    "columns": {
+      "question": "Question",
+      "botAnswer": "Bot answer",
+      "comment": "Comment",
+      "reason": "Reason",
+      "channel": "Channel",
+      "date": "Date",
+      "status": "Status"
+    }
+  },
+  "reportDrawer": {
+    "title": "Reported answer",
+    "noComment": "The guest left no comment."
+  },
+  "usage": {
+    "planUsage": "Plan usage",
+    "byChatbot": "Usage by chatbot",
+    "byChatbotSubtitle": "Documents, storage, index size and messages per chatbot",
+    "total": "Total",
+    "chatbots": "Chatbots",
+    "storage": "Storage",
+    "botsQuota": "/ {{max, number}} chatbots",
+    "remaining": "{{count, number}} remaining on your plan",
+    "free": "{{value}} free",
+    "columns": {
+      "chatbot": "Chatbot",
+      "documents": "Documents",
+      "storage": "Storage",
+      "indexSize": "Index size",
+      "messages": "Messages"
+    }
+  },
+  "unanswered": {
+    "title": "All unanswered questions",
+    "subtitle": "Questions your bot couldn't answer from the knowledge base",
+    "total": "{{count}} total",
+    "dateRange": "Date range",
+    "datePrefix": "Date:",
+    "ranges": {
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      "90d": "Last 90 days"
+    },
+    "noMatch": "No unanswered questions match these filters.",
+    "itemLabel": "questions",
+    "columns": {
+      "question": "Question",
+      "lastBotReply": "Last bot reply",
+      "channel": "Channel",
+      "times": "Times",
+      "lastAsked": "Last asked"
+    },
+    "showing": "Showing {{shown}} of {{total}} questions"
+  }
+}

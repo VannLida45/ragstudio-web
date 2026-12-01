@@ -1,0 +1,267 @@
+{
+  "title": "Channels",
+  "description": "Connect your assistants to the places your audience uses.",
+  "loading": "Loading channels",
+  "overviewText": "All channels for this chatbot at a glance. Select a channel to manage its settings.",
+  "manageText": "Publish this chatbot on a public link, your website, or Telegram. Each channel shows its status and messages this week.",
+  "loadError": {
+    "list": "We could not load your chatbots",
+    "detail": "We could not load this chatbot"
+  },
+  "picker": {
+    "label": "Selected chatbot",
+    "placeholder": "Select a chatbot"
+  },
+  "empty": {
+    "title": "Select a chatbot to manage its channels",
+    "text": "Choose a chatbot above to see its channels — Public Share Link, Web Widget and Telegram — with their status and messages this week."
+  },
+  "names": {
+    "LINK": "Public Share Link",
+    "WIDGET": "Web Widget",
+    "TELEGRAM": "Telegram"
+  },
+  "summary": {
+    "LINK": "Guests chat on a hosted page via a shareable link",
+    "WIDGET": "Chat bubble embedded on {{site}}",
+    "yourWebsite": "your website",
+    "TELEGRAM": "Connect a Telegram bot with its bot token"
+  },
+  "state": {
+    "LIVE": "Live",
+    "ENABLED": "Enabled",
+    "CONNECTED": "Connected",
+    "OFF": "Off",
+    "EXPIRED": "Expired",
+    "BOT_OFFLINE": "Not live",
+    "ERROR": "Error"
+  },
+  "attention": {
+    "EXPIRED": "link expired",
+    "BOT_OFFLINE": "chatbot not active",
+    "ERROR": "token error"
+  },
+  "offline": {
+    "lead": "Guests can't use this link yet",
+    "expired": "This link has expired. Set a later date, or clear it so the link never expires, then save.",
+    "PAUSED": "Chatbot is paused: guests can't chat until you resume it.",
+    "DRAFT": "Chatbot is in draft: add a document and publish it before guests can chat.",
+    "PENDING": "Chatbot is not published yet: publish it before guests can chat.",
+    "DISABLED": "An admin disabled this chatbot, so guests can't chat.",
+    "other": "Guests can't chat until the chatbot is active."
+  },
+  "lastSeen": {
+    "never": "Never",
+    "justNow": "Just now",
+    "minutes": "{{count, number}} min ago",
+    "hours_one": "{{count, number}} hour ago",
+    "hours_other": "{{count, number}} hours ago"
+  },
+  "overview": {
+    "liveChannels": "Live channels",
+    "ofChannels_one": "of {{count, number}} channel",
+    "ofChannels_other": "of {{count, number}} channels",
+    "messagesThisWeek": "Messages this week",
+    "vsLastWeek": "{{delta}}% vs last week",
+    "needsAttention": "Needs attention",
+    "allFine": "All channels are fine",
+    "attentionItem": "{{name}} · {{reason}}",
+    "caption": "Channels of this chatbot",
+    "columns": {
+      "channel": "Channel",
+      "status": "Status",
+      "messages": "Messages this week",
+      "lastActivity": "Last activity"
+    },
+    "thisWeek": "This week",
+    "linkExpired": "Link has expired",
+    "linkOff": "Link is turned off",
+    "noLink": "No link yet",
+    "widgetOff": "Widget is turned off",
+    "notConnected": "Not connected",
+    "stoppedReceiving": "Stopped receiving {{date}}"
+  },
+  "card": {
+    "toggleSettings": "Show or hide {{name}} settings",
+    "inboundMessages_one": "{{count, number}} inbound message this week",
+    "inboundMessages_other": "{{count, number}} inbound messages this week",
+    "created": "Created {{date}}",
+    "connected": "Connected {{date}}",
+    "enable": "Enable",
+    "disable": "Disable"
+  },
+  "color": {
+    "trigger": "{{label}}: {{value}}",
+    "shade": "{{label}} shade",
+    "hue": "{{label}} hue",
+    "hexValue": "{{label}} hex value",
+    "hex": "Hex"
+  },
+  "link": {
+    "settings": "Link settings",
+    "pageTitle": "Page title",
+    "pageTitlePlaceholder": "e.g. {{name}}",
+    "expiry": "Expiry date (optional)",
+    "themeColor": "Theme color",
+    "brandingNote": "Guests see these on the link page. Save to apply them.",
+    "save": "Save link settings",
+    "saveAndGenerate": "Save and generate link",
+    "guestLink": "Guest link",
+    "noLink": "No public link yet. Save your settings to generate a guest link.",
+    "preparing": "Preparing the guest link…",
+    "disabledNote": "This link is disabled. Guests who open it see “This link is not available”.",
+    "guestUrl": "Guest URL",
+    "copy": "Copy link",
+    "openPreview": "Open guest preview ↗",
+    "regenerate": "Regenerate",
+    "regenerateTitle": "Regenerate the guest link?",
+    "regenerateText": "The old link and every printed QR code stop working right away. Guests need the new link.",
+    "regenerateNote": "Regenerate creates a new link. The old link stops working.",
+    "expiresOn": "This link expires on {{date}}.",
+    "expiredOn": "This link expired on {{date}}. Pick a new expiry date (or clear it) and save to open it again.",
+    "showQr": "Show QR code",
+    "qrTitle": "QR code for your public link",
+    "qrText": "Guests can scan this code with their phone to open the chat page.",
+    "downloadPng": "Download PNG",
+    "feedback": {
+      "generated": "Guest link generated and switched on.",
+      "saved": "Link settings saved.",
+      "copied": "Link copied.",
+      "enabled": "Link enabled. Guests can open it now.",
+      "enabledOffline": "Link enabled. {{note}}",
+      "disabled": "Link disabled. Guests now see “This link is not available”.",
+      "regenerated": "New link generated. The old link no longer works.",
+      "expired": "This link has expired. Pick a new expiry date (or clear it) and save first."
+    }
+  },
+  "widget": {
+    "settings": "Widget settings",
+    "title": "Widget title",
+    "primaryColor": "Primary color",
+    "brandingNote": "Guests see these in the chat bubble. Save to apply them.",
+    "allowedDomains": "Allowed domains",
+    "addDomain": "Add domain",
+    "domainsHint": "The port does not matter, so one entry covers every port. To test on your own machine, add lvh.me and open your site at lvh.me:3000.",
+    "noDomains": "No allowed domains configured.",
+    "removeDomain": "Remove {{domain}}",
+    "save": "Save and generate widget code",
+    "embedCode": "Embed code",
+    "noEmbedCode": "Add at least one allowed domain, then save to generate the JavaScript code.",
+    "embedPreparing": "Preparing the embed code…",
+    "copyCode": "Copy code",
+    "enableBeforePaste": "Click Enable before you paste this. While the widget is off, every chat on your website is refused.",
+    "disabledNote": "This widget is disabled. It no longer appears on your website until you enable it again.",
+    "liveNote": "Paste the snippet before </body> on your website. The widget appears on allowed domains only.",
+    "preview": {
+      "title": "Live preview",
+      "text": "Updates as you change the settings",
+      "note": "Primary color {{color}} · Position: {{position}}",
+      "bottomRight": "Bottom Right",
+      "textLive": "Press the bubble to chat with your widget, as a visitor does.",
+      "frameTitle": "Widget preview",
+      "open": "Open the widget preview",
+      "close": "Close the widget preview",
+      "needsCode": "Save and generate the widget code to chat here.",
+      "needsEnable": "Enable the widget to chat here.",
+      "needsDomain": "Add an allowed domain and save, then you can chat here.",
+      "textTry": "Chat with your widget here before you put it on a website. Test messages count as Playground.",
+      "notReady": "Publish this chatbot to try it here.",
+      "loadFailed": "The preview could not load. Refresh the page to try again.",
+      "loading": "Loading…"
+    },
+    "install": {
+      "title": "How to install",
+      "summaryOpen": "{{count, number}} steps · about 2 minutes",
+      "summaryClosed": "{{count, number}} steps · Paste the snippet before </body> on your website",
+      "hide": "Hide steps",
+      "show": "Show steps",
+      "steps": {
+        "copy": {
+          "title": "Copy the embed code",
+          "text": "Click Copy code above. The snippet already includes your chatbot ID — don't edit it."
+        },
+        "paste": {
+          "title": "Paste it before the closing body tag",
+          "text": "Add the snippet to every page where the chat bubble should appear, just before </body>."
+        },
+        "domain": {
+          "title": "Make sure your domain is allowed",
+          "text": "The widget only loads on domains listed in Allowed domains (e.g. shop.example.com). Add staging domains too if you test there."
+        },
+        "publish": {
+          "title": "Publish and test",
+          "text": "Save your site and refresh. The chat bubble appears in the position you chose."
+        }
+      }
+    },
+    "feedback": {
+      "generated": "Widget code generated.",
+      "saved": "Widget settings saved.",
+      "codeCopied": "Embed code copied.",
+      "enabled": "Widget enabled. It can take a few minutes before your website starts answering.",
+      "enabledOffline": "Widget enabled. {{note}}",
+      "disabled": "Widget disabled. Your website can keep answering for a few minutes before it stops.",
+      "domainAdded": "{{domain}} will be added when you save.",
+      "domainRemoved": "{{domain}} will be removed when you save."
+    }
+  },
+  "telegram": {
+    "settings": "Telegram settings",
+    "statusConnected": "Status: CONNECTED — webhook connected automatically.",
+    "statusDisconnected": "Status: DISCONNECTED",
+    "statusError": "Status: ERROR — {{error}} Check the token and enter it again.",
+    "token": "Telegram bot token",
+    "tokenPlaceholder": "Paste your bot token",
+    "connect": "Connect",
+    "disconnect": "Disconnect",
+    "disconnectTitle": "Disconnect Telegram?",
+    "disconnectText": "Your bot will stop answering messages on Telegram right away. The bot token will be removed. To connect again, paste the token again.",
+    "howToConnect": "How to connect",
+    "steps": {
+      "create": "Create a bot using @BotFather.",
+      "copy": "Copy the bot token.",
+      "paste": "Paste the token here and click Connect.",
+      "webhook": "The webhook connects automatically."
+    },
+    "showQr": "Show QR code"
+  },
+  "feedback": {
+    "copyFailed": "Could not copy. Select the text and copy it yourself."
+  },
+  "errors": {
+    "domainInvalid": "Enter a domain like example.com, www.example.com or *.example.com.",
+    "domainLocalhost": "localhost cannot be added. To test on your own machine, add lvh.me and open your site at lvh.me:3000 instead.",
+    "domainRequired": "Enter a domain to add.",
+    "domainSpaces": "A domain cannot contain spaces.",
+    "domainWww": "Write www. with three w's, or leave the prefix out.",
+    "domainDuplicate": "That domain is already in the list.",
+    "domainsRequired": "Add at least one domain. The widget only loads on the domains you list here.",
+    "expiryInPast": "Pick an expiry date in the future, or leave it empty so the link never expires.",
+    "titleRequired": "Enter a page title. Guests see it at the top of the chat page.",
+    "titleCharacters": "Use letters, numbers and spaces only.",
+    "titleTooLong": "Keep the page title to {{max, number}} characters or fewer.",
+    "tokenFormat": "This doesn't look like a bot token.",
+    "colorInvalid": "Pick a color like #1a73e8.",
+    "brandingNoLink": "Generate the link first, then its page title and color can be saved.",
+    "brandingSaveFailed": "We couldn't save the page title and color. Please try again."
+  },
+  "actionErrors": {
+    "INVALID_STATUS_TRANSITION": "That is not possible from the chatbot's current status. Reload the page and try again.",
+    "CHATBOT_NOT_FOUND": "This chatbot no longer exists.",
+    "CHANNEL_NOT_FOUND": "This channel is not set up yet.",
+    "ALLOWED_DOMAIN_INVALID": "One of the domains is not valid. Use a domain such as help.example.com.",
+    "TELEGRAM_TOKEN_INVALID": "Telegram refused that token. Check it in BotFather and paste it again.",
+    "TELEGRAM_ALREADY_CONNECTED": "This chatbot already has a Telegram bot. Disconnect it first.",
+    "TELEGRAM_CONNECT_SUPERSEDED": "Another connection was made while this one was saving. Reload the page.",
+    "ACCOUNT_SERVICE_UNAVAILABLE": "We could not check your plan just now. Please try again in a moment.",
+    "VALIDATION_FAILED": "Please check the settings, then save again.",
+    "NETWORK_ERROR": "The server could not be reached. Please try again in a moment.",
+    "INTERNAL_ERROR": "The server could not finish that. Please try again in a moment.",
+    "INVALID_RESPONSE": "The server sent an answer we could not read. Please try again in a moment.",
+    "UNAUTHENTICATED": "Your session has ended. Please sign in again.",
+    "UNAUTHORIZED": "Your session has ended. Please sign in again.",
+    "HTTP_401": "Your session has ended. Please sign in again.",
+    "USER_NOT_REGISTERED": "Your account is not set up yet. Please sign out and sign in again.",
+    "fallback": "Something went wrong on our side. Please try again in a moment."
+  }
+}

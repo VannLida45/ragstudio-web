@@ -1,0 +1,447 @@
+{
+  "page": {
+    "title": "챗봇",
+    "description": "AI 어시스턴트를 만들고, 관리하고, 설정하세요."
+  },
+  "actions": {
+    "create": "챗봇 만들기",
+    "delete": "챗봇 삭제"
+  },
+  "statusLabel": {
+    "DRAFT": "초안",
+    "PENDING": "대기 중",
+    "ACTIVE": "활성",
+    "PAUSED": "일시 중지됨",
+    "DISABLED": "비활성화됨"
+  },
+  "documentStatus": {
+    "QUEUED": "대기열",
+    "PROCESSING": "처리 중",
+    "READY": "준비됨",
+    "FAILED": "실패"
+  },
+  "channelName": {
+    "LINK": "공개 링크",
+    "WIDGET": "웹 위젯",
+    "TELEGRAM": "Telegram"
+  },
+  "tone": {
+    "PROFESSIONAL": "전문적",
+    "FRIENDLY": "친근함",
+    "CASUAL": "편안함",
+    "FORMAL": "격식체",
+    "CUSTOM": "사용자 지정"
+  },
+  "language": {
+    "AUTO": "자동 감지",
+    "KM": "크메르어",
+    "EN": "영어",
+    "KO": "한국어"
+  },
+  "answerLength": {
+    "CONCISE": "간결하게",
+    "DETAILED": "자세하게"
+  },
+  "formatting": {
+    "RICH_TEXT": "서식 있는 텍스트",
+    "PLAIN_TEXT": "일반 텍스트만"
+  },
+  "searchMode": {
+    "HYBRID": "하이브리드",
+    "SEMANTIC": "의미 기반",
+    "KEYWORD": "키워드"
+  },
+  "dates": {
+    "created": "생성일 {{date}}",
+    "updated": "수정일 {{date}}",
+    "paused": "일시 중지일 {{date}}",
+    "disabled": "비활성화일 {{date}}"
+  },
+  "modelNotAvailable": "사용할 수 없음",
+  "tabs": {
+    "label": "챗봇 섹션",
+    "overview": "개요",
+    "knowledgeBase": "지식 베이스",
+    "configuration": "설정",
+    "analytics": "분석"
+  },
+  "breadcrumb": {
+    "label": "이동 경로"
+  },
+  "loading": {
+    "list": "챗봇을 불러오는 중",
+    "create": "챗봇 만들기를 불러오는 중",
+    "chatbot": "챗봇을 불러오는 중",
+    "overview": "개요를 불러오는 중"
+  },
+  "loadError": {
+    "listTitle": "챗봇을 불러오지 못했습니다",
+    "detailTitle": "이 챗봇을 불러오지 못했습니다",
+    "createTitle": "만들기 양식을 열지 못했습니다",
+    "signedOut": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "offline": "서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "notRegistered": "계정이 아직 설정되지 않았습니다. 로그아웃한 뒤 다시 로그인하세요.",
+    "other": "서버에 문제가 발생했습니다. 잠시 후 다시 시도하세요.",
+    "retry": "다시 시도",
+    "signIn": "다시 로그인"
+  },
+  "errors": {
+    "fallback": "서버에 문제가 발생했습니다. 잠시 후 다시 시도하세요.",
+    "PUBLISH_CHECKLIST_FAILED": "이 챗봇은 아직 게시할 수 없습니다. 준비된 문서, 모델, 채널이 필요합니다.",
+    "INVALID_STATUS_TRANSITION": "챗봇의 현재 상태에서는 할 수 없는 작업입니다. 페이지를 새로 고친 뒤 다시 시도하세요.",
+    "CHATBOT_NOT_FOUND": "이 챗봇은 더 이상 존재하지 않습니다.",
+    "QUOTA_EXCEEDED": "챗봇 한도에 도달했습니다. 새로 만들려면 먼저 하나를 삭제하세요.",
+    "MODEL_NOT_FOUND": "해당 모델은 더 이상 사용할 수 없습니다. 다른 모델을 선택하세요.",
+    "MODEL_DISABLED": "해당 모델은 꺼져 있습니다. 다른 모델을 선택하세요.",
+    "CONTEXT_WINDOW_EXCEEDED": "컨텍스트 크기가 모델의 허용 범위보다 큽니다. 고급 설정에서 값을 낮추세요.",
+    "SETTING_OUT_OF_RANGE": "고급 설정 중 하나가 허용 범위를 벗어났습니다.",
+    "STARTER_QUESTION_LIMIT_REACHED": "이 챗봇은 이미 허용된 최대 개수의 시작 질문이 있습니다. 먼저 하나를 제거하세요.",
+    "STARTER_QUESTION_ORDER_INVALID": "저장하는 동안 시작 질문이 변경되었습니다. 페이지를 새로 고친 뒤 다시 저장하세요.",
+    "STARTER_QUESTION_NOT_FOUND": "저장하는 동안 시작 질문 하나가 제거되었습니다. 페이지를 새로 고친 뒤 다시 저장하세요.",
+    "SETTING_NOT_ALLOWED": "설정 중 하나는 이 챗봇에 허용되지 않습니다.",
+    "CUSTOM_TONE_REQUIRED": "원하는 어조를 설명하거나 기본 어조를 선택하세요.",
+    "ACCOUNT_SERVICE_UNAVAILABLE": "지금은 요금제를 확인할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "NAME_CONFIRMATION_MISMATCH": "입력한 이름이 챗봇 이름과 일치하지 않습니다.",
+    "VALIDATION_FAILED": "이름과 설명을 확인한 뒤 다시 저장하세요.",
+    "NETWORK_ERROR": "서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "INTERNAL_ERROR": "서버에서 작업을 완료하지 못했습니다. 잠시 후 다시 시도하세요.",
+    "INVALID_RESPONSE": "서버에서 읽을 수 없는 응답을 보냈습니다. 잠시 후 다시 시도하세요.",
+    "UPLOAD_FAILED": "파일을 보낼 수 없습니다. 연결을 확인한 뒤 다시 시도하세요.",
+    "STORAGE_LIMIT_REACHED": "저장 용량 한도에 도달했습니다. 문서를 삭제해 공간을 확보하세요.",
+    "FILE_TOO_LARGE": "파일이 20 MB보다 큽니다.",
+    "UNSUPPORTED_FILE_TYPE": "색인할 수 없는 파일 형식입니다.",
+    "SCRAPE_TIMEOUT": "스크랩이 예상보다 오래 걸리고 있습니다. 잠시 후 지식 베이스를 확인하세요.",
+    "SCRAPE_FAILED": "페이지를 읽을 수 없습니다. 각 페이지가 공개되어 있고 로그인이 필요하지 않은지 확인하세요.",
+    "UNAUTHENTICATED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "USER_NOT_REGISTERED": "계정이 아직 설정되지 않았습니다. 로그아웃한 뒤 다시 로그인하세요.",
+    "UNAUTHORIZED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "HTTP_401": "세션이 종료되었습니다. 다시 로그인하세요."
+  },
+  "list": {
+    "allTitle": "모든 챗봇",
+    "allDescription": "AI 어시스턴트를 검색하고, 필터링하고, 관리하세요",
+    "noResults": "검색과 일치하는 챗봇이 없습니다.",
+    "emptyTitle": "아직 챗봇이 없습니다.",
+    "emptyText": "챗봇을 만들고 문서를 추가하면, 해당 문서만을 근거로 출처와 함께 답변합니다.",
+    "createFirst": "첫 챗봇 만들기",
+    "itemLabel": "챗봇",
+    "showing": "총 {{total}}개 챗봇 중 {{shown}}개 표시"
+  },
+  "stats": {
+    "total": "전체 챗봇",
+    "totalHint": "모든 채널 기준",
+    "active": "활성",
+    "activeHint": "챗봇의 {{percent}}%",
+    "notLive": "미운영",
+    "notLiveHint": "대기 중, 일시 중지됨 또는 초안",
+    "disabled": "비활성화됨",
+    "disabledHint": "관리자가 비활성화함"
+  },
+  "toolbar": {
+    "search": "봇 이름으로 검색",
+    "filterByStatus": "상태로 필터링",
+    "statusPrefix": "상태:",
+    "allStatuses": "모든 상태",
+    "allShort": "전체",
+    "sortLabel": "챗봇 정렬",
+    "sortPrefix": "정렬:",
+    "sort": {
+      "CREATED_DESC": "최신순",
+      "CREATED_ASC": "오래된순",
+      "NAME_ASC": "이름 (A–Z)",
+      "NAME_DESC": "이름 (Z–A)",
+      "MESSAGES_DESC": "메시지 (많은순)",
+      "MESSAGES_ASC": "메시지 (적은순)"
+    },
+    "clearFilters": "필터 지우기",
+    "viewLabel": "목록 또는 카드 보기",
+    "listView": "목록 보기",
+    "cardView": "카드 보기"
+  },
+  "table": {
+    "caption": "내 챗봇",
+    "chatbot": "챗봇",
+    "status": "상태",
+    "knowledgeBase": "지식 베이스",
+    "messages": "메시지",
+    "created": "생성일",
+    "updated": "최근 수정일",
+    "docs_other": "문서 {{count, number}}개",
+    "ready": "준비됨",
+    "addDocuments": "문서를 추가하세요",
+    "channels": "채널",
+    "noChannels": "없음",
+    "channel_PUBLIC_LINK": "링크",
+    "channel_WIDGET": "위젯",
+    "channel_TELEGRAM": "텔레그램"
+  },
+  "card": {
+    "messages": "메시지",
+    "documentsReady": "준비된 문서",
+    "viewDetails": "자세히 보기",
+    "ofName": "({{name}})"
+  },
+  "rowMenu": {
+    "actionsFor": "{{name}} 작업"
+  },
+  "header": {
+    "openPlayground": "플레이그라운드 열기",
+    "moreActions": "추가 작업",
+    "moreActionsFor": "{{name}} 추가 작업",
+    "viewAppeal": "이의 제기 상태 보기",
+    "edit": "이름 및 설명 편집",
+    "chatModel": "채팅 모델",
+    "language": "언어",
+    "tone": "어조",
+    "knowledgeBase": "지식 베이스",
+    "channels": "채널",
+    "documentsReady_other": "준비된 문서 {{count, number}}개",
+    "offline": "오프라인",
+    "noChannels": "채널 없음",
+    "channelCount_other": "채널 {{count, number}}개",
+    "publish": "게시",
+    "pause": "일시 중지",
+    "resume": "재개",
+    "requestAppeal": "이의 제기 요청",
+    "needsDocument": "게시하려면 준비된(READY) 문서를 하나 이상 추가하세요.",
+    "needsChannel": "게시하려면 채널을 하나 이상 연결하세요.",
+    "notReadyYet": "이 챗봇은 서버에서 아직 초안 상태입니다. 문서 색인이 끝나면 게시할 수 있습니다 — 잠시 후 새로 고치세요."
+  },
+  "statusDialog": {
+    "publish": {
+      "title": "{{name}}을(를) 게시할까요?",
+      "withChannels": "챗봇이 연결된 채널에서 운영을 시작하고 게스트에게 답변합니다.",
+      "noChannels": "챗봇이 운영을 시작합니다. 게스트가 이용할 수 있도록 채널을 연결하세요.",
+      "confirm": "게시"
+    },
+    "pause": {
+      "title": "{{name}}을(를) 일시 중지할까요?",
+      "withChannels": "챗봇이 모든 채널에서 답변을 중단합니다. 게스트에게는 “This chatbot is paused”가 표시됩니다. 언제든지 재개할 수 있습니다.",
+      "noChannels": "챗봇이 답변을 중단합니다. 언제든지 재개할 수 있습니다.",
+      "confirm": "챗봇 일시 중지"
+    },
+    "resume": {
+      "title": "{{name}}을(를) 재개할까요?",
+      "withChannels": "챗봇이 연결된 채널에서 다시 답변을 시작합니다.",
+      "noChannels": "챗봇이 다시 답변을 시작합니다.",
+      "confirm": "챗봇 재개"
+    }
+  },
+  "deleteDialog": {
+    "title": "챗봇을 삭제할까요?",
+    "warningTitle": "이 작업은 되돌릴 수 없습니다",
+    "warningText_other": "{{name}}을(를) 삭제하면 모든 문서, 벡터 청크, 모든 대화 기록(메시지 {{count, number}}개)이 영구적으로 제거됩니다. 운영 중인 게스트 채널(공개 링크, 웹 위젯)에는 “This chatbot is no longer available!”가 표시됩니다.",
+    "typeToConfirm": "확인하려면 {{name}}을(를) 입력하세요",
+    "matches": "이름이 일치합니다. 이제 이 챗봇을 삭제할 수 있습니다.",
+    "hint": "표시된 챗봇 이름을 정확히 입력하세요."
+  },
+  "editDialog": {
+    "title": "이름 및 설명 편집",
+    "description": "다른 설정은 설정 탭에 있습니다.",
+    "nameLabel": "봇 이름",
+    "namePlaceholder": "봇 이름을 입력하세요",
+    "nameRequired": "봇 이름은 필수입니다.",
+    "nameMax": "최대 {{max}}자.",
+    "descriptionLabel": "설명",
+    "optional": "(선택 사항)",
+    "descriptionHint": "최대 {{max}}자. 대시보드에서 본인에게만 표시됩니다."
+  },
+  "dangerZone": {
+    "title": "위험 구역",
+    "text": "삭제하면 {{name}}과(와) 해당 문서, 벡터 청크, 대화 기록이 영구적으로 제거됩니다. 게스트 채널에는 “This chatbot is no longer available!”가 표시됩니다."
+  },
+  "overview": {
+    "stats": {
+      "messages": "메시지",
+      "noMessages": "아직 메시지가 없습니다",
+      "vsLastWeek": "지난주 대비 +{{percent}}%",
+      "documentsReady": "준비된 문서",
+      "noneYet": "아직 없음",
+      "readyToAnswer": "답변에 사용할 수 있음",
+      "channels": "채널",
+      "unanswered": "미답변",
+      "noQuestions": "아직 질문이 없습니다",
+      "ofQuestions": "질문의 {{percent}}%"
+    },
+    "channelHint": {
+      "notConnected": "연결되지 않음",
+      "ACTIVE": "모두 운영 중",
+      "PAUSED": "일시 중지됨 – 답변하지 않음",
+      "DISABLED": "비활성화됨 – 답변하지 않음",
+      "PENDING": "승인 대기 중",
+      "DRAFT": "게시되지 않음"
+    },
+    "knowledgeBase": {
+      "title": "지식 베이스",
+      "manage": "문서 관리",
+      "caption": "이 지식 베이스의 문서",
+      "empty": "아직 문서가 없습니다.",
+      "showing": "총 {{total}}개 문서 중 {{shown}}개 표시",
+      "name": "이름",
+      "type": "유형",
+      "size": "크기",
+      "chunks": "청크",
+      "status": "상태"
+    },
+    "starter": {
+      "title": "시작 질문",
+      "edit": "편집",
+      "empty": "아직 시작 질문이 없습니다."
+    },
+    "channels": {
+      "title": "채널 · {{total}}개 중 {{connected}}개 연결됨",
+      "manage": "관리",
+      "notConnected": "연결되지 않음",
+      "live": "운영 중",
+      "messages_other": "최근 {{days}}일간 메시지 {{count, number}}개"
+    },
+    "config": {
+      "title": "설정",
+      "edit": "편집",
+      "chatModel": "채팅 모델",
+      "embeddingModel": "임베딩 모델",
+      "locked": "{{name}} · 잠김",
+      "tone": "어조",
+      "answerLength": "답변 길이",
+      "formatting": "서식",
+      "language": "언어",
+      "autoDetect": "자동 감지 · KM / EN / KO",
+      "temperature": "Temperature",
+      "topKSearch": "Top K · 검색",
+      "maxResponse": "최대 응답 길이",
+      "maxContext": "최대 컨텍스트 크기",
+      "tokens": "{{value}} 토큰",
+      "chunking": "청크 크기 / 중첩",
+      "chunkingValue": "{{size}} / {{overlap}} 토큰",
+      "starterQuestions": "시작 질문",
+      "starterCount": "{{max}}개 중 {{used}}개"
+    }
+  },
+  "messagesCard": {
+    "title": "메시지",
+    "period": "최근 {{days}}일 · {{from}} – {{to}}",
+    "periodEmpty": "최근 {{days}}일",
+    "rangeLabel": "기간",
+    "range": {
+      "7d": "7일",
+      "14d": "14일",
+      "30d": "30일"
+    },
+    "totalVsPrevious": "전체 메시지 · 이전 {{days}}일 대비",
+    "avgPerDay": "일평균",
+    "peak": "최고",
+    "today": "오늘",
+    "tooltip_other": "메시지 {{count, number}}개"
+  },
+  "wizard": {
+    "description": "세 단계입니다. 모든 설정은 나중에 변경할 수 있습니다.",
+    "steps": {
+      "basicTitle": "기본 정보",
+      "basicHint": "이름 및 설명",
+      "modelTitle": "모델 및 동작",
+      "modelHint": "모델, 어조, 언어",
+      "knowledgeTitle": "지식 베이스",
+      "knowledgeHint": "선택 사항, 건너뛸 수 있음"
+    },
+    "stepper": {
+      "step": "{{number}}단계",
+      "current": "{{number}}단계 · 현재"
+    },
+    "stepOf": "{{total}}단계 중 {{step}}단계",
+    "skip": "지금은 건너뛰기",
+    "creating": "만드는 중…",
+    "linksFailed": "링크 {{total}}개 중 {{failed}}개를 가져오지 못했습니다.",
+    "settingsNotSaved": "챗봇은 만들어졌지만 모델 및 동작 설정이 저장되지 않았습니다. 설정 탭을 열어 다시 저장하세요.",
+    "basic": {
+      "intro": "게스트에게 보일 챗봇 이름을 정하고, 무엇에 답변하는지 적어 주세요.",
+      "nameLabel": "봇 이름",
+      "nameHint": "문자, 숫자, 공백만 사용할 수 있습니다. 최대 {{max}}자.",
+      "namePlaceholder": "고객 지원",
+      "descriptionLabel": "설명",
+      "descriptionHint": "최대 {{max}}자. 본인에게만 표시되며 게스트에게는 보이지 않습니다.",
+      "descriptionPlaceholder": "결제, 환불, 계정 관련 질문에 답변합니다.",
+      "draftNote": "새 챗봇은 바로 운영되지 않습니다. 게시하기 전에는 아무것도 공개되지 않습니다."
+    },
+    "model": {
+      "intro": "모델과 챗봇의 답변 방식을 선택하세요."
+    },
+    "knowledge": {
+      "skippable": "이 단계를 건너뛰고 나중에 문서를 추가할 수 있습니다. 챗봇을 게시하려면 준비된 문서가 하나 이상 필요합니다.",
+      "note": "첫 파일이나 링크를 추가하면 이 챗봇이 초안으로 저장되어 색인이 바로 시작됩니다.",
+      "dropzone": "파일을 여기로 끌어오거나 찾아보세요",
+      "fileRules": "{{types}}, 파일당 최대 {{size}} MB.",
+      "rejectedType": "{{types}} 파일이 아닙니다",
+      "rejectedSize": "{{size}} MB보다 큽니다",
+      "importLabel": "URL에서 가져오기",
+      "urlRules": "링크를 {{min}}–{{max}}개 추가하세요. 링크 하나는 한 페이지입니다 — 연결된 다른 페이지는 스크랩하지 않습니다.",
+      "linkLabel": "링크 {{number}}",
+      "removeLink": "링크 {{number}} 제거",
+      "addUrl": "URL 추가",
+      "importNone": "링크 가져오기",
+      "import_other": "링크 {{count}}개 가져오기",
+      "uploading": "업로드 중… {{total}} 중 {{sent}}",
+      "finishing": "마무리 중…",
+      "webPage": "웹 페이지"
+    },
+    "aside": {
+      "preview": "미리 보기",
+      "untitled": "이름 없는 챗봇",
+      "noDescription": "아직 설명이 없습니다",
+      "checklistTitle": "게시 체크리스트",
+      "document": "문서 1개 이상",
+      "documentHint": "3단계",
+      "model": "모델 선택됨",
+      "modelHint": "2단계",
+      "channel": "채널 1개 이상",
+      "channelHint": "만든 후",
+      "done": "(완료)",
+      "notDone": "(미완료)",
+      "publishDisabled": "게시 (먼저 설정을 완료하세요)",
+      "chatModel": "채팅 모델",
+      "tone": "어조",
+      "documents": "문서",
+      "documentsAdded": "{{count}}개 추가됨",
+      "status": "상태"
+    }
+  },
+  "sources": {
+    "title": "추가된 소스 ({{count}})",
+    "caption": "이 챗봇에 추가된 문서와 페이지",
+    "name": "이름",
+    "type": "유형",
+    "size": "크기",
+    "status": "상태",
+    "actions": "작업",
+    "remove": "{{name}} 제거",
+    "uploading": "업로드 중",
+    "scraping": "스크랩 중",
+    "countByStatus": "{{status}} {{count}}개"
+  },
+  "created": {
+    "title": "{{name}}이(가) 만들어졌습니다",
+    "introNoDocuments": "{{name}}은(는) {{status}} 상태입니다 — 문서를 하나 이상 추가한 뒤 채널을 설정하고 게시하세요.",
+    "introIndexing_other": "{{name}}은(는) {{status}} 상태입니다 — 문서 {{count}}개를 색인하고 있습니다. 채널을 설정한 뒤 게시하세요.",
+    "introReady_other": "문서 {{count}}개 중 {{ready}}개가 준비되었습니다. 채널을 설정한 뒤 게시하세요.",
+    "nextSteps": "다음 단계",
+    "documentsAdded": "지식 베이스에 문서가 추가되었습니다",
+    "documentsAddedHint": "{{count}}개 추가됨 · 색인 진행 중",
+    "view": "보기",
+    "addDocuments": "지식 베이스에 문서 추가",
+    "addDocumentsHint": "문서가 없으면 챗봇이 답변할 수 없습니다",
+    "add": "추가",
+    "channel": "채널을 1개 이상 설정",
+    "channelHint": "공개 링크, 웹 위젯 또는 Telegram",
+    "setUp": "설정",
+    "playground": "플레이그라운드에서 답변 테스트",
+    "playgroundHint": "선택 사항이지만 권장합니다",
+    "afterDocuments": "문서 추가 후",
+    "optional": "선택 사항",
+    "publish": "챗봇 게시",
+    "publishHint": "연결된 모든 채널에서 운영됩니다",
+    "afterSetup": "설정 완료 후",
+    "readyProgress": "{{total}}개 중 {{done}}개 준비됨",
+    "backToList": "챗봇 목록으로",
+    "setUpChannel": "채널 설정",
+    "open": "챗봇 열기"
+  }
+}

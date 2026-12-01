@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "main": "메인",
+    "platform": "플랫폼",
+    "analytics": "분석",
+    "chatbots": "챗봇",
+    "playground": "플레이그라운드",
+    "channels": "채널",
+    "platformOverview": "플랫폼 개요",
+    "platformAnalytics": "플랫폼 분석",
+    "users": "사용자",
+    "models": "모델",
+    "moderation": "콘텐츠 검토",
+    "appeals": "이의 제기",
+    "auditLog": "감사 로그 및 모니터링",
+    "security": "보안"
+  },
+  "sidebar": {
+    "expand": "사이드바 펼치기",
+    "collapse": "사이드바 접기",
+    "home": "RAGStudio 홈"
+  },
+  "account": {
+    "menu": "계정 메뉴: {{name}}",
+    "roleUser": "사용자",
+    "roleAdmin": "관리자",
+    "accountAndSecurity": "계정 및 보안",
+    "signOut": "로그아웃"
+  },
+  "signOutDialog": {
+    "title": "로그아웃할까요?",
+    "description": "RAGStudio를 사용하려면 다시 로그인해야 합니다.",
+    "confirm": "로그아웃"
+  },
+  "breadcrumb": {
+    "back": "뒤로 가기"
+  },
+  "site": {
+    "home": "RAGStudio 홈",
+    "howItWorks": "작동 방식",
+    "settings": "설정",
+    "features": "기능",
+    "channels": "채널",
+    "solutions": "솔루션",
+    "docs": "문서",
+    "signIn": "로그인",
+    "signUp": "회원가입",
+    "product": "제품",
+    "account": "계정",
+    "legal": "법적 고지",
+    "terms": "서비스 약관",
+    "privacy": "개인정보 처리방침",
+    "compliance": "규정 준수",
+    "copyright": "© 2026 주권형 문서 수집"
+  }
+}

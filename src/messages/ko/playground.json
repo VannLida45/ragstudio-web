@@ -1,0 +1,115 @@
+{
+  "title": "플레이그라운드",
+  "description": "게시하기 전에 챗봇이 어떻게 답변하는지 테스트하세요.",
+  "loading": "플레이그라운드를 불러오는 중",
+  "loadErrorTitle": "챗봇을 불러오지 못했습니다",
+  "modelNotAvailable": "사용할 수 없음",
+  "breadcrumb": {
+    "chatbots": "챗봇",
+    "playground": "테스트 플레이그라운드"
+  },
+  "picker": {
+    "label": "선택한 챗봇",
+    "placeholder": "챗봇을 선택하세요...",
+    "search": "챗봇 검색…",
+    "noMatch": "일치하는 챗봇이 없습니다."
+  },
+  "empty": {
+    "title": "테스트할 챗봇을 선택하세요",
+    "description": "챗봇 중 하나를 선택해 대화해 보고, 공유하기 전에 답변과 출처를 확인하세요.",
+    "recent": "또는 최근 챗봇을 선택하세요",
+    "test": "테스트"
+  },
+  "bot": {
+    "note": "이 챗봇의 저장된 설정을 사용합니다 · 플레이그라운드는 분석에서 별도 채널로 집계됩니다",
+    "reset": "대화 초기화",
+    "newChat": "새 채팅"
+  },
+  "chat": {
+    "label": "대화",
+    "startTitle": "질문을 입력해 테스트를 시작하세요",
+    "startDescription": "답변은 이 챗봇의 지식 베이스에서만 가져오며, 인용이 함께 표시됩니다."
+  },
+  "composer": {
+    "label": "질문",
+    "placeholder": "질문을 입력하세요...",
+    "placeholderNoChatbot": "먼저 챗봇을 선택하세요...",
+    "send": "질문 보내기",
+    "stop": "답변 중지",
+    "voice": {
+      "start": "질문을 말하기",
+      "stop": "멈추고 말한 내용 사용",
+      "listening": "듣는 중",
+      "denied": "말하려면 브라우저에서 마이크를 허용하세요.",
+      "unsupported": "이 브라우저에서는 음성 입력이 작동하지 않습니다.",
+      "unavailable": "지금은 음성 입력을 사용할 수 없습니다. 입력해 주세요.",
+      "noSpeech": "들리지 않았습니다. 다시 시도하세요."
+    }
+  },
+  "answer": {
+    "answering": "답변 중…",
+    "noAnswer": "답변 없음",
+    "fromDocuments": "문서에서만 가져온 답변",
+    "searching": "지식 베이스 검색 중…",
+    "hideSources": "출처 숨기기",
+    "viewSources": "출처 ({{total}})",
+    "status": {
+      "UNDERSTANDING": "질문을 이해하는 중…",
+      "CHECKING_CONVERSATION": "대화를 확인하는 중…",
+      "SEARCHING": "문서를 검색하는 중…",
+      "READING": "출처를 읽는 중…",
+      "WRITING": "답변을 작성하는 중…",
+      "STILL_WORKING": "아직 작업 중입니다…",
+      "READING_COUNT_one": "출처 {{count, number}}개를 읽는 중…",
+      "READING_COUNT_other": "출처 {{count, number}}개를 읽는 중…"
+    },
+    "stopped": "중지됨",
+    "copy": "답변 복사",
+    "sourcesCount_one": "출처 {{count, number}}개",
+    "sourcesCount_other": "출처 {{count, number}}개"
+  },
+  "sources": {
+    "title": "출처",
+    "passages_other": "구절 {{count, number}}개",
+    "documents_other": "문서 {{count, number}}개",
+    "description": {
+      "FULL_DOCUMENT": "이 답변과 일치한 출처 문서와 구절입니다.",
+      "NAME_ONLY": "이 답변의 출처 문서입니다. 이 챗봇의 출처 표시 설정에 따라 구절은 숨겨집니다.",
+      "HIDDEN": "이 챗봇은 출처를 표시하지 않습니다."
+    },
+    "noLocation": "위치 정보 없음",
+    "open": "열기",
+    "opensInNewTab": "{{name}} (새 탭에서 열림)"
+  },
+  "resetDialog": {
+    "title": "대화를 초기화하시겠습니까?",
+    "description": "이 테스트 세션의 모든 메시지가 지워집니다. 챗봇과 지식 베이스에는 영향이 없습니다."
+  },
+  "toast": {
+    "clearedTitle": "대화가 지워졌습니다",
+    "clearedDescription": "이 테스트 세션의 모든 메시지가 삭제되었습니다."
+  },
+  "unavailable": {
+    "draftTitle": "초안 상태의 챗봇은 플레이그라운드를 사용할 수 없습니다",
+    "disabledTitle": "비활성화된 챗봇은 플레이그라운드를 사용할 수 없습니다",
+    "draftReason": "여기에서 테스트하려면 문서를 추가하고 이 챗봇을 게시하세요.",
+    "disabledReason": "관리자가 이 챗봇을 비활성화했으므로 테스트할 수 없습니다."
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "이 챗봇은 더 이상 존재하지 않습니다.",
+    "MODEL_NOT_FOUND": "해당 모델은 더 이상 사용할 수 없습니다. 다른 모델을 선택하세요.",
+    "MODEL_DISABLED": "해당 모델은 꺼져 있습니다. 다른 모델을 선택하세요.",
+    "NETWORK_ERROR": "서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "INTERNAL_ERROR": "서버에서 요청을 완료하지 못했습니다. 잠시 후 다시 시도하세요.",
+    "INVALID_RESPONSE": "서버에서 읽을 수 없는 응답을 보냈습니다. 잠시 후 다시 시도하세요.",
+    "UNAUTHENTICATED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "UNAUTHORIZED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "HTTP_401": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "USER_NOT_REGISTERED": "계정 설정이 아직 완료되지 않았습니다. 로그아웃한 후 다시 로그인하세요.",
+    "LLM_UNAVAILABLE": "지금은 어시스턴트가 바쁩니다. 1분 후에 다시 시도하세요.",
+    "LLM_INTERRUPTED": "답변이 끝나기 전에 중단되었습니다. 다시 질문하세요.",
+    "RETRIEVAL_FAILED": "지금은 문서를 검색할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "UPSTREAM_UNAVAILABLE": "어시스턴트의 응답이 너무 오래 걸렸습니다. 1분 후에 다시 시도하세요.",
+    "fallback": "문제가 발생했습니다. 잠시 후 다시 시도하세요."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Playground",
+  "description": "សាកល្បងមើលរបៀបដែល Chatbot របស់អ្នកឆ្លើយ មុនពេល Publish។",
+  "loading": "កំពុងផ្ទុក Playground",
+  "loadErrorTitle": "យើងមិនអាចផ្ទុក Chatbot របស់អ្នកបានទេ",
+  "modelNotAvailable": "មិនមាន",
+  "breadcrumb": {
+    "chatbots": "Chatbot",
+    "playground": "Playground"
+  },
+  "picker": {
+    "label": "Chatbot ដែលបានជ្រើសរើស",
+    "placeholder": "ជ្រើសរើស Chatbot...",
+    "search": "ស្វែងរក Chatbot…",
+    "noMatch": "គ្មាន Chatbot ត្រូវគ្នា។"
+  },
+  "empty": {
+    "title": "ជ្រើសរើស Chatbot ដើម្បីចាប់ផ្ដើមសាកល្បង",
+    "description": "ជ្រើសរើស Chatbot មួយរបស់អ្នក ដើម្បីសន្ទនាជាមួយវា ហើយពិនិត្យចម្លើយ និងប្រភពរបស់វា មុនពេលចែករំលែក។",
+    "recent": "ឬជ្រើសរើស Chatbot ថ្មីៗ",
+    "test": "សាកល្បង"
+  },
+  "bot": {
+    "note": "ប្រើការកំណត់ដែលបានរក្សាទុករបស់ Chatbot នេះ · Playground ត្រូវបានរាប់ជា Channel ដោយឡែកក្នុង Analytics",
+    "reset": "ចាប់ផ្ដើមការសន្ទនាឡើងវិញ",
+    "newChat": "ការសន្ទនាថ្មី"
+  },
+  "chat": {
+    "label": "ការសន្ទនា",
+    "startTitle": "សួរសំណួរមួយដើម្បីចាប់ផ្ដើមសាកល្បង",
+    "startDescription": "ចម្លើយបានមកពី Knowledge Base របស់ Chatbot នេះប៉ុណ្ណោះ ដោយមានឯកសារយោង។"
+  },
+  "composer": {
+    "label": "សំណួរ",
+    "placeholder": "សួរសំណួរ...",
+    "placeholderNoChatbot": "សូមជ្រើសរើស Chatbot ជាមុនសិន...",
+    "send": "ផ្ញើសំណួរ",
+    "stop": "បញ្ឈប់ការឆ្លើយ",
+    "voice": {
+      "start": "និយាយសំណួររបស់អ្នក",
+      "stop": "បញ្ឈប់ ហើយប្រើអ្វីដែលខ្ញុំបាននិយាយ",
+      "listening": "កំពុងស្តាប់",
+      "denied": "សូមអនុញ្ញាតមីក្រូហ្វូនក្នុងកម្មវិធីរុករក។",
+      "unsupported": "កម្មវិធីរុករកនេះមិនគាំទ្រការបញ្ចូលសំឡេងទេ។",
+      "unavailable": "ការបញ្ចូលសំឡេងមិនអាចប្រើបានឥឡូវនេះ។ សូមវាយបញ្ចូល។",
+      "noSpeech": "មិនឮអ្វីទេ។ សូមព្យាយាមម្តងទៀត។"
+    }
+  },
+  "answer": {
+    "answering": "កំពុងឆ្លើយ…",
+    "noAnswer": "គ្មានចម្លើយ",
+    "fromDocuments": "ចម្លើយពីឯកសារប៉ុណ្ណោះ",
+    "searching": "កំពុងស្វែងរកក្នុង Knowledge Base…",
+    "hideSources": "លាក់ប្រភព",
+    "viewSources": "ប្រភព ({{total}})",
+    "status": {
+      "UNDERSTANDING": "កំពុងយល់សំណួររបស់អ្នក…",
+      "CHECKING_CONVERSATION": "កំពុងពិនិត្យការសន្ទនា…",
+      "SEARCHING": "កំពុងស្វែងរកក្នុងឯកសារ…",
+      "READING": "កំពុងអានប្រភព…",
+      "WRITING": "កំពុងសរសេរចម្លើយ…",
+      "STILL_WORKING": "នៅតែកំពុងដំណើរការ…",
+      "READING_COUNT_one": "កំពុងអានប្រភព {{count, number}}…",
+      "READING_COUNT_other": "កំពុងអានប្រភព {{count, number}}…"
+    },
+    "stopped": "បានបញ្ឈប់",
+    "copy": "ចម្លងចម្លើយ",
+    "sourcesCount_one": "ប្រភព {{count, number}}",
+    "sourcesCount_other": "ប្រភព {{count, number}}"
+  },
+  "sources": {
+    "title": "ប្រភព",
+    "passages_other": "អត្ថបទដកស្រង់ {{count, number}}",
+    "documents_other": "ឯកសារ {{count, number}}",
+    "description": {
+      "FULL_DOCUMENT": "ឯកសារប្រភព និងអត្ថបទដកស្រង់ដែលត្រូវនឹងចម្លើយនេះ។",
+      "NAME_ONLY": "ឯកសារដែលចម្លើយនេះបានមកពី។ អត្ថបទដកស្រង់ត្រូវបានលាក់ តាមការបង្ហាញប្រភពរបស់ Chatbot នេះ។",
+      "HIDDEN": "Chatbot នេះមិនបង្ហាញប្រភពរបស់វាទេ។"
+    },
+    "noLocation": "មិនបានបញ្ជាក់ទីតាំង",
+    "open": "បើក",
+    "opensInNewTab": "{{name}} (បើកក្នុងផ្ទាំងថ្មី)"
+  },
+  "resetDialog": {
+    "title": "ចាប់ផ្ដើមការសន្ទនាឡើងវិញ?",
+    "description": "សកម្មភាពនេះលុបសារទាំងអស់ក្នុងវគ្គសាកល្បងនេះ។ Chatbot និង Knowledge Base របស់អ្នកមិនរងផលប៉ះពាល់ទេ។"
+  },
+  "toast": {
+    "clearedTitle": "បានសម្អាតការសន្ទនា",
+    "clearedDescription": "សារទាំងអស់ក្នុងវគ្គសាកល្បងនេះត្រូវបានលុប។"
+  },
+  "unavailable": {
+    "draftTitle": "Playground មិនអាចប្រើបានសម្រាប់ Chatbot ដែលជា Draft ទេ",
+    "disabledTitle": "Playground មិនអាចប្រើបានសម្រាប់ Chatbot ដែលបានបិទទេ",
+    "draftReason": "សូមបន្ថែមឯកសារ ហើយ Publish Chatbot នេះ ដើម្បីសាកល្បងវានៅទីនេះ។",
+    "disabledReason": "Chatbot នេះត្រូវបាន Admin បិទ ដូច្នេះមិនអាចសាកល្បងបានទេ។"
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "Chatbot នេះលែងមានទៀតហើយ។",
+    "MODEL_NOT_FOUND": "Model នោះលែងមានទៀតហើយ។ សូមជ្រើសរើស Model ផ្សេង។",
+    "MODEL_DISABLED": "Model នោះត្រូវបានបិទ។ សូមជ្រើសរើស Model ផ្សេង។",
+    "NETWORK_ERROR": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INTERNAL_ERROR": "ម៉ាស៊ីនមេមិនអាចបញ្ចប់ការងារនោះបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INVALID_RESPONSE": "ម៉ាស៊ីនមេបានផ្ញើចម្លើយដែលយើងអានមិនបាន។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "UNAUTHENTICATED": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "UNAUTHORIZED": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "HTTP_401": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។",
+    "USER_NOT_REGISTERED": "គណនីរបស់អ្នកមិនទាន់រៀបចំរួចរាល់ទេ។ សូមចាកចេញ រួចចូលគណនីម្ដងទៀត។",
+    "LLM_UNAVAILABLE": "ជំនួយការកំពុងជាប់រវល់។ សូមព្យាយាមម្ដងទៀតក្នុងមួយនាទី។",
+    "LLM_INTERRUPTED": "ចម្លើយបានឈប់មុនពេលបញ្ចប់។ សូមសួរម្ដងទៀត។",
+    "RETRIEVAL_FAILED": "យើងមិនអាចស្វែងរកក្នុងឯកសារបានទេនៅពេលនេះ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀតនេះ។",
+    "UPSTREAM_UNAVAILABLE": "ជំនួយការចំណាយពេលឆ្លើយយូរពេក។ សូមព្យាយាមម្ដងទៀតក្នុងមួយនាទី។",
+    "fallback": "មានបញ្ហាកើតឡើងនៅខាងយើង។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។"
+  }
+}

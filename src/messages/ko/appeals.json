@@ -1,0 +1,83 @@
+{
+  "eyebrow": {
+    "reason": "이의 제기",
+    "form": "이의 제기",
+    "track": "이의 제기 추적"
+  },
+  "title": {
+    "reason": "이 챗봇이 비활성화된 이유",
+    "form": "이의 제기 제출",
+    "track": "이의 제기 상태",
+    "approved": "이의 제기 승인됨"
+  },
+  "status": {
+    "PENDING": "대기 중",
+    "APPROVED": "승인됨",
+    "REJECTED": "거부됨"
+  },
+  "actions": {
+    "submitAppeal": "이의 제기 제출",
+    "submitNewAppeal": "새 이의 제기 제출",
+    "resumeChatbot": "챗봇 재개",
+    "sending": "보내는 중…"
+  },
+  "reason": {
+    "title": "관리자가 밝힌 사유",
+    "recapTitle": "관리자 사유",
+    "disabledOn": "비활성화 일시",
+    "disabledBy": "비활성화한 관리자",
+    "guestsSee": "게스트에게 표시되는 문구",
+    "appealStatus": "이의 제기 상태",
+    "noAppealYet": "아직 제출된 이의 제기가 없습니다",
+    "previousAppeal": "이전 이의 제기: {{status}} ({{date}})",
+    "whatNextTitle": "다음 단계",
+    "whatNext": "지식 베이스 또는 설정의 문제를 해결한 다음 이의 제기를 제출하세요. 관리자가 검토하며, 결과는 이메일과 앱 내 알림으로 알려 드립니다."
+  },
+  "form": {
+    "label": "이의 제기 메시지",
+    "placeholder": "이 챗봇을 다시 활성화해야 하는 이유와 변경한 내용을 설명해 주세요…",
+    "helper": "구체적으로 작성해 주세요. 관리자는 영업일 기준 2일 이내에 이의 제기를 검토합니다.",
+    "counter": "{{length}} / {{max}}",
+    "onePending": "챗봇당 대기 중인 이의 제기는 최대 1건입니다",
+    "errorRequired": "오류: 메시지를 입력해야 합니다(최대 {{max}}자)",
+    "errorTooLong": "오류: 메시지가 너무 깁니다(최대 {{max}}자)"
+  },
+  "track": {
+    "submittedTitle": "이의 제기가 제출되었습니다",
+    "submittedText": "{{name}}에 대한 이의 제기가 관리자에게 전달되었습니다. 이 이의 제기가 검토될 때까지 새로 보낼 수 없습니다.",
+    "approvedTitle": "챗봇이 복원되었습니다",
+    "approvedText": "관리자가 이의 제기를 승인했습니다. {{name}}은(는) 이제 일시 중지됨 상태입니다. 다시 관리할 수 있으며, 공개할 준비가 되면 재개를 클릭하세요.",
+    "rejectionTitle": "거부 사유",
+    "waitingTitle": "관리자 검토 대기 중",
+    "waitingText": "이의 제기가 검토 대기열에 있습니다. 관리자는 보통 영업일 기준 2일 이내에 답변합니다. 결정이 내려지면 이메일과 앱 내 알림으로 알려 드립니다.",
+    "appealId": "이의 제기 ID",
+    "submitted": "제출 일시",
+    "status": "상태",
+    "yourMessage": "내 이의 제기 메시지"
+  },
+  "timeline": {
+    "submitted": "이의 제기 제출됨",
+    "underReview": "관리자 검토 중",
+    "inProgress": "진행 중",
+    "reviewed": "관리자 검토 완료",
+    "decision": "결정",
+    "decisionPending": "대기 중",
+    "approved": "결정: 승인됨",
+    "approvedDetail": "상태 변경: 비활성화됨 → 일시 중지됨",
+    "rejected": "결정: 거부됨",
+    "rejectedDetail": "챗봇이 비활성화됨 상태로 유지됩니다"
+  },
+  "submitError": {
+    "appealPending": "이 챗봇에는 이미 검토 대기 중인 이의 제기가 있습니다. 페이지를 새로 고쳐 상태를 확인하세요.",
+    "notAllowed": "관리자가 비활성화한 챗봇에만 이의를 제기할 수 있습니다. 페이지를 새로 고쳐 상태를 확인하세요.",
+    "validation": "{{max}}자 이내로 메시지를 작성한 다음 다시 보내세요.",
+    "chatbotNotFound": "이 챗봇은 더 이상 존재하지 않습니다.",
+    "sessionEnded": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "network": "서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "fallback": "이의 제기를 보내지 못했습니다. 잠시 후 다시 시도하세요."
+  },
+  "loadError": {
+    "title": "이의 제기 상태를 불러오지 못했습니다",
+    "text": "페이지를 새로 고쳐 다시 시도하세요. 이미 이의 제기를 보냈다면 다시 보내지 마세요."
+  }
+}

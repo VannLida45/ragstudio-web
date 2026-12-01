@@ -1,0 +1,456 @@
+{
+  "page": {
+    "title": "Chatbots",
+    "description": "Create, manage, and configure your AI assistants."
+  },
+  "actions": {
+    "create": "Create chatbot",
+    "delete": "Delete chatbot"
+  },
+  "statusLabel": {
+    "DRAFT": "Draft",
+    "PENDING": "Pending",
+    "ACTIVE": "Active",
+    "PAUSED": "Paused",
+    "DISABLED": "Disabled"
+  },
+  "documentStatus": {
+    "QUEUED": "QUEUED",
+    "PROCESSING": "PROCESSING",
+    "READY": "READY",
+    "FAILED": "FAILED"
+  },
+  "channelName": {
+    "LINK": "Public Share Link",
+    "WIDGET": "Web Widget",
+    "TELEGRAM": "Telegram"
+  },
+  "tone": {
+    "PROFESSIONAL": "Professional",
+    "FRIENDLY": "Friendly",
+    "CASUAL": "Casual",
+    "FORMAL": "Formal",
+    "CUSTOM": "Custom"
+  },
+  "language": {
+    "AUTO": "Auto-detect",
+    "KM": "Khmer",
+    "EN": "English",
+    "KO": "Korean"
+  },
+  "answerLength": {
+    "CONCISE": "Concise",
+    "DETAILED": "Detailed"
+  },
+  "formatting": {
+    "RICH_TEXT": "Rich text",
+    "PLAIN_TEXT": "Plain text only"
+  },
+  "searchMode": {
+    "HYBRID": "Hybrid",
+    "SEMANTIC": "Semantic",
+    "KEYWORD": "Keyword"
+  },
+  "dates": {
+    "created": "Created {{date}}",
+    "updated": "Updated {{date}}",
+    "paused": "Paused {{date}}",
+    "disabled": "Disabled {{date}}"
+  },
+  "modelNotAvailable": "Not available",
+  "tabs": {
+    "label": "Chatbot sections",
+    "overview": "Overview",
+    "knowledgeBase": "Knowledge base",
+    "configuration": "Configuration",
+    "analytics": "Analytics"
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb"
+  },
+  "loading": {
+    "list": "Loading chatbots",
+    "create": "Loading create chatbot",
+    "chatbot": "Loading chatbot",
+    "overview": "Loading overview"
+  },
+  "loadError": {
+    "listTitle": "We could not load your chatbots",
+    "detailTitle": "We could not load this chatbot",
+    "createTitle": "We could not open the create form",
+    "signedOut": "Your session has ended. Please sign in again.",
+    "offline": "The server could not be reached. Please try again in a moment.",
+    "notRegistered": "Your account is not set up yet. Please sign out and sign in again.",
+    "other": "Something went wrong on our side. Please try again in a moment.",
+    "retry": "Try again",
+    "signIn": "Sign in again"
+  },
+  "errors": {
+    "fallback": "Something went wrong on our side. Please try again in a moment.",
+    "PUBLISH_CHECKLIST_FAILED": "This chatbot is not ready to publish. It needs a ready document, a model and a channel.",
+    "INVALID_STATUS_TRANSITION": "That is not possible from the chatbot's current status. Reload the page and try again.",
+    "CHATBOT_NOT_FOUND": "This chatbot no longer exists.",
+    "QUOTA_EXCEEDED": "You have reached your chatbot limit. Delete one before creating another.",
+    "MODEL_NOT_FOUND": "That model is not available any more. Pick another one.",
+    "MODEL_DISABLED": "That model is switched off. Pick another one.",
+    "CONTEXT_WINDOW_EXCEEDED": "The context size is larger than the model allows. Lower it in Advanced configuration.",
+    "SETTING_OUT_OF_RANGE": "One of the advanced settings is outside its limits.",
+    "STARTER_QUESTION_LIMIT_REACHED": "This chatbot already has the most starter questions allowed. Remove one first.",
+    "STARTER_QUESTION_ORDER_INVALID": "The starter questions changed while saving. Reload the page and save again.",
+    "STARTER_QUESTION_NOT_FOUND": "A starter question was removed while saving. Reload the page and save again.",
+    "SETTING_NOT_ALLOWED": "One of the settings is not allowed for this chatbot.",
+    "CUSTOM_TONE_REQUIRED": "Describe the tone you want, or pick a preset.",
+    "ACCOUNT_SERVICE_UNAVAILABLE": "We could not check your plan just now. Please try again in a moment.",
+    "NAME_CONFIRMATION_MISMATCH": "The name you typed does not match the chatbot name.",
+    "VALIDATION_FAILED": "Please check the name and the description, then save again.",
+    "NETWORK_ERROR": "The server could not be reached. Please try again in a moment.",
+    "INTERNAL_ERROR": "The server could not finish that. Please try again in a moment.",
+    "INVALID_RESPONSE": "The server sent an answer we could not read. Please try again in a moment.",
+    "UPLOAD_FAILED": "The file could not be sent. Check your connection and try again.",
+    "STORAGE_LIMIT_REACHED": "Storage limit reached. Delete a document to free space.",
+    "FILE_TOO_LARGE": "That file is larger than 20 MB.",
+    "UNSUPPORTED_FILE_TYPE": "That file type cannot be indexed.",
+    "SCRAPE_TIMEOUT": "Scraping is taking longer than expected. Check the knowledge base in a moment.",
+    "SCRAPE_FAILED": "The pages could not be read. Check that each one is public and not behind a login.",
+    "UNAUTHENTICATED": "Your session has ended. Please sign in again.",
+    "USER_NOT_REGISTERED": "Your account is not set up yet. Please sign out and sign in again.",
+    "UNAUTHORIZED": "Your session has ended. Please sign in again.",
+    "HTTP_401": "Your session has ended. Please sign in again."
+  },
+  "list": {
+    "allTitle": "All chatbots",
+    "allDescription": "Search, filter and manage your AI assistants",
+    "noResults": "No chatbot matches your search.",
+    "emptyTitle": "You have no chatbots yet.",
+    "emptyText": "Create a chatbot, add your documents, and it will answer only from them, with citations.",
+    "createFirst": "Create your first chatbot",
+    "itemLabel": "chatbots",
+    "showing": "Showing {{shown}} of {{total}} chatbots"
+  },
+  "stats": {
+    "total": "Total chatbots",
+    "totalHint": "Across all channels",
+    "active": "Active",
+    "activeHint": "{{percent}}% of chatbots",
+    "notLive": "Not live",
+    "notLiveHint": "Pending, paused or draft",
+    "disabled": "Disabled",
+    "disabledHint": "Disabled by an admin"
+  },
+  "toolbar": {
+    "search": "Search by bot name",
+    "filterByStatus": "Filter by status",
+    "statusPrefix": "Status:",
+    "allStatuses": "All statuses",
+    "allShort": "All",
+    "sortLabel": "Sort chatbots",
+    "sortPrefix": "Sort:",
+    "sort": {
+      "CREATED_DESC": "Newest first",
+      "CREATED_ASC": "Oldest first",
+      "NAME_ASC": "Name (A–Z)",
+      "NAME_DESC": "Name (Z–A)",
+      "MESSAGES_DESC": "Messages (high–low)",
+      "MESSAGES_ASC": "Messages (low–high)"
+    },
+    "clearFilters": "Clear filters",
+    "viewLabel": "List or card view",
+    "listView": "List view",
+    "cardView": "Card view"
+  },
+  "table": {
+    "caption": "Your chatbots",
+    "chatbot": "Chatbot",
+    "status": "Status",
+    "knowledgeBase": "Knowledge base",
+    "messages": "Messages",
+    "created": "Created",
+    "updated": "Last updated",
+    "docs_one": "{{count, number}} doc",
+    "docs_other": "{{count, number}} docs",
+    "ready": "ready",
+    "addDocuments": "Add documents",
+    "channels": "Channels",
+    "noChannels": "None",
+    "channel_PUBLIC_LINK": "Link",
+    "channel_WIDGET": "Widget",
+    "channel_TELEGRAM": "Telegram"
+  },
+  "card": {
+    "messages": "Messages",
+    "documentsReady": "Documents ready",
+    "viewDetails": "View details",
+    "ofName": "of {{name}}"
+  },
+  "rowMenu": {
+    "actionsFor": "Actions for {{name}}"
+  },
+  "header": {
+    "openPlayground": "Open Playground",
+    "moreActions": "More actions",
+    "moreActionsFor": "More actions for {{name}}",
+    "viewAppeal": "View appeal status",
+    "edit": "Edit name & description",
+    "chatModel": "Chat model",
+    "language": "Language",
+    "tone": "Tone",
+    "knowledgeBase": "Knowledge base",
+    "channels": "Channels",
+    "documentsReady_one": "{{count, number}} document ready",
+    "documentsReady_other": "{{count, number}} documents ready",
+    "offline": "Offline",
+    "noChannels": "No channels",
+    "channelCount_one": "{{count, number}} channel",
+    "channelCount_other": "{{count, number}} channels",
+    "publish": "Publish",
+    "pause": "Pause",
+    "resume": "Resume",
+    "requestAppeal": "Request appeal",
+    "needsDocument": "Add at least one READY document before you publish.",
+    "needsChannel": "Connect at least one channel before you publish.",
+    "notReadyYet": "This chatbot is still a draft on the server. It can be published once its documents are indexed there — reload in a moment."
+  },
+  "statusDialog": {
+    "publish": {
+      "title": "Publish {{name}}?",
+      "withChannels": "The chatbot goes live on its connected channels and starts answering guests.",
+      "noChannels": "The chatbot goes live. Connect a channel so guests can reach it.",
+      "confirm": "Publish"
+    },
+    "pause": {
+      "title": "Pause {{name}}?",
+      "withChannels": "The chatbot stops answering on all channels. Guests see “This chatbot is paused”. You can resume anytime.",
+      "noChannels": "The chatbot stops answering. You can resume anytime.",
+      "confirm": "Pause chatbot"
+    },
+    "resume": {
+      "title": "Resume {{name}}?",
+      "withChannels": "The chatbot starts answering again on its connected channels.",
+      "noChannels": "The chatbot starts answering again.",
+      "confirm": "Resume chatbot"
+    }
+  },
+  "deleteDialog": {
+    "title": "Delete chatbot?",
+    "warningTitle": "This action can't be undone",
+    "warningText_one": "Deleting {{name}} permanently removes all its documents, their vector chunks and all conversation logs ({{count, number}} message). Any active guest channels (public link, web widget) will show: “This chatbot is no longer available!”",
+    "warningText_other": "Deleting {{name}} permanently removes all its documents, their vector chunks and all conversation logs ({{count, number}} messages). Any active guest channels (public link, web widget) will show: “This chatbot is no longer available!”",
+    "typeToConfirm": "Type {{name}} to confirm",
+    "matches": "Name matches, you can now delete this chatbot.",
+    "hint": "Enter the chatbot name exactly as shown."
+  },
+  "editDialog": {
+    "title": "Edit name & description",
+    "description": "Other settings are in the Configuration tab.",
+    "nameLabel": "Bot name",
+    "namePlaceholder": "Enter a bot name",
+    "nameRequired": "Bot name is required.",
+    "nameMax": "Max {{max}} characters.",
+    "descriptionLabel": "Description",
+    "optional": "(optional)",
+    "descriptionHint": "Max {{max}} characters. Shown to you in the dashboard."
+  },
+  "dangerZone": {
+    "title": "Danger zone",
+    "text": "Deleting permanently removes {{name}}, its documents, vector chunks and conversation logs. Guest channels will show “This chatbot is no longer available!”"
+  },
+  "overview": {
+    "stats": {
+      "messages": "Messages",
+      "noMessages": "No messages yet",
+      "vsLastWeek": "+{{percent}}% vs last week",
+      "documentsReady": "Documents ready",
+      "noneYet": "None yet",
+      "readyToAnswer": "Ready to answer from",
+      "channels": "Channels",
+      "unanswered": "Unanswered",
+      "noQuestions": "No questions yet",
+      "ofQuestions": "{{percent}}% of questions"
+    },
+    "channelHint": {
+      "notConnected": "Not connected",
+      "ACTIVE": "All live",
+      "PAUSED": "Paused – not answering",
+      "DISABLED": "Disabled – not answering",
+      "PENDING": "Waiting for approval",
+      "DRAFT": "Not published"
+    },
+    "knowledgeBase": {
+      "title": "Knowledge base",
+      "manage": "Manage documents",
+      "caption": "Documents in this knowledge base",
+      "empty": "No documents yet.",
+      "showing": "Showing {{shown}} of {{total}} documents",
+      "name": "Name",
+      "type": "Type",
+      "size": "Size",
+      "chunks": "Chunks",
+      "status": "Status"
+    },
+    "starter": {
+      "title": "Starter questions",
+      "edit": "Edit",
+      "empty": "No starter questions yet."
+    },
+    "channels": {
+      "title": "Channels · {{connected}} of {{total}} connected",
+      "manage": "Manage",
+      "notConnected": "Not connected",
+      "live": "Live",
+      "messages_one": "{{count, number}} message in the last {{days}} days",
+      "messages_other": "{{count, number}} messages in the last {{days}} days"
+    },
+    "config": {
+      "title": "Configuration",
+      "edit": "Edit",
+      "chatModel": "Chat model",
+      "embeddingModel": "Embedding model",
+      "locked": "{{name}} · locked",
+      "tone": "Tone",
+      "answerLength": "Answer length",
+      "formatting": "Formatting",
+      "language": "Language",
+      "autoDetect": "Auto-detect · KM / EN / KO",
+      "temperature": "Temperature",
+      "topKSearch": "Top K · Search",
+      "maxResponse": "Max response length",
+      "maxContext": "Max context size",
+      "tokens": "{{value}} tokens",
+      "chunking": "Chunk size / overlap",
+      "chunkingValue": "{{size}} / {{overlap}} tokens",
+      "starterQuestions": "Starter questions",
+      "starterCount": "{{used}} of {{max}}"
+    }
+  },
+  "messagesCard": {
+    "title": "Messages",
+    "period": "Last {{days}} days · {{from}} – {{to}}",
+    "periodEmpty": "Last {{days}} days",
+    "rangeLabel": "Date range",
+    "range": {
+      "7d": "7d",
+      "14d": "14d",
+      "30d": "30d"
+    },
+    "totalVsPrevious": "Total messages · vs previous {{days}} days",
+    "avgPerDay": "Avg / day",
+    "peak": "Peak",
+    "today": "Today",
+    "tooltip_one": "{{count, number}} message",
+    "tooltip_other": "{{count, number}} messages"
+  },
+  "wizard": {
+    "description": "Three steps. You can change every setting later.",
+    "steps": {
+      "basicTitle": "Basic info",
+      "basicHint": "Name and description",
+      "modelTitle": "Model and behavior",
+      "modelHint": "Model, tone, language",
+      "knowledgeTitle": "Knowledge base",
+      "knowledgeHint": "Optional, skippable"
+    },
+    "stepper": {
+      "step": "Step {{number}}",
+      "current": "Step {{number}} · current"
+    },
+    "stepOf": "Step {{step}} of {{total}}",
+    "skip": "Skip for now",
+    "creating": "Creating…",
+    "linksFailed": "{{failed}} of {{total}} links could not be imported.",
+    "settingsNotSaved": "The chatbot was created, but its model and behavior settings were not saved. Open the Configuration tab and save them again.",
+    "basic": {
+      "intro": "Give your chatbot a name guests will see, and say what it answers.",
+      "nameLabel": "Bot name",
+      "nameHint": "Letters, numbers and spaces only. Max {{max}} characters.",
+      "namePlaceholder": "Customer Support",
+      "descriptionLabel": "Description",
+      "descriptionHint": "Max {{max}} characters. Shown to you, not to guests.",
+      "descriptionPlaceholder": "Answers billing, refund and account questions.",
+      "draftNote": "A new chatbot is not live. Nothing goes live until you publish it."
+    },
+    "model": {
+      "intro": "Choose the models and how your chatbot answers."
+    },
+    "knowledge": {
+      "skippable": "You can skip this step and add documents later. A chatbot needs at least one ready document before you can publish it.",
+      "note": "Adding the first file or link saves this chatbot as a draft, so indexing starts straight away.",
+      "dropzone": "Drag files here, or browse",
+      "fileRules": "{{types}} up to {{size}} MB each.",
+      "rejectedType": "Not a {{types}} file",
+      "rejectedSize": "Larger than {{size}} MB",
+      "importLabel": "Import from URL",
+      "urlRules": "Add {{min}}–{{max}} links. One link is one page — pages they link to are not scraped.",
+      "linkLabel": "Link {{number}}",
+      "removeLink": "Remove link {{number}}",
+      "addUrl": "Add another URL",
+      "importNone": "Import links",
+      "import_one": "Import {{count}} link",
+      "import_other": "Import {{count}} links",
+      "uploading": "Uploading… {{sent}} of {{total}}",
+      "finishing": "Finishing…",
+      "webPage": "Web page"
+    },
+    "aside": {
+      "preview": "Preview",
+      "untitled": "Untitled chatbot",
+      "noDescription": "No description yet",
+      "checklistTitle": "Publish checklist",
+      "document": "At least 1 document",
+      "documentHint": "Step 3",
+      "model": "Model selected",
+      "modelHint": "Step 2",
+      "channel": "At least 1 channel",
+      "channelHint": "After create",
+      "done": "(done)",
+      "notDone": "(not done)",
+      "publishDisabled": "Publish (finish setup first)",
+      "chatModel": "Chat model",
+      "tone": "Tone",
+      "documents": "Documents",
+      "documentsAdded": "{{count}} added",
+      "status": "Status"
+    }
+  },
+  "sources": {
+    "title": "Added sources ({{count}})",
+    "caption": "Documents and pages added to this chatbot",
+    "name": "Name",
+    "type": "Type",
+    "size": "Size",
+    "status": "Status",
+    "actions": "Actions",
+    "remove": "Remove {{name}}",
+    "uploading": "Uploading",
+    "scraping": "Scraping",
+    "countByStatus": "{{count}} {{status}}"
+  },
+  "created": {
+    "title": "{{name}} was created",
+    "introNoDocuments": "{{name}} is {{status}} — add at least one document, then set up a channel and publish.",
+    "introIndexing_one": "{{name}} is {{status}} — {{count}} document is being indexed. Set up a channel, then publish.",
+    "introIndexing_other": "{{name}} is {{status}} — {{count}} documents are being indexed. Set up a channel, then publish.",
+    "introReady_one": "{{ready}} of {{count}} document is ready. Set up a channel, then publish.",
+    "introReady_other": "{{ready}} of {{count}} documents are ready. Set up a channel, then publish.",
+    "nextSteps": "Next steps",
+    "documentsAdded": "Documents added to the knowledge base",
+    "documentsAddedHint": "{{count}} added · indexing in progress",
+    "view": "View",
+    "addDocuments": "Add documents to the knowledge base",
+    "addDocumentsHint": "The chatbot cannot answer without them",
+    "add": "Add",
+    "channel": "Set up at least 1 channel",
+    "channelHint": "Public link, web widget or Telegram",
+    "setUp": "Set up",
+    "playground": "Test answers in the playground",
+    "playgroundHint": "Optional but recommended",
+    "afterDocuments": "After documents",
+    "optional": "Optional",
+    "publish": "Publish your chatbot",
+    "publishHint": "Goes live on all connected channels",
+    "afterSetup": "After setup",
+    "readyProgress": "{{done}} of {{total}} ready",
+    "backToList": "Back to chatbots",
+    "setUpChannel": "Set up a channel",
+    "open": "Open chatbot"
+  }
+}

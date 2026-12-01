@@ -1,0 +1,167 @@
+{
+  "loading": "설정을 불러오는 중",
+  "loadErrorTitle": "이 챗봇을 불러오지 못했습니다",
+  "form": {
+    "title": "모델 및 동작",
+    "description": "모델과 챗봇의 답변 방식을 선택하세요. 저장된 설정은 모든 채널과 플레이그라운드에 적용됩니다.",
+    "unsaved": "저장하지 않은 변경 사항이 있습니다.",
+    "allSaved": "모든 변경 사항이 저장되었습니다.",
+    "justSaved": "변경 사항이 저장되었습니다",
+    "discard": "변경 취소"
+  },
+  "aside": {
+    "title": "이 챗봇",
+    "note": "저장하는 즉시 모든 채널에 변경 사항이 적용됩니다.",
+    "disabledNote": "관리자가 이 챗봇을 비활성화했습니다. 설정은 계속 편집할 수 있지만 게시하거나 재개할 수는 없습니다.",
+    "dangerZone": "위험 구역",
+    "deleteChatbot": "챗봇 삭제"
+  },
+  "models": {
+    "title": "모델",
+    "chatModel": "채팅 모델",
+    "chatModelHint": "관리자가 허용한 모델 중에서 선택합니다.",
+    "embeddingModel": "임베딩 모델",
+    "embeddingLocked": "벡터 색인의 무결성을 보호하기 위해 생성 후에는 변경할 수 없습니다.",
+    "notAvailable": "사용할 수 없음"
+  },
+  "behavior": {
+    "title": "동작",
+    "systemInstructions": "시스템 지침",
+    "systemInstructionsHint": "챗봇이 누구인지, 어떻게 답변해야 하는지 알려 줍니다.",
+    "systemInstructionsPlaceholder": "당신은 Acme의 고객 지원 도우미입니다. 문서에 있는 내용으로만 답변하세요.",
+    "tonePreset": "어조 프리셋",
+    "customTone": "사용자 지정 어조",
+    "customTonePlaceholder": "따뜻하고 짧게. 쉬운 단어를 사용하세요. 전문 용어는 쓰지 마세요."
+  },
+  "answer": {
+    "title": "답변 동작",
+    "answerLength": "답변 길이",
+    "formatting": "서식",
+    "language": "언어",
+    "languageHint": "지원 언어: 크메르어, 영어, 한국어. 자동 감지는 게스트의 언어로 답변하며, 여러 언어가 섞인 경우 가장 많이 쓰인 언어를 따릅니다.",
+    "sourceVisibility": "출처 표시",
+    "sourceVisibilityHint": "이름만: 게스트에게 문서 이름과 위치만 표시되고 문서는 열리지 않습니다. 숨김: 게스트에게 출처 표시와 전체 출처 목록이 보이지 않습니다(소유자는 플레이그라운드에서 계속 볼 수 있습니다)."
+  },
+  "options": {
+    "tone": {
+      "PROFESSIONAL": "전문적",
+      "FRIENDLY": "친근함",
+      "CASUAL": "캐주얼",
+      "FORMAL": "격식체",
+      "CUSTOM": "사용자 지정"
+    },
+    "answerLength": {
+      "CONCISE": "간결하게",
+      "DETAILED": "자세하게"
+    },
+    "answerFormat": {
+      "MARKDOWN": "서식 있는 텍스트",
+      "PLAIN": "일반 텍스트만"
+    },
+    "language": {
+      "AUTO": "자동 감지(기본값)",
+      "KM": "크메르어",
+      "EN": "영어",
+      "KO": "한국어"
+    },
+    "sourceVisibility": {
+      "FULL": "전체 문서",
+      "NAME_ONLY": "이름만(기본값)",
+      "HIDDEN": "숨김"
+    },
+    "searchMode": {
+      "SEMANTIC": "의미 검색",
+      "KEYWORD": "키워드 검색",
+      "HYBRID": "하이브리드(기본값)"
+    }
+  },
+  "starter": {
+    "label": "시작 질문",
+    "hint": "새 채팅이 시작될 때 게스트에게 표시되는 질문 칩입니다. 최대 {{max}}개까지 추가할 수 있으며, 끌어서 순서를 바꿀 수 있습니다.",
+    "reorder": "시작 질문 {{number}} 순서 변경. 위아래 화살표 키를 사용하세요.",
+    "question": "시작 질문 {{number}}",
+    "placeholder": "환불은 어떻게 받나요?",
+    "remove": "시작 질문 {{number}} 제거",
+    "add": "+ 질문 추가 ({{used}}/{{max}})"
+  },
+  "advanced": {
+    "title": "고급 설정",
+    "hintCreate": "선택 사항입니다. 대부분의 챗봇은 기본값으로 충분하며, 나중에 설정에서 변경할 수 있습니다.",
+    "hintEdit": "선택 사항입니다. 대부분의 챗봇은 기본값으로 충분합니다.",
+    "generation": "고급 · 생성",
+    "retrieval": "고급 · 검색",
+    "chunking": "고급 · 청킹",
+    "temperature": "Temperature",
+    "temperatureHint": "낮을수록 정확하고, 높을수록 다양합니다.",
+    "maxResponseTokens": "최대 답변 길이",
+    "maxResponseTokensHint": "가장 긴 답변의 길이(토큰 단위)입니다.",
+    "topK": "Top K 결과",
+    "topKHint": "답변하기 전에 읽을 청크 수입니다.",
+    "searchMode": "검색 모드",
+    "searchModeHint": "대부분의 지식 베이스에는 하이브리드가 가장 적합합니다.",
+    "maxContextTokens": "최대 컨텍스트 크기",
+    "maxContextTokensHint": "모델에 보내는 문서 텍스트의 최대량(토큰 단위)입니다.",
+    "chunkSize": "청크 크기",
+    "chunkSizeHint": "청크당 토큰 수입니다.",
+    "chunkOverlap": "청크 중첩",
+    "chunkOverlapHint": "청크 사이에 반복되는 토큰 수입니다.",
+    "chunkingNote": "청크 크기와 중첩은 문서를 처음 수집할 때 적용됩니다. 나중에 변경하면 모든 문서가 다시 색인됩니다."
+  },
+  "reindex": {
+    "title": "모든 문서를 다시 색인하시겠습니까?",
+    "warning": "청크 크기나 중첩을 변경하면 지식 베이스의 모든 문서가 다시 색인됩니다. 완료될 때까지 답변이 느려질 수 있습니다.",
+    "chunkSizeChange": "청크 크기 {{from}} → {{to}}",
+    "chunkOverlapChange": "청크 중첩 {{from}} → {{to}}",
+    "allDocuments": "모든 문서가 다시 색인됩니다.",
+    "documents_other": "문서 {{count, number}}개가 다시 색인됩니다.",
+    "confirm": "저장 후 다시 색인"
+  },
+  "validation": {
+    "nameRequired": "봇 이름을 입력하세요",
+    "nameCharacters": "문자, 숫자, 공백과 - / & @ # ' . , 만 사용하세요",
+    "nameTaken": "\"{{name}}\" 이름의 챗봇이 이미 있습니다. 다른 이름을 사용하세요.",
+    "maxCharacters": "최대 {{max}}자",
+    "maxStarterQuestions": "시작 질문은 최대 {{max}}개입니다",
+    "chatModelRequired": "채팅 모델을 선택하세요",
+    "embeddingModelRequired": "임베딩 모델을 선택하세요",
+    "outOfRange": "{{min}}에서 {{max}} 사이의 숫자를 입력하세요",
+    "overlapTooBig": "청크 중첩은 청크 크기보다 작아야 합니다",
+    "customToneRequired": "원하는 어조를 설명하세요",
+    "contextTooSmall": "너무 작습니다: {{topK}}개 구절 × {{chunkSize}} 토큰에는 최소 {{needed}}이(가) 필요합니다. 최대 컨텍스트를 늘리거나 Top K 또는 청크 크기를 줄이세요."
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "이 챗봇은 더 이상 존재하지 않습니다.",
+    "MODEL_NOT_FOUND": "해당 모델은 더 이상 사용할 수 없습니다. 다른 모델을 선택하세요.",
+    "MODEL_DISABLED": "해당 모델은 꺼져 있습니다. 다른 모델을 선택하세요.",
+    "CONTEXT_WINDOW_EXCEEDED": "컨텍스트 크기가 모델의 허용 범위보다 큽니다. 고급 설정에서 값을 낮추세요.",
+    "SETTING_OUT_OF_RANGE": "고급 설정 중 하나가 허용 범위를 벗어났습니다.",
+    "SETTING_NOT_ALLOWED": "이 챗봇에 허용되지 않는 설정이 있습니다.",
+    "STARTER_QUESTION_LIMIT_REACHED": "이 챗봇에는 이미 시작 질문이 최대 개수만큼 있습니다. 먼저 하나를 제거하세요.",
+    "STARTER_QUESTION_ORDER_INVALID": "저장하는 동안 시작 질문이 변경되었습니다. 페이지를 새로 고친 후 다시 저장하세요.",
+    "STARTER_QUESTION_NOT_FOUND": "저장하는 동안 시작 질문 하나가 제거되었습니다. 페이지를 새로 고친 후 다시 저장하세요.",
+    "CUSTOM_TONE_REQUIRED": "원하는 어조를 설명하거나 프리셋을 선택하세요.",
+    "CONTEXT_TOO_SMALL": "최대 컨텍스트가 Top K × 청크 크기보다 작습니다. 고급 설정에서 값을 늘리세요.",
+    "VALIDATION_FAILED": "설정을 확인한 후 다시 저장하세요.",
+    "NETWORK_ERROR": "서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "INTERNAL_ERROR": "서버에서 요청을 완료하지 못했습니다. 잠시 후 다시 시도하세요.",
+    "INVALID_RESPONSE": "서버에서 읽을 수 없는 응답을 보냈습니다. 잠시 후 다시 시도하세요.",
+    "UNAUTHENTICATED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "UNAUTHORIZED": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "HTTP_401": "세션이 종료되었습니다. 다시 로그인하세요.",
+    "USER_NOT_REGISTERED": "계정 설정이 아직 완료되지 않았습니다. 로그아웃한 후 다시 로그인하세요.",
+    "fallback": "문제가 발생했습니다. 잠시 후 다시 시도하세요."
+  },
+  "warnings": {
+    "temperatureHigh": "높음: 답변이 문서의 표현에서 벗어날 수 있습니다",
+    "maxResponseTokensLow": "짧음: 긴 답변이 잘릴 수 있습니다",
+    "maxResponseTokensHigh": "김: 답변에 훨씬 더 오래 걸릴 수 있습니다",
+    "topKLow": "청크가 적음: 답변에 정보가 빠질 수 있습니다",
+    "topKHigh": "청크가 많음: 답변이 느려지고 초점이 흐려집니다",
+    "maxContextTokensLow": "작음: 모델이 충분한 텍스트를 보지 못할 수 있습니다",
+    "maxContextTokensHigh": "큼: 답변이 느려집니다",
+    "chunkSizeLow": "작은 청크: 인용당 문맥이 줄어듭니다",
+    "chunkSizeHigh": "큰 청크: 검색과 인용의 정확도가 떨어집니다",
+    "chunkOverlapLow": "겹침 없음: 문장이 청크 사이에서 나뉠 수 있습니다",
+    "chunkOverlapHigh": "겹침이 큼: 저장할 중복 텍스트가 늘어납니다"
+  }
+}

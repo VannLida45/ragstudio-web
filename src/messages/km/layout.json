@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "main": "ម៉ឺនុយចម្បង",
+    "platform": "វេទិកា",
+    "analytics": "ការវិភាគ",
+    "chatbots": "ឆាតប៊ត",
+    "playground": "កន្លែងសាកល្បង",
+    "channels": "ឆានែល",
+    "platformOverview": "ទិដ្ឋភាពទូទៅនៃវេទិកា",
+    "platformAnalytics": "ការវិភាគវេទិកា",
+    "users": "អ្នកប្រើប្រាស់",
+    "models": "ម៉ូដែល",
+    "moderation": "ការត្រួតពិនិត្យខ្លឹមសារ",
+    "appeals": "បណ្ដឹងតវ៉ា",
+    "auditLog": "កំណត់ហេតុសវនកម្ម និងការតាមដាន",
+    "security": "សុវត្ថិភាព"
+  },
+  "sidebar": {
+    "expand": "ពង្រីករបារចំហៀង",
+    "collapse": "បង្រួមរបារចំហៀង",
+    "home": "ទំព័រដើម RAGStudio"
+  },
+  "account": {
+    "menu": "ម៉ឺនុយគណនី៖ {{name}}",
+    "roleUser": "អ្នកប្រើ",
+    "roleAdmin": "អ្នកគ្រប់គ្រង",
+    "accountAndSecurity": "គណនី និងសុវត្ថិភាព",
+    "signOut": "ចាកចេញ"
+  },
+  "signOutDialog": {
+    "title": "ចាកចេញពីគណនី?",
+    "description": "អ្នកនឹងត្រូវចូលគណនីម្ដងទៀត ដើម្បីប្រើ RAGStudio។",
+    "confirm": "ចាកចេញ"
+  },
+  "breadcrumb": {
+    "back": "ត្រឡប់ក្រោយ"
+  },
+  "site": {
+    "home": "ទំព័រដើម RAGStudio",
+    "howItWorks": "របៀបដំណើរការ",
+    "settings": "ការកំណត់",
+    "features": "មុខងារ",
+    "channels": "ឆានែល",
+    "solutions": "ដំណោះស្រាយ",
+    "docs": "ឯកសារណែនាំ",
+    "signIn": "ចូលគណនី",
+    "signUp": "ចុះឈ្មោះ",
+    "product": "ផលិតផល",
+    "account": "គណនី",
+    "legal": "ផ្លូវច្បាប់",
+    "terms": "លក្ខខណ្ឌប្រើប្រាស់",
+    "privacy": "គោលការណ៍ឯកជនភាព",
+    "compliance": "ការអនុលោមតាមច្បាប់",
+    "copyright": "© 2026 ការបញ្ចូលឯកសារប្រកបដោយអធិបតេយ្យភាព"
+  }
+}

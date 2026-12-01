@@ -1,0 +1,83 @@
+{
+  "eyebrow": {
+    "reason": "Appeal",
+    "form": "Appeal",
+    "track": "Track appeal"
+  },
+  "title": {
+    "reason": "Why was this chatbot disabled?",
+    "form": "Submit an appeal",
+    "track": "Appeal status",
+    "approved": "Appeal approved"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected"
+  },
+  "actions": {
+    "submitAppeal": "Submit appeal",
+    "submitNewAppeal": "Submit new appeal",
+    "resumeChatbot": "Resume chatbot",
+    "sending": "Sending…"
+  },
+  "reason": {
+    "title": "Reason from admin",
+    "recapTitle": "Admin reason",
+    "disabledOn": "Disabled on",
+    "disabledBy": "Disabled by",
+    "guestsSee": "Guests see",
+    "appealStatus": "Appeal status",
+    "noAppealYet": "No appeal submitted yet",
+    "previousAppeal": "Previous appeal: {{status}} on {{date}}",
+    "whatNextTitle": "What happens next",
+    "whatNext": "Fix the issue in your knowledge base or configuration, then submit an appeal. An admin reviews it and you are notified by email and in-app."
+  },
+  "form": {
+    "label": "Appeal message",
+    "placeholder": "Explain why this chatbot should be re-enabled and what you have changed…",
+    "helper": "Be specific. Admins review appeals within 2 business days.",
+    "counter": "{{length}} / {{max}}",
+    "onePending": "Max. 1 pending appeal per chatbot",
+    "errorRequired": "Error: message is required (max {{max}} characters)",
+    "errorTooLong": "Error: message is too long (max {{max}} characters)"
+  },
+  "track": {
+    "submittedTitle": "Appeal submitted",
+    "submittedText": "Your appeal for {{name}} is with the admins now. You cannot send another one until this one is reviewed.",
+    "approvedTitle": "Your chatbot has been restored",
+    "approvedText": "An admin approved your appeal. {{name}} is now PAUSED — you can manage it again and click Resume when you’re ready to go live.",
+    "rejectionTitle": "Rejection reason",
+    "waitingTitle": "Waiting for admin review",
+    "waitingText": "Your appeal is in the review queue. Admins usually respond within 2 business days. You’ll be notified by email and in-app when a decision is reached.",
+    "appealId": "Appeal ID",
+    "submitted": "Submitted",
+    "status": "Status",
+    "yourMessage": "Your appeal message"
+  },
+  "timeline": {
+    "submitted": "Appeal submitted",
+    "underReview": "Under admin review",
+    "inProgress": "In progress",
+    "reviewed": "Reviewed by admin",
+    "decision": "Decision",
+    "decisionPending": "Pending",
+    "approved": "Decision: Approved",
+    "approvedDetail": "Status changed DISABLED → PAUSED",
+    "rejected": "Decision: Rejected",
+    "rejectedDetail": "Chatbot stays DISABLED"
+  },
+  "submitError": {
+    "appealPending": "This chatbot already has an appeal waiting for review. Reload the page to see its status.",
+    "notAllowed": "Only a chatbot an admin disabled can be appealed. Reload the page to see its status.",
+    "validation": "Write a message of up to {{max}} characters, then send it again.",
+    "chatbotNotFound": "This chatbot no longer exists.",
+    "sessionEnded": "Your session has ended. Please sign in again.",
+    "network": "The server could not be reached. Please try again in a moment.",
+    "fallback": "We could not send your appeal. Please try again in a moment."
+  },
+  "loadError": {
+    "title": "Appeal status could not be loaded",
+    "text": "Reload the page to try again. If you have already sent an appeal, do not send another one."
+  }
+}

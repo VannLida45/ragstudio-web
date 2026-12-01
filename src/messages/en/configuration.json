@@ -1,0 +1,168 @@
+{
+  "loading": "Loading configuration",
+  "loadErrorTitle": "We could not load this chatbot",
+  "form": {
+    "title": "Model and behavior",
+    "description": "Choose the model and how your chatbot answers. Saved settings are used on every channel and in the Playground.",
+    "unsaved": "You have unsaved changes.",
+    "allSaved": "All changes saved.",
+    "justSaved": "Changes saved",
+    "discard": "Discard"
+  },
+  "aside": {
+    "title": "This chatbot",
+    "note": "Changes apply to every channel as soon as you save.",
+    "disabledNote": "An admin disabled this chatbot. You can still edit settings, but you cannot publish or resume it.",
+    "dangerZone": "Danger zone",
+    "deleteChatbot": "Delete chatbot"
+  },
+  "models": {
+    "title": "Models",
+    "chatModel": "Chat model",
+    "chatModelHint": "From the models your admin allows.",
+    "embeddingModel": "Embedding model",
+    "embeddingLocked": "Can't be changed after creation, to protect vector index integrity.",
+    "notAvailable": "Not available"
+  },
+  "behavior": {
+    "title": "Behavior",
+    "systemInstructions": "System instructions",
+    "systemInstructionsHint": "Tells the chatbot who it is and how to answer.",
+    "systemInstructionsPlaceholder": "You are the support assistant for Acme. Answer only from the documents.",
+    "tonePreset": "Tone preset",
+    "customTone": "Custom tone",
+    "customTonePlaceholder": "Warm and short. Use simple words. Never use jargon."
+  },
+  "answer": {
+    "title": "Answer behavior",
+    "answerLength": "Answer length",
+    "formatting": "Formatting",
+    "language": "Language",
+    "languageHint": "Supported: Khmer, English, Korean. Auto-detect replies in the guest's language; for mixed text the majority language wins.",
+    "sourceVisibility": "Source visibility",
+    "sourceVisibilityHint": "Name only: guests see document name + location, nothing opens. Hidden: no markers or All Sources for guests (owner still sees them in Playground)."
+  },
+  "options": {
+    "tone": {
+      "PROFESSIONAL": "Professional",
+      "FRIENDLY": "Friendly",
+      "CASUAL": "Casual",
+      "FORMAL": "Formal",
+      "CUSTOM": "Custom"
+    },
+    "answerLength": {
+      "CONCISE": "Concise",
+      "DETAILED": "Detailed"
+    },
+    "answerFormat": {
+      "MARKDOWN": "Rich text",
+      "PLAIN": "Plain text only"
+    },
+    "language": {
+      "AUTO": "Auto-detect (default)",
+      "KM": "Khmer",
+      "EN": "English",
+      "KO": "Korean"
+    },
+    "sourceVisibility": {
+      "FULL": "Full document",
+      "NAME_ONLY": "Name only (default)",
+      "HIDDEN": "Hidden"
+    },
+    "searchMode": {
+      "SEMANTIC": "Semantic",
+      "KEYWORD": "Keyword",
+      "HYBRID": "Hybrid (default)"
+    }
+  },
+  "starter": {
+    "label": "Starter questions",
+    "hint": "Prompt chips shown to guests when a new chat starts. Up to {{max}} questions — drag to reorder.",
+    "reorder": "Reorder starter question {{number}}. Use the up and down arrow keys.",
+    "question": "Starter question {{number}}",
+    "placeholder": "How do I get a refund?",
+    "remove": "Remove starter question {{number}}",
+    "add": "+ Add question ({{used}} of {{max}})"
+  },
+  "advanced": {
+    "title": "Advanced configuration",
+    "hintCreate": "Optional. Defaults work well for most chatbots; you can change these later in Configuration.",
+    "hintEdit": "Optional. Defaults work well for most chatbots.",
+    "generation": "Advanced · Generation",
+    "retrieval": "Advanced · Retrieval",
+    "chunking": "Advanced · Chunking",
+    "temperature": "Temperature",
+    "temperatureHint": "Lower is more exact. Higher is more varied.",
+    "maxResponseTokens": "Max response length",
+    "maxResponseTokensHint": "Longest answer, in tokens.",
+    "topK": "Top K results",
+    "topKHint": "How many chunks to read before answering.",
+    "searchMode": "Search mode",
+    "searchModeHint": "Hybrid works best for most knowledge bases.",
+    "maxContextTokens": "Max context size",
+    "maxContextTokensHint": "Largest amount of document text sent to the model, in tokens.",
+    "chunkSize": "Chunk size",
+    "chunkSizeHint": "Tokens per chunk.",
+    "chunkOverlap": "Chunk overlap",
+    "chunkOverlapHint": "Tokens repeated between chunks.",
+    "chunkingNote": "Chunk size and overlap are applied when your documents are first ingested. Changing them later re-indexes all documents."
+  },
+  "reindex": {
+    "title": "Re-index all documents?",
+    "warning": "Changing the chunk size or the overlap re-indexes every document in the knowledge base. Answers may be slower until it finishes.",
+    "chunkSizeChange": "Chunk size {{from}} → {{to}}",
+    "chunkOverlapChange": "Chunk overlap {{from}} → {{to}}",
+    "allDocuments": "All documents will be re-indexed.",
+    "documents_one": "{{count, number}} document will be re-indexed.",
+    "documents_other": "{{count, number}} documents will be re-indexed.",
+    "confirm": "Save and re-index"
+  },
+  "validation": {
+    "nameRequired": "Bot name is required",
+    "nameCharacters": "Use letters, numbers, spaces and - / & @ # ' . , only",
+    "nameTaken": "The chatbot named \"{{name}}\" already exists. Please use a different name.",
+    "maxCharacters": "Max {{max}} characters",
+    "maxStarterQuestions": "Max {{max}} starter questions",
+    "chatModelRequired": "Pick a chat model",
+    "embeddingModelRequired": "Pick an embedding model",
+    "outOfRange": "Enter a number from {{min}} to {{max}}",
+    "overlapTooBig": "Chunk overlap must be smaller than the chunk size",
+    "customToneRequired": "Describe the tone you want",
+    "contextTooSmall": "Too small: {{topK}} passages × {{chunkSize}} tokens need at least {{needed}}. Raise max context, or lower Top K or chunk size."
+  },
+  "errors": {
+    "CHATBOT_NOT_FOUND": "This chatbot no longer exists.",
+    "MODEL_NOT_FOUND": "That model is not available any more. Pick another one.",
+    "MODEL_DISABLED": "That model is switched off. Pick another one.",
+    "CONTEXT_WINDOW_EXCEEDED": "The context size is larger than the model allows. Lower it in Advanced configuration.",
+    "SETTING_OUT_OF_RANGE": "One of the advanced settings is outside its limits.",
+    "SETTING_NOT_ALLOWED": "One of the settings is not allowed for this chatbot.",
+    "CONTEXT_TOO_SMALL": "Max context is too small for Top K × chunk size. Raise it in Advanced configuration.",
+    "STARTER_QUESTION_LIMIT_REACHED": "This chatbot already has the most starter questions allowed. Remove one first.",
+    "STARTER_QUESTION_ORDER_INVALID": "The starter questions changed while saving. Reload the page and save again.",
+    "STARTER_QUESTION_NOT_FOUND": "A starter question was removed while saving. Reload the page and save again.",
+    "CUSTOM_TONE_REQUIRED": "Describe the tone you want, or pick a preset.",
+    "VALIDATION_FAILED": "Please check the settings, then save again.",
+    "NETWORK_ERROR": "The server could not be reached. Please try again in a moment.",
+    "INTERNAL_ERROR": "The server could not finish that. Please try again in a moment.",
+    "INVALID_RESPONSE": "The server sent an answer we could not read. Please try again in a moment.",
+    "UNAUTHENTICATED": "Your session has ended. Please sign in again.",
+    "UNAUTHORIZED": "Your session has ended. Please sign in again.",
+    "HTTP_401": "Your session has ended. Please sign in again.",
+    "USER_NOT_REGISTERED": "Your account is not set up yet. Please sign out and sign in again.",
+    "fallback": "Something went wrong on our side. Please try again in a moment."
+  },
+  "warnings": {
+    "temperatureHigh": "High: answers may drift from your documents' wording",
+    "maxResponseTokensLow": "Short: longer answers may be cut off",
+    "maxResponseTokensHigh": "Long: answers can take much longer",
+    "topKLow": "Few chunks: answers may miss information",
+    "topKHigh": "Many chunks: slower, less focused answers",
+    "maxContextTokensLow": "Small: the model may not see enough text",
+    "maxContextTokensHigh": "Large: answers will be slower",
+    "chunkSizeLow": "Small chunks: less context per citation",
+    "chunkSizeHigh": "Large chunks: less precise search and citations",
+    "chunkOverlapLow": "No overlap: sentences may be split between chunks",
+    "chunkOverlapHigh": "Large overlap: more repeated text to store"
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "chatbots": [
+    {
+      "id": "bot_admission",
+      "name": "Admission Assistant",
+      "description": "Programs, fees and application deadlines",
+      "status": "PENDING",
+      "documentCount": 6,
+      "processingCount": 0,
+      "channels": [
+        "LINK"
+      ],
+      "messageCount": 0,
+      "createdAt": "2026-10-09T09:00:00Z",
+      "updatedAt": "2026-11-03T07:40:18.270Z",
+      "lastActivityAt": null,
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_support",
+      "name": "Customer Support",
+      "description": "Answers billing, refund and account questions",
+      "status": "ACTIVE",
+      "documentCount": 12,
+      "processingCount": 0,
+      "channels": [
+        "LINK"
+      ],
+      "messageCount": 12480,
+      "createdAt": "2026-09-12T09:00:00Z",
+      "updatedAt": "2026-11-03T09:08:11.949Z",
+      "lastActivityAt": "2026-10-27T06:40:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_hr",
+      "name": "HR Policy Helper",
+      "description": "Leave, benefits and internal policy lookups",
+      "status": "ACTIVE",
+      "documentCount": 9,
+      "processingCount": 0,
+      "channels": [
+        "LINK",
+        "WIDGET"
+      ],
+      "messageCount": 3215,
+      "createdAt": "2026-09-12T09:00:00Z",
+      "updatedAt": "2026-11-05T01:47:54.849Z",
+      "lastActivityAt": "2026-10-26T15:05:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_it",
+      "name": "IT Helpdesk",
+      "description": "Password resets, VPN and device setup",
+      "status": "ACTIVE",
+      "documentCount": 31,
+      "processingCount": 2,
+      "channels": [
+        "WIDGET",
+        "TELEGRAM"
+      ],
+      "messageCount": 7630,
+      "createdAt": "2026-08-28T09:00:00Z",
+      "updatedAt": "2026-10-07T02:18:00Z",
+      "lastActivityAt": "2026-10-27T02:18:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_onboarding",
+      "name": "Onboarding Guide",
+      "description": "Walks new staff through their first week",
+      "status": "PAUSED",
+      "documentCount": 14,
+      "processingCount": 0,
+      "channels": [
+        "TELEGRAM"
+      ],
+      "messageCount": 1904,
+      "createdAt": "2026-08-15T09:00:00Z",
+      "updatedAt": "2026-11-03T09:03:38.508Z",
+      "lastActivityAt": "2026-10-20T11:30:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_faq_km",
+      "name": "Product FAQ (Khmer)",
+      "description": "Khmer-language product questions",
+      "status": "ACTIVE",
+      "documentCount": 13,
+      "processingCount": 0,
+      "channels": [
+        "LINK",
+        "WIDGET"
+      ],
+      "messageCount": 0,
+      "createdAt": "2026-10-03T09:00:00Z",
+      "updatedAt": "2026-11-03T09:06:40.111Z",
+      "lastActivityAt": null,
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_sales",
+      "name": "Sales Playbook",
+      "description": "Pricing, objections and competitor notes",
+      "status": "DRAFT",
+      "documentCount": 0,
+      "processingCount": 0,
+      "channels": [],
+      "messageCount": 0,
+      "createdAt": "2026-10-01T09:00:00Z",
+      "updatedAt": "2026-10-01T09:00:00Z",
+      "lastActivityAt": null,
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_student",
+      "name": "Student Services",
+      "description": "Enrolment, ID cards and campus questions",
+      "status": "DISABLED",
+      "documentCount": 9,
+      "processingCount": 0,
+      "channels": [
+        "LINK"
+      ],
+      "messageCount": 88,
+      "createdAt": "2026-07-20T09:00:00Z",
+      "updatedAt": "2026-10-09T08:12:00Z",
+      "lastActivityAt": "2026-10-09T08:12:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_library",
+      "name": "Library Assistant",
+      "description": "Opening hours, borrowing rules and catalogue lookups",
+      "status": "DISABLED",
+      "documentCount": 5,
+      "processingCount": 0,
+      "channels": [
+        "LINK"
+      ],
+      "messageCount": 1340,
+      "createdAt": "2026-08-02T09:00:00Z",
+      "updatedAt": "2026-11-04T02:08:49.983Z",
+      "lastActivityAt": "2026-10-21T08:10:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_scholarship",
+      "name": "Scholarship Desk",
+      "description": "Grants, eligibility and application deadlines",
+      "status": "DISABLED",
+      "documentCount": 7,
+      "processingCount": 0,
+      "channels": [
+        "LINK",
+        "WIDGET"
+      ],
+      "messageCount": 642,
+      "createdAt": "2026-07-04T09:00:00Z",
+      "updatedAt": "2026-10-15T16:40:00Z",
+      "lastActivityAt": "2026-10-12T11:05:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_alumni",
+      "name": "Alumni Network",
+      "description": "Reunions, mentoring and alumni events",
+      "status": "ACTIVE",
+      "documentCount": 11,
+      "processingCount": 0,
+      "channels": [
+        "LINK",
+        "WIDGET"
+      ],
+      "messageCount": 2180,
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-11-03T07:01:11.272Z",
+      "lastActivityAt": "2026-10-05T09:40:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_events",
+      "name": "Campus Events",
+      "description": "Open days, workshops and club activities",
+      "status": "DISABLED",
+      "documentCount": 6,
+      "processingCount": 0,
+      "channels": [
+        "LINK"
+      ],
+      "messageCount": 410,
+      "createdAt": "2026-05-30T09:00:00Z",
+      "updatedAt": "2026-10-26T11:15:00Z",
+      "lastActivityAt": "2026-10-24T07:50:00Z",
+      "ownerName": "Alex Vance"
+    },
+    {
+      "id": "bot_mw0b5p6f",
+      "name": "Boy loy bot",
+      "description": "This bot for handsome boy asking",
+      "status": "DRAFT",
+      "documentCount": 0,
+      "processingCount": 0,
+      "channels": [],
+      "messageCount": 0,
+      "createdAt": "2026-11-03T06:29:46.551Z",
+      "updatedAt": "2026-11-03T06:29:46.551Z",
+      "lastActivityAt": null,
+      "ownerName": "do do"
+    }
+  ],
+  "configs": {
+    "bot_mw0b5p6f": {
+      "chatModelId": "qwen3:8b",
+      "embeddingModelId": "bge-m3",
+      "systemInstructions": "",
+      "tonePreset": "PROFESSIONAL",
+      "customTone": "",
+      "answerLength": "CONCISE",
+      "answerFormat": "MARKDOWN",
+      "language": "AUTO",
+      "sourceVisibility": "NAME_ONLY",
+      "starterQuestions": [],
+      "temperature": 0.4,
+      "maxResponseTokens": 1024,
+      "topK": 5,
+      "searchMode": "HYBRID",
+      "maxContextTokens": 4000,
+      "chunkSize": 500,
+      "chunkOverlap": 50
+    }
+  },
+  "sources": {
+    "bot_faq_km": [
+      {
+        "id": "src_mvz7gjkc_web_0",
+        "kind": "URL",
+        "name": "www.google.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_1",
+        "kind": "URL",
+        "name": "github.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_2",
+        "kind": "URL",
+        "name": "www.wikipedia.org",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_3",
+        "kind": "URL",
+        "name": "www.youtube.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_4",
+        "kind": "URL",
+        "name": "www.openai.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_5",
+        "kind": "URL",
+        "name": "google.fake-domain-12345.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_6",
+        "kind": "URL",
+        "name": "this-website-does-not-exist-987654.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "src_mvz7gjkd_web_7",
+        "kind": "URL",
+        "name": "github.com/invalid-page-123456789",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-02T11:58:27.852Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "doc_refund",
+        "kind": "FILE",
+        "name": "Refund policy 2026.pdf",
+        "typeLabel": "PDF",
+        "sizeBytes": 2400000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 96,
+        "uploadedAt": "2026-10-02T09:12:00Z",
+        "lastIndexedAt": "2026-10-02T09:18:00Z"
+      },
+      {
+        "id": "doc_billing_faq",
+        "kind": "FILE",
+        "name": "Billing FAQ.docx",
+        "typeLabel": "DOCX",
+        "sizeBytes": 120000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 14,
+        "uploadedAt": "2026-10-02T09:14:00Z",
+        "lastIndexedAt": "2026-10-02T09:16:00Z"
+      },
+      {
+        "id": "doc_pricing",
+        "kind": "FILE",
+        "name": "Pricing tiers.xlsx",
+        "typeLabel": "XLSX",
+        "sizeBytes": 64000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-05T08:40:00Z",
+        "lastIndexedAt": "2026-10-05T08:42:00Z"
+      },
+      {
+        "id": "doc_api_notes",
+        "kind": "FILE",
+        "name": "API integration notes.md",
+        "typeLabel": "MD",
+        "sizeBytes": 18000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 11,
+        "uploadedAt": "2026-10-08T14:20:00Z",
+        "lastIndexedAt": "2026-10-08T14:22:00Z"
+      },
+      {
+        "id": "doc_help_billing",
+        "kind": "URL",
+        "name": "help.acme.com/billing",
+        "typeLabel": "WEB",
+        "sizeBytes": 42000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-03T11:02:00Z",
+        "lastIndexedAt": "2026-10-03T11:05:00Z"
+      }
+    ],
+    "bot_admission": [
+      {
+        "id": "src_mw00xyqd_web_0",
+        "kind": "URL",
+        "name": "www.hrd.com",
+        "typeLabel": "WEB",
+        "sizeBytes": null,
+        "status": "QUEUED",
+        "failureReason": null,
+        "chunks": 0,
+        "uploadedAt": "2026-11-03T01:43:49.525Z",
+        "lastIndexedAt": null
+      },
+      {
+        "id": "doc_refund",
+        "kind": "FILE",
+        "name": "Refund policy 2026.pdf",
+        "typeLabel": "PDF",
+        "sizeBytes": 2400000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 96,
+        "uploadedAt": "2026-10-02T09:12:00Z",
+        "lastIndexedAt": "2026-10-02T09:18:00Z"
+      },
+      {
+        "id": "doc_billing_faq",
+        "kind": "FILE",
+        "name": "Billing FAQ.docx",
+        "typeLabel": "DOCX",
+        "sizeBytes": 120000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 14,
+        "uploadedAt": "2026-10-02T09:14:00Z",
+        "lastIndexedAt": "2026-10-02T09:16:00Z"
+      },
+      {
+        "id": "doc_pricing",
+        "kind": "FILE",
+        "name": "Pricing tiers.xlsx",
+        "typeLabel": "XLSX",
+        "sizeBytes": 64000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-05T08:40:00Z",
+        "lastIndexedAt": "2026-10-05T08:42:00Z"
+      },
+      {
+        "id": "doc_api_notes",
+        "kind": "FILE",
+        "name": "API integration notes.md",
+        "typeLabel": "MD",
+        "sizeBytes": 18000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 11,
+        "uploadedAt": "2026-10-08T14:20:00Z",
+        "lastIndexedAt": "2026-10-08T14:22:00Z"
+      },
+      {
+        "id": "doc_help_billing",
+        "kind": "URL",
+        "name": "help.acme.com/billing",
+        "typeLabel": "WEB",
+        "sizeBytes": 42000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-03T11:02:00Z",
+        "lastIndexedAt": "2026-10-03T11:05:00Z"
+      }
+    ],
+    "bot_mw0b5p6f": [],
+    "bot_library": [
+      {
+        "id": "doc_refund",
+        "kind": "FILE",
+        "name": "Refund policy 2026.pdf",
+        "typeLabel": "PDF",
+        "sizeBytes": 2400000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 96,
+        "uploadedAt": "2026-10-02T09:12:00Z",
+        "lastIndexedAt": "2026-10-02T09:18:00Z"
+      },
+      {
+        "id": "doc_billing_faq",
+        "kind": "FILE",
+        "name": "Billing FAQ.docx",
+        "typeLabel": "DOCX",
+        "sizeBytes": 120000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 14,
+        "uploadedAt": "2026-10-02T09:14:00Z",
+        "lastIndexedAt": "2026-10-02T09:16:00Z"
+      },
+      {
+        "id": "doc_pricing",
+        "kind": "FILE",
+        "name": "Pricing tiers.xlsx",
+        "typeLabel": "XLSX",
+        "sizeBytes": 64000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-05T08:40:00Z",
+        "lastIndexedAt": "2026-10-05T08:42:00Z"
+      },
+      {
+        "id": "doc_api_notes",
+        "kind": "FILE",
+        "name": "API integration notes.md",
+        "typeLabel": "MD",
+        "sizeBytes": 18000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 11,
+        "uploadedAt": "2026-10-08T14:20:00Z",
+        "lastIndexedAt": "2026-10-08T14:22:00Z"
+      },
+      {
+        "id": "doc_help_billing",
+        "kind": "URL",
+        "name": "help.acme.com/billing",
+        "typeLabel": "WEB",
+        "sizeBytes": 42000,
+        "status": "READY",
+        "failureReason": null,
+        "chunks": 6,
+        "uploadedAt": "2026-10-03T11:02:00Z",
+        "lastIndexedAt": "2026-10-03T11:05:00Z"
+      }
+    ]
+  }
+}

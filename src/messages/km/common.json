@@ -1,0 +1,69 @@
+{
+  "actions": {
+    "save": "រក្សាទុក",
+    "saveChanges": "រក្សាទុកការផ្លាស់ប្ដូរ",
+    "saving": "កំពុងរក្សាទុក…",
+    "cancel": "បោះបង់",
+    "close": "បិទ",
+    "delete": "លុប",
+    "deleting": "កំពុងលុប…",
+    "edit": "កែសម្រួល",
+    "add": "បន្ថែម",
+    "remove": "ដកចេញ",
+    "create": "បង្កើត",
+    "confirm": "បញ្ជាក់",
+    "continue": "បន្ត",
+    "back": "ថយក្រោយ",
+    "next": "បន្ទាប់",
+    "previous": "មុន",
+    "done": "រួចរាល់",
+    "retry": "ព្យាយាមម្ដងទៀត",
+    "copy": "ចម្លង",
+    "copied": "បានចម្លង",
+    "upload": "បង្ហោះ",
+    "download": "ទាញយក",
+    "search": "ស្វែងរក",
+    "view": "មើល",
+    "open": "បើក",
+    "refresh": "ផ្ទុកឡើងវិញ",
+    "reset": "កំណត់ឡើងវិញ",
+    "send": "ផ្ញើ",
+    "submit": "ដាក់ស្នើ",
+    "replace": "ជំនួស",
+    "skip": "រំលង",
+    "learnMore": "ស្វែងយល់បន្ថែម",
+    "signIn": "ចូលគណនី"
+  },
+  "state": {
+    "loading": "កំពុងផ្ទុក…",
+    "none": "គ្មាន",
+    "unavailable": "មិនមាន",
+    "noValue": "—",
+    "optional": "ស្រេចចិត្ត",
+    "required": "ចាំបាច់",
+    "yes": "បាទ/ចាស",
+    "no": "ទេ",
+    "on": "បើក",
+    "off": "បិទ",
+    "all": "ទាំងអស់"
+  },
+  "errors": {
+    "generic": "មានបញ្ហាកើតឡើង។ សូមព្យាយាមម្ដងទៀត។",
+    "loadFailed": "យើងមិនអាចផ្ទុកផ្នែកនេះបានទេ។ សូមព្យាយាមម្ដងទៀត។",
+    "sessionExpired": "Session របស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្ដងទៀត។"
+  },
+  "chatbotStatus": {
+    "DRAFT": "DRAFT",
+    "PENDING": "PENDING",
+    "ACTIVE": "ACTIVE",
+    "PAUSED": "PAUSED",
+    "DISABLED": "DISABLED"
+  },
+  "pagination": {
+    "page": "ទំព័រ {{page, number}}",
+    "prev": "មុន",
+    "next": "បន្ទាប់",
+    "previousPage": "ទៅទំព័រមុន",
+    "nextPage": "ទៅទំព័របន្ទាប់"
+  }
+}

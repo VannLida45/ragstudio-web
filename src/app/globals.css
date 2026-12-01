@@ -1,0 +1,1114 @@
+/* ============================================================================
+   RAG Studio — src/app/globals.css  (Tailwind CSS v4)
+   1. Colour tokens: light (default) + dark ([data-theme="dark"] on <html>)
+   1b. shadcn/ui colour names, mapped to our tokens
+   2. @theme: turns tokens into utilities (bg-page, text-ink, rounded-card, text-h1…)
+   3. Base styles
+   Use the utilities in components — never raw hex.
+   ========================================================================= */
+
+@import "tailwindcss";
+/* HeroUI (used for the audit log drawer). Keep it BEFORE our tokens below, so ours win on shared names. */
+/* The CSS lives behind the "./css" entry. Importing the bare package name
+   resolves to its JavaScript entry, which PostCSS cannot read. */
+@import "@heroui/styles/css";
+/* Radix enter/exit animations used by the shadcn components (CSS only) */
+@import "tw-animate-css";
+
+/* `dark:` utilities follow the data-theme attribute set by the theme toggle */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Height breakpoint (auth screens): roomier spacing on tall screens */
+@custom-variant tall (@media (min-height: 56.25rem));
+
+/* ---------------------------------------------------------------------------
+   1. COLOUR TOKENS (change per theme)
+   ------------------------------------------------------------------------ */
+:root,
+/* An element can carry its own theme too (the widget preview). */
+[data-theme="light"] {
+  /* surfaces */
+  --bg-page: #fafaf9;
+  --bg-card: #ffffff;
+  --bg-subtle: #f0f0ee; /* table head, hovered row, inset block */
+  --bg-muted: #ececea; /* chips, neutral tags */
+  --bg-disabled: #f6f6f4;
+  --bg-skeleton: #d6d6d2;
+  --bg-sidebar: var(--bg-page); /* own token so dark mode can make it darker */
+
+  /* inverse = the black block in light mode, white block in dark mode
+     (primary button, "Publish" card, chat user bubble) */
+  --bg-inverse: #111111;
+  --ink-inverse: #ffffff;
+
+  /* text */
+  --ink-primary: #111111; /* headings, key numbers */
+  --ink-body: #444444; /* body copy */
+  --ink-secondary: #6b6b6b;
+  --ink-muted: #8a8a86; /* meta, placeholders */
+  --ink-disabled: #9a9a96;
+
+  /* borders */
+  --border-default: #e4e4e0;
+  --border-strong: #111111; /* focus / selected outline */
+  --border-dashed: #c9c9c4;
+
+  /* fill behind a selected card (radio card, picked option) */
+  --selected-tint: var(--bg-subtle);
+
+  /* toast block: dark in BOTH themes, so it never turns into the accent */
+  --bg-toast: #111111;
+  --ink-on-toast: #ffffff;
+
+  /* big "not available" icon circle */
+  --notice-danger-bg: var(--danger-tint);
+  --notice-danger-icon: var(--danger-text);
+
+  /* accent */
+  --accent: #4b3fd1;
+  --accent-tint: #ecebff;
+
+  /* status: solid / text / tint */
+  --success: #2e9e66;
+  --success-text: #17653f;
+  --success-tint: #e3f4ea;
+  --warning: #e0a100;
+  --warning-text: #7a4a00;
+  --warning-tint: #ffefc2;
+  --alert: #e2601f; /* orange: stopped for now, not an error (PAUSED) */
+  --alert-text: #7a3310;
+  --alert-tint: #fde3d1;
+  --danger: #b3261e;
+  --danger-text: #b3261e;
+  --danger-tint: #fde8e6;
+  --ink-on-danger: #ffffff; /* text on a solid danger button */
+  --info-text: #2b49c4;
+  --info-tint: #e5ecff;
+  --neutral-text: #555555;
+  --neutral-tint: #ececea;
+
+  /* auth screens (/demo/...): lavender page with soft blobs, see-through cards,
+     status borders for the info boxes. Same values as the Keycloak theme. */
+  --bg-auth: #f2f1f8;
+  --auth-blob: #dedaf8;
+  --bg-glass: rgb(255 255 255 / 0.7);
+  --border-glass: rgb(255 255 255 / 0.9);
+  --success-line: #a9e6cb;
+  --warning-line: #f2cf7c;
+  --danger-line: #f5c6c2;
+
+  /* moving light on the landing page glass title */
+  --glass-sheen: rgb(255 255 255 / 0.75);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  /* Neutral near-black surfaces, low-contrast borders, quiet status tints.
+     Each surface step is about +4% lightness: page < card < subtle < muted. */
+  --bg-page: #0e0f11;
+  --bg-card: #16171a;
+  --bg-subtle: #1d1e22;
+  --bg-muted: #25262b;
+  --bg-disabled: #1a1b1e;
+  --bg-skeleton: #2a2b30;
+  --bg-sidebar: #0b0c0e;
+
+  /* Inverse mirrors light mode: a white block with dark text
+     (primary button, user bubble, active sidebar item). */
+  --bg-inverse: #ededef;
+  --ink-inverse: #0e0f11;
+
+  --ink-primary: #ededef;
+  --ink-body: #c8c8ce;
+  --ink-secondary: #9b9ba4;
+  --ink-muted: #76767f;
+  --ink-disabled: #55555d;
+
+  --border-default: #232428;
+  --border-strong: #3a3b42;
+  --border-dashed: #34353b;
+
+  --accent: #8b83ff;
+  --accent-tint: rgb(139 131 255 / 0.12);
+  --selected-tint: var(--bg-subtle);
+
+  --bg-toast: #1d1e22;
+  --ink-on-toast: #ededef;
+
+  --glass-sheen: #ffffff;
+
+  --notice-danger-bg: #c0392f;
+  --notice-danger-icon: var(--warning-text);
+
+  /* status: soft tints + hairline borders instead of muddy fills */
+  --success-text: #4cc38a;
+  --success-tint: rgb(76 195 138 / 0.08);
+  --warning-text: #f0b94a;
+  --warning-tint: rgb(240 185 74 / 0.08);
+  --alert-text: #f39a6b;
+  --alert-tint: rgb(243 154 107 / 0.08);
+  --danger-text: #ff7b72;
+  --danger-tint: rgb(255 123 114 / 0.08);
+  --ink-on-danger: #ffffff;
+  --info-text: #8fa8ff;
+  --info-tint: rgb(143 168 255 / 0.09);
+  --neutral-text: #b4b4bb;
+  --neutral-tint: #1d1e22;
+
+  --bg-auth: #141318;
+  --auth-blob: rgb(123 112 255 / 0.16);
+  --bg-glass: rgb(22 23 26 / 0.72);
+  --border-glass: rgb(255 255 255 / 0.06);
+  --success-line: rgb(76 195 138 / 0.28);
+  --warning-line: rgb(240 185 74 / 0.28);
+  --danger-line: rgb(255 123 114 / 0.3);
+
+  color-scheme: dark;
+}
+
+/* Dark mode only: bg-inverse is white here, so table headers get a quiet surface. */
+[data-theme="dark"] thead th.bg-inverse {
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+}
+
+/* Dark mode stat cards: a tinted hairline border and a see-through icon tile. */
+[data-theme="dark"] .bg-warning-tint.border-line {
+  border-color: var(--warning-line);
+}
+[data-theme="dark"] .bg-success-tint.border-line {
+  border-color: var(--success-line);
+}
+[data-theme="dark"] .bg-danger-tint.border-line {
+  border-color: var(--danger-line);
+}
+[data-theme="dark"]
+  :is(
+    .bg-warning-tint,
+    .bg-success-tint,
+    .bg-danger-tint,
+    .bg-info-tint,
+    .bg-alert-tint
+  )
+  .bg-card.rounded-small {
+  background: rgb(255 255 255 / 0.05);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+
+/* ---------------------------------------------------------------------------
+   1b. SHADCN/UI COLOURS
+   Names that shadcn/ui components use (bg-background, bg-sidebar, …).
+   They only point to our tokens above, so they follow light/dark mode
+   by themselves. Never put hex values here: change our tokens instead.
+   Not here on purpose: --accent and --muted. Those names are already our
+   own tokens (purple accent, chip grey), so shadcn's `bg-accent` hover is
+   swapped for `bg-subtle` inside the shadcn components.
+   ------------------------------------------------------------------------ */
+:root,
+/* Recomputed inside an element with its own theme. */
+[data-theme] {
+  --background: var(--bg-page);
+  --foreground: var(--ink-primary);
+  --popover: var(--bg-card);
+  --popover-foreground: var(--ink-primary);
+  --primary: var(--bg-inverse);
+  --primary-foreground: var(--ink-inverse);
+  --secondary: var(--bg-muted);
+  --secondary-foreground: var(--ink-primary);
+  --muted-foreground: var(--ink-secondary);
+  --destructive: var(--danger);
+  --border: var(--border-default);
+  --input: var(--border-default);
+  --ring: var(--accent);
+
+  --sidebar: var(--bg-sidebar);
+  --sidebar-foreground: var(--ink-body);
+  --sidebar-primary: var(--bg-inverse);
+  --sidebar-primary-foreground: var(--ink-inverse);
+  --sidebar-accent: var(--bg-subtle);
+  --sidebar-accent-foreground: var(--ink-primary);
+  --sidebar-border: var(--border-default);
+  --sidebar-ring: var(--accent);
+
+  /* HeroUI drawers, modals and popovers read this. Hide their scrollbars too. */
+  --scrollbar-width: none;
+}
+
+/* ---------------------------------------------------------------------------
+   2. TAILWIND THEME
+   ------------------------------------------------------------------------ */
+@theme inline {
+  /* fonts (variables come from next/font in layout.tsx) */
+  /* Gabarito has no Khmer or Korean letters, so those fall through to
+     Kantumruy Pro and Noto Sans KR. */
+  --font-sans:
+    var(--font-gabarito), var(--font-kantumruy-pro), var(--font-noto-kr),
+    ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  /* Geist Mono has no Khmer or Korean letters either, so the same fallbacks apply. */
+  --font-mono:
+    var(--font-geist-mono), var(--font-kantumruy-pro), var(--font-noto-kr),
+    ui-monospace, Menlo, Consolas, monospace;
+  --font-khmer: var(--font-kantumruy-pro), var(--font-gabarito), sans-serif;
+  --font-korean: var(--font-noto-kr), var(--font-gabarito), sans-serif;
+
+  /* colours */
+  --color-page: var(--bg-page);
+  --color-card: var(--bg-card);
+  --color-subtle: var(--bg-subtle);
+  --color-muted: var(--bg-muted);
+  --color-disabled: var(--bg-disabled);
+  --color-skeleton: var(--bg-skeleton);
+  --color-inverse: var(--bg-inverse);
+  --color-on-inverse: var(--ink-inverse);
+
+  --color-ink: var(--ink-primary);
+  --color-ink-body: var(--ink-body);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-disabled: var(--ink-disabled);
+
+  --color-line: var(--border-default);
+  --color-line-strong: var(--border-strong);
+  --color-line-dashed: var(--border-dashed);
+
+  --color-accent: var(--accent);
+  --color-accent-tint: var(--accent-tint);
+  --color-selected-tint: var(--selected-tint);
+
+  --color-toast: var(--bg-toast);
+  --color-on-toast: var(--ink-on-toast);
+  --color-notice-danger: var(--notice-danger-bg);
+  --color-notice-danger-icon: var(--notice-danger-icon);
+
+  --color-success: var(--success);
+  --color-success-text: var(--success-text);
+  --color-success-tint: var(--success-tint);
+  --color-warning: var(--warning);
+  --color-warning-text: var(--warning-text);
+  --color-warning-tint: var(--warning-tint);
+  --color-alert: var(--alert);
+  --color-alert-text: var(--alert-text);
+  --color-alert-tint: var(--alert-tint);
+  --color-danger: var(--danger);
+  --color-danger-text: var(--danger-text);
+  --color-danger-tint: var(--danger-tint);
+  --color-on-danger: var(--ink-on-danger);
+  --color-info-text: var(--info-text);
+  --color-info-tint: var(--info-tint);
+  --color-neutral-text: var(--neutral-text);
+  --color-neutral-tint: var(--neutral-tint);
+
+  /* auth screens */
+  --color-auth: var(--bg-auth);
+  --color-auth-blob: var(--auth-blob);
+  --color-glass: var(--bg-glass);
+  --color-line-glass: var(--border-glass);
+  --color-success-line: var(--success-line);
+  --color-warning-line: var(--warning-line);
+  --color-danger-line: var(--danger-line);
+
+  /* shadcn/ui colours (values in section 1b) */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@theme {
+  /* radius */
+  --radius-xs: 4px; /* icon chip */
+  --radius-tag: 8px; /* badge */
+  --radius-small: 12px; /* inner block, small button */
+  --radius-input: 16px; /* field, select, button */
+  --radius-card-sm: 20px; /* small card */
+  --radius-card: 28px; /* main card, modal */
+  --radius-pill: 999px;
+
+  /* shadows */
+  --shadow-subtle:
+    0 1px 3px rgb(0 0 0 / 0.04), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+  --shadow-card: 0 2px 10px rgb(17 17 17 / 0.07);
+  --shadow-elevated:
+    0 5px 20px rgb(17 17 17 / 0.1), 0 1px 6px rgb(17 17 17 / 0.04);
+  --shadow-modal:
+    0 25px 60px -12px rgb(0 0 0 / 0.12), 0 0 0 1px rgb(0 0 0 / 0.06);
+  /* auth screens: soft shadow under the floating card */
+  --shadow-auth: 0 24px 60px -24px rgb(75 63 209 / 0.18);
+
+  /* layout */
+  --container-content: 75rem; /* 1200px at 16px root; scales with root size */
+
+  /* type scale: size / line-height / weight / tracking */
+  /* big faded error number behind the illustration (auth error page) */
+  --text-error-code: clamp(8rem, 32vw, 16rem); /* 128 on phones up to 256 */
+  --text-error-code--line-height: 1;
+  --text-error-code--font-weight: 800;
+  --text-error-code--letter-spacing: -0.04em;
+  --text-display: 4.5rem; /* 72 */
+  --text-display--line-height: 4.75rem;
+  --text-display--font-weight: 800;
+  --text-display--letter-spacing: -0.04em;
+
+  --text-h1: 3rem; /* 48 page / hero title */
+  --text-h1--line-height: 3.625rem;
+  --text-h1--font-weight: 700;
+  --text-h1--letter-spacing: -0.03em;
+
+  --text-h2: 2.5rem; /* 40 */
+  --text-h2--line-height: 3rem;
+  --text-h2--font-weight: 700;
+  --text-h2--letter-spacing: -0.03em;
+
+  --text-h3: 2rem; /* 32 section title */
+  --text-h3--line-height: 2.375rem;
+  --text-h3--font-weight: 700;
+  --text-h3--letter-spacing: -0.03em;
+
+  --text-h4: 1.75rem; /* 28 */
+  --text-h4--line-height: 2.125rem;
+  --text-h4--font-weight: 700;
+  --text-h4--letter-spacing: -0.02em;
+
+  --text-h5: 1.5rem; /* 24 modal title */
+  --text-h5--line-height: 1.75rem;
+  --text-h5--font-weight: 700;
+  --text-h5--letter-spacing: -0.02em;
+
+  --text-s1: 1.125rem; /* 18 bold — card title */
+  --text-s1--line-height: 1.75rem;
+  --text-s1--font-weight: 700;
+  --text-s2: 1rem; /* 16 bold — section title */
+  --text-s2--line-height: 1.5rem;
+  --text-s2--font-weight: 700;
+
+  --text-p1: 1rem; /* 16 regular */
+  --text-p1--line-height: 1.5rem;
+  --text-p2: 1rem; /* 16 medium */
+  --text-p2--line-height: 1.5rem;
+  --text-p2--font-weight: 500;
+  --text-p3: 0.875rem; /* 14 regular — app default */
+  --text-p3--line-height: 1.25rem;
+  --text-p4: 0.875rem; /* 14 medium — table cell, label */
+  --text-p4--line-height: 1.25rem;
+  --text-p4--font-weight: 500;
+
+  --text-c1: 0.75rem; /* 12 caption */
+  --text-c1--line-height: 1rem;
+  --text-c2: 0.75rem; /* 12 medium */
+  --text-c2--line-height: 1rem;
+  --text-c2--font-weight: 500;
+  --text-c3: 0.625rem; /* 10 micro label */
+  --text-c3--line-height: 0.875rem;
+  --text-c3--font-weight: 500;
+
+  --text-eyebrow: 0.6875rem; /* 11 uppercase, wide */
+  --text-eyebrow--line-height: 1rem;
+  --text-eyebrow--font-weight: 500;
+  --text-eyebrow--letter-spacing: 0.16em;
+
+  --text-btn-sm: 0.875rem;
+  --text-btn-sm--line-height: 1rem;
+  --text-btn-sm--font-weight: 700;
+  --text-btn-md: 1rem;
+  --text-btn-md--line-height: 1.25rem;
+  --text-btn-md--font-weight: 700;
+
+  /* auth screens: uppercase field labels ("EMAIL", "PASSWORD") */
+  --text-label: 0.8125rem; /* 13 */
+  --text-label--line-height: 1rem;
+  --text-label--font-weight: 700;
+  --text-label--letter-spacing: 0.06em;
+}
+
+/* ---------------------------------------------------------------------------
+   3. BASE
+   ------------------------------------------------------------------------ */
+@layer base {
+  * {
+    border-color: var(--border-default);
+    /* Hide scrollbars everywhere. Scrolling still works. */
+    scrollbar-width: none;
+  }
+
+  html {
+    /* 100% root size: all rem-based type and spacing scale up together */
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  /* App pages: no bounce at the page ends. The bounce pushes the sticky page header off the top. */
+  html:has([data-slot="sidebar-inset"]) {
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--ink-body);
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--ink-primary);
+  }
+
+  /* Khmer text: own font + taller lines */
+  :lang(km),
+  .font-khmer {
+    font-family: var(--font-khmer);
+    line-height: 1.7;
+  }
+
+  /* Kantumruy Pro and Noto Sans KR look thin at 400 next to Gabarito, so
+     regular text there is drawn at 500. Text with its own weight (medium,
+     bold) keeps it: utilities win over this base rule. */
+  :lang(km),
+  :lang(ko),
+  .font-khmer {
+    font-weight: 500;
+  }
+
+  /* Korean text: own font, and break lines between words, not inside them */
+  :lang(ko) {
+    font-family: var(--font-korean);
+    word-break: keep-all;
+  }
+
+  table,
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::selection {
+    background: var(--accent-tint);
+    color: var(--ink-primary);
+  }
+
+  ::placeholder {
+    color: var(--ink-muted);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* Tailwind v4 dropped the old `cursor: pointer` on buttons, so put it back
+     for anything clickable. Disabled controls keep the default arrow. */
+  button:not(:disabled),
+  summary,
+  [role="button"]:not([aria-disabled="true"]),
+  label[for] {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Slide animation for the audit log drawer (HeroUI). */
+
+.audit-drawer {
+  --audit-drawer-width: 28rem;
+}
+
+@keyframes audit-drawer-in {
+  from {
+    transform: translateX(var(--audit-drawer-width));
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes audit-drawer-out {
+  from {
+    transform: none;
+  }
+  to {
+    transform: translateX(var(--audit-drawer-width));
+  }
+}
+
+.audit-drawer[data-entering="true"] {
+  animation: audit-drawer-in 300ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.audit-drawer[data-exiting="true"] {
+  animation: audit-drawer-out 300ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+/* Switch off HeroUI's own slide of the inner panel, so the two slides do not add up. */
+.drawer__content.audit-drawer[data-entering="true"] .drawer__dialog,
+.drawer__content.audit-drawer[data-exiting="true"] .drawer__dialog {
+  translate: 0 0;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .audit-drawer[data-entering="true"],
+  .audit-drawer[data-exiting="true"] {
+    animation: none;
+  }
+}
+/* ---------------------------------------------------------------------------
+   4. VOICE INPUT WAVEFORM
+   Bars that move while the microphone is listening. Each bar gets its own
+   animation-delay from the component.
+   ------------------------------------------------------------------------ */
+@keyframes voice-bar {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.voice-bar {
+  animation: voice-bar 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-bar {
+    animation: none;
+    transform: scaleY(0.6);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   5. LOADING RING
+   The ring in <Spinner>. It jumps one wedge at a time (12 steps), so the
+   solid wedge always lands where the next wedge is drawn.
+   ------------------------------------------------------------------------ */
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ring-spinner {
+  animation: ring-spin 1s steps(12, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-spinner {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   6. LOGO LOADER
+   The ring in <LogoLoader> turns while its arc grows and shrinks. The logo
+   makes one turn, then pauses until the next loop.
+   ------------------------------------------------------------------------ */
+@keyframes logo-loader-arc {
+  0% {
+    stroke-dasharray: 1 360;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 180 360;
+    stroke-dashoffset: -40;
+  }
+  100% {
+    stroke-dasharray: 1 360;
+    stroke-dashoffset: -360;
+  }
+}
+
+@keyframes logo-loader-logo {
+  0% {
+    transform: rotate(0deg);
+  }
+  65%,
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.logo-loader-ring {
+  animation: ring-spin 1.6s linear infinite;
+}
+
+.logo-loader-arc {
+  animation: logo-loader-arc 1.6s ease-in-out infinite;
+}
+
+.logo-loader-logo {
+  animation: logo-loader-logo 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-loader-ring,
+  .logo-loader-arc,
+  .logo-loader-logo {
+    animation: none;
+  }
+
+  .logo-loader-arc {
+    stroke-dasharray: 120 360;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   SKELETON SHIMMER
+   A soft light that sweeps across a loading block. Put it on a Skeleton
+   together with `animate-none` (the shimmer replaces the pulse).
+   ------------------------------------------------------------------------ */
+
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.skeleton-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--bg-card) 70%, transparent) 50%,
+    transparent 100%
+  );
+  animation: skeleton-shimmer 1.6s infinite;
+}
+
+@keyframes skeleton-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer::after {
+    animation: none;
+    display: none;
+  }
+}
+
+/* Landing page title: text that looks like glass, with a light passing over it */
+.glass-text {
+  /* Room for letters like "y", so the bottom of the letter is not cut off */
+  padding-bottom: 0.08em;
+  color: transparent;
+  background-image:
+    linear-gradient(
+      105deg,
+      transparent 38%,
+      var(--glass-sheen) 50%,
+      transparent 62%
+    ),
+    linear-gradient(180deg, var(--ink-primary) 25%, var(--ink-muted) 100%);
+  background-size:
+    250% 100%,
+    100% 100%;
+  background-repeat: no-repeat;
+  background-position:
+    120% 0,
+    0 0;
+  background-clip: text;
+  animation: glass-sheen 6s ease-in-out infinite;
+}
+
+@keyframes glass-sheen {
+  0% {
+    background-position:
+      120% 0,
+      0 0;
+  }
+  /* The light crosses, then waits off the text until the next pass */
+  55%,
+  100% {
+    background-position:
+      -20% 0,
+      0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-text {
+    animation: none;
+  }
+}
+
+/* High contrast mode removes backgrounds, so the text needs a real color */
+@media (forced-colors: active) {
+  .glass-text {
+    color: CanvasText;
+  }
+}
+
+/* Theme switch circle (ToggleTheme). The attribute and the --theme-circle-*
+   values are set on <html> by the component, only during the switch. */
+/* HeroUI's base CSS turns view transitions off on the page root
+   (view-transition-name: none). Turn them back on for this switch only. */
+html[data-theme-switching] {
+  view-transition-name: root;
+}
+
+html[data-theme-switching]::view-transition-old(root),
+html[data-theme-switching]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Going to dark: the new dark page grows from the button */
+html[data-theme-switching="grow"]::view-transition-new(root) {
+  animation: theme-circle-grow var(--theme-circle-duration, 500ms) ease-in-out;
+}
+
+/* Going back to light: the old dark page sits on top and shrinks into the button */
+html[data-theme-switching="shrink"]::view-transition-old(root) {
+  z-index: 1;
+  animation: theme-circle-shrink var(--theme-circle-duration, 500ms) ease-in-out
+    forwards;
+}
+
+@keyframes theme-circle-grow {
+  from {
+    clip-path: circle(0 at var(--theme-circle-x) var(--theme-circle-y));
+  }
+  to {
+    clip-path: circle(
+      var(--theme-circle-r) at var(--theme-circle-x) var(--theme-circle-y)
+    );
+  }
+}
+
+@keyframes theme-circle-shrink {
+  from {
+    clip-path: circle(
+      var(--theme-circle-r) at var(--theme-circle-x) var(--theme-circle-y)
+    );
+  }
+  to {
+    clip-path: circle(0 at var(--theme-circle-x) var(--theme-circle-y));
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Document preview (components/ui/file-preview.tsx)
+   
+   Tailwind's preflight removes the browser's own heading, list and paragraph
+   styles, so Markdown drawn by react-markdown would arrive as one flat block
+   of text. These rules give it back, using our tokens rather than fixed
+   colours so both themes follow.
+   --------------------------------------------------------------------------- */
+
+.markdown-body {
+  padding: 1.5rem;
+  line-height: 1.65;
+}
+
+.markdown-body > :first-child {
+  margin-top: 0;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  color: var(--ink-primary);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1.6em 0 0.6em;
+}
+
+.markdown-body h1 {
+  font-size: 1.5rem;
+}
+.markdown-body h2 {
+  font-size: 1.25rem;
+}
+.markdown-body h3 {
+  font-size: 1.0625rem;
+}
+.markdown-body h4 {
+  font-size: 0.9375rem;
+}
+
+.markdown-body p,
+.markdown-body ul,
+.markdown-body ol,
+.markdown-body blockquote,
+.markdown-body pre,
+.markdown-body table {
+  margin: 0.85em 0;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 1.5rem;
+}
+
+.markdown-body ul {
+  list-style: disc;
+}
+.markdown-body ol {
+  list-style: decimal;
+}
+
+.markdown-body li {
+  margin: 0.25em 0;
+}
+
+.markdown-body a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.markdown-body strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.markdown-body code {
+  background: var(--bg-subtle);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  padding: 0.15em 0.4em;
+}
+
+.markdown-body pre {
+  background: var(--bg-subtle);
+  border-radius: var(--radius-small);
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+/* A block of code carries its own padding; the inline chip must not apply. */
+.markdown-body pre code {
+  background: none;
+  padding: 0;
+}
+
+.markdown-body blockquote {
+  border-left: 3px solid var(--border-default);
+  color: var(--ink-secondary);
+  padding-left: 1rem;
+}
+
+.markdown-body hr {
+  border: 0;
+  border-top: 1px solid var(--border-default);
+  margin: 1.75em 0;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--border-default);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.markdown-body img {
+  height: auto;
+  max-width: 100%;
+}
+
+/* An AI answer in a chat: the chat bubble gives the space, so no padding,
+   and no empty line above the first or below the last paragraph. */
+.markdown-answer {
+  padding: 0;
+  line-height: inherit;
+  overflow-wrap: anywhere;
+}
+
+.markdown-answer > :first-child {
+  margin-top: 0;
+}
+
+.markdown-answer > :last-child {
+  margin-bottom: 0;
+}
+
+/* A wide table scrolls on its own instead of stretching the chat. */
+.markdown-answer table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* docx-preview writes the Word file's own styles into this element. It sets
+   a page width in points, which would spill out of a side panel, so the
+   section boxes are allowed to shrink. */
+.docx-host {
+  padding: 1.5rem;
+}
+
+.docx-host .docx {
+  background: none;
+  width: 100% !important;
+}
+
+.docx-host section.docx {
+  margin: 0 auto;
+  min-height: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+.docx-host img {
+  height: auto;
+  max-width: 100%;
+}
+
+/* ---------------------------------------------------------------------------
+   CHAT STATUS
+   The line before an answer's first words ("Reading 4 sources…"): a light
+   passes over the text. Shared by the Playground, public link and widget.
+   ------------------------------------------------------------------------ */
+.status-shimmer {
+  color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    var(--ink-muted) 0%,
+    var(--ink-muted) 40%,
+    var(--ink-primary) 50%,
+    var(--ink-muted) 60%,
+    var(--ink-muted) 100%
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: status-shimmer 1.8s linear infinite;
+}
+
+@keyframes status-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-shimmer {
+    animation: none;
+    background: none;
+    color: var(--ink-muted);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   GENTLE MOTION
+   Small, quick movements so the app feels alive without drawing the eye:
+   a page settles in, a new chat message rises, the Sources panel slides in.
+   `backwards` keeps no transform after the animation, so fixed or sticky
+   children (headers, viewers, toasts) behave as before. Off for anyone who
+   asked their system for less motion.
+   ------------------------------------------------------------------------ */
+@keyframes motion-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes motion-slide-left {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+}
+
+.motion-page-in {
+  animation: motion-rise 260ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.motion-message-in {
+  animation: motion-rise 220ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.motion-panel-in {
+  animation: motion-slide-left 240ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+/* KPI cards and other card rows: each card rises a moment after the one before. */
+.motion-stagger > * {
+  animation: motion-rise 360ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+.motion-stagger > :nth-child(2) {
+  animation-delay: 60ms;
+}
+.motion-stagger > :nth-child(3) {
+  animation-delay: 120ms;
+}
+.motion-stagger > :nth-child(4) {
+  animation-delay: 180ms;
+}
+.motion-stagger > :nth-child(n + 5) {
+  animation-delay: 240ms;
+}
+
+@keyframes motion-pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+}
+
+/* A small menu or popover opening. */
+.motion-pop-in {
+  animation: motion-pop 160ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-page-in,
+  .motion-message-in,
+  .motion-panel-in,
+  .motion-stagger > *,
+  .motion-pop-in {
+    animation: none;
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "title": "Channel",
+  "description": "ភ្ជាប់ជំនួយការរបស់អ្នកទៅកាន់កន្លែងដែលអតិថិជនរបស់អ្នកប្រើ។",
+  "loading": "កំពុងផ្ទុក Channel",
+  "overviewText": "ទិដ្ឋភាពរួមនៃ Channel ទាំងអស់របស់ Chatbot នេះ។ ជ្រើសរើស Channel មួយ ដើម្បីគ្រប់គ្រងការកំណត់របស់វា។",
+  "manageText": "ដាក់ Chatbot នេះឱ្យប្រើតាម Public Link គេហទំព័ររបស់អ្នក ឬ Telegram។ Channel នីមួយៗបង្ហាញស្ថានភាព និងសារក្នុងសប្ដាហ៍នេះ។",
+  "loadError": {
+    "list": "យើងមិនអាចផ្ទុក Chatbot របស់អ្នកបានទេ",
+    "detail": "យើងមិនអាចផ្ទុក Chatbot នេះបានទេ"
+  },
+  "picker": {
+    "label": "Chatbot ដែលបានជ្រើសរើស",
+    "placeholder": "ជ្រើសរើស Chatbot"
+  },
+  "empty": {
+    "title": "ជ្រើសរើស Chatbot ដើម្បីគ្រប់គ្រង Channel របស់វា",
+    "text": "ជ្រើសរើស Chatbot ខាងលើ ដើម្បីមើល Channel របស់វា — Public Share Link Web Widget និង Telegram — ជាមួយស្ថានភាព និងសារក្នុងសប្ដាហ៍នេះ។"
+  },
+  "names": {
+    "LINK": "Public Share Link",
+    "WIDGET": "Web Widget",
+    "TELEGRAM": "Telegram"
+  },
+  "summary": {
+    "LINK": "ភ្ញៀវឆាតនៅលើទំព័រមួយ តាមរយៈ Link ដែលអាចចែករំលែកបាន",
+    "WIDGET": "ប៊ូតុងឆាតដែលបង្កប់នៅលើ {{site}}",
+    "yourWebsite": "គេហទំព័ររបស់អ្នក",
+    "TELEGRAM": "ភ្ជាប់ប៊ត Telegram ដោយប្រើ Token របស់ប៊ត"
+  },
+  "state": {
+    "LIVE": "កំពុងដំណើរការ",
+    "ENABLED": "បានបើក",
+    "CONNECTED": "បានភ្ជាប់",
+    "OFF": "បិទ",
+    "EXPIRED": "ផុតកំណត់",
+    "BOT_OFFLINE": "មិនទាន់ដំណើរការ",
+    "ERROR": "មានបញ្ហា"
+  },
+  "attention": {
+    "EXPIRED": "Link ផុតកំណត់",
+    "BOT_OFFLINE": "Chatbot មិនសកម្ម",
+    "ERROR": "Token មានបញ្ហា"
+  },
+  "offline": {
+    "lead": "ភ្ញៀវមិនទាន់អាចប្រើ Link នេះបានទេ",
+    "expired": "Link នេះបានផុតកំណត់ហើយ។ កំណត់កាលបរិច្ឆេទក្រោយជាងនេះ ឬលុបវាចេញដើម្បីឱ្យ Link មិនផុតកំណត់ រួចរក្សាទុក។",
+    "PAUSED": "Chatbot ត្រូវបានផ្អាក៖ ភ្ញៀវមិនអាចឆាតបានទេ រហូតដល់អ្នកបន្តវាឡើងវិញ។",
+    "DRAFT": "Chatbot នៅជា Draft៖ សូមបន្ថែមឯកសារ រួច Publish វា ទើបភ្ញៀវអាចឆាតបាន។",
+    "PENDING": "Chatbot មិនទាន់បាន Publish៖ សូម Publish វា ទើបភ្ញៀវអាចឆាតបាន។",
+    "DISABLED": "Admin បានបិទ Chatbot នេះ ដូច្នេះភ្ញៀវមិនអាចឆាតបានទេ។",
+    "other": "ភ្ញៀវមិនអាចឆាតបានទេ រហូតដល់ Chatbot សកម្ម។"
+  },
+  "lastSeen": {
+    "never": "មិនធ្លាប់",
+    "justNow": "អម្បាញ់មិញ",
+    "minutes": "{{count, number}} នាទីមុន",
+    "hours_other": "{{count, number}} ម៉ោងមុន"
+  },
+  "overview": {
+    "liveChannels": "Channel កំពុងដំណើរការ",
+    "ofChannels_other": "ក្នុងចំណោម {{count, number}} Channel",
+    "messagesThisWeek": "សារក្នុងសប្ដាហ៍នេះ",
+    "vsLastWeek": "{{delta}}% ធៀបនឹងសប្ដាហ៍មុន",
+    "needsAttention": "ត្រូវការការយកចិត្តទុកដាក់",
+    "allFine": "Channel ទាំងអស់ដំណើរការល្អ",
+    "attentionItem": "{{name}} · {{reason}}",
+    "caption": "Channel របស់ Chatbot នេះ",
+    "columns": {
+      "channel": "Channel",
+      "status": "ស្ថានភាព",
+      "messages": "សារក្នុងសប្ដាហ៍នេះ",
+      "lastActivity": "សកម្មភាពចុងក្រោយ"
+    },
+    "thisWeek": "សប្ដាហ៍នេះ",
+    "linkExpired": "Link បានផុតកំណត់",
+    "linkOff": "Link ត្រូវបានបិទ",
+    "noLink": "មិនទាន់មាន Link",
+    "widgetOff": "Widget ត្រូវបានបិទ",
+    "notConnected": "មិនទាន់ភ្ជាប់",
+    "stoppedReceiving": "ឈប់ទទួលសារតាំងពី {{date}}"
+  },
+  "card": {
+    "toggleSettings": "បង្ហាញ ឬលាក់ការកំណត់ {{name}}",
+    "inboundMessages_other": "សារចូល {{count, number}} ក្នុងសប្ដាហ៍នេះ",
+    "created": "បានបង្កើត {{date}}",
+    "connected": "បានភ្ជាប់ {{date}}",
+    "enable": "បើក",
+    "disable": "បិទ"
+  },
+  "color": {
+    "trigger": "{{label}}៖ {{value}}",
+    "shade": "កម្រិតពណ៌នៃ{{label}}",
+    "hue": "ពណ៌លាំនៃ{{label}}",
+    "hexValue": "តម្លៃ Hex នៃ{{label}}",
+    "hex": "Hex"
+  },
+  "link": {
+    "settings": "ការកំណត់ Link",
+    "pageTitle": "ចំណងជើងទំព័រ",
+    "pageTitlePlaceholder": "ឧ. {{name}}",
+    "expiry": "កាលបរិច្ឆេទផុតកំណត់ (ស្រេចចិត្ត)",
+    "themeColor": "ពណ៌ចម្បង",
+    "brandingNote": "ភ្ញៀវឃើញព័ត៌មានទាំងនេះនៅលើទំព័រ Link។ រក្សាទុក ដើម្បីអនុវត្ត។",
+    "save": "រក្សាទុកការកំណត់ Link",
+    "saveAndGenerate": "រក្សាទុក និងបង្កើត Link",
+    "guestLink": "Link សម្រាប់ភ្ញៀវ",
+    "noLink": "មិនទាន់មាន Public Link ទេ។ រក្សាទុកការកំណត់របស់អ្នក ដើម្បីបង្កើត Link សម្រាប់ភ្ញៀវ។",
+    "preparing": "កំពុងរៀបចំ Link សម្រាប់ភ្ញៀវ…",
+    "disabledNote": "Link នេះត្រូវបានបិទ។ ភ្ញៀវដែលបើកវានឹងឃើញ “This link is not available”។",
+    "guestUrl": "URL សម្រាប់ភ្ញៀវ",
+    "copy": "ចម្លង Link",
+    "openPreview": "បើកមើលជាភ្ញៀវ ↗",
+    "regenerate": "បង្កើតឡើងវិញ",
+    "regenerateTitle": "បង្កើត Link សម្រាប់ភ្ញៀវឡើងវិញ?",
+    "regenerateText": "Link ចាស់ និងកូដ QR ដែលបានបោះពុម្ពទាំងអស់នឹងឈប់ដំណើរការភ្លាមៗ។ ភ្ញៀវត្រូវការ Link ថ្មី។",
+    "regenerateNote": "ការបង្កើតឡើងវិញនឹងបង្កើត Link ថ្មី។ Link ចាស់នឹងឈប់ដំណើរការ។",
+    "expiresOn": "Link នេះនឹងផុតកំណត់នៅ {{date}}។",
+    "expiredOn": "Link នេះបានផុតកំណត់នៅ {{date}}។ ជ្រើសរើសកាលបរិច្ឆេទផុតកំណត់ថ្មី (ឬលុបវាចេញ) រួចរក្សាទុក ដើម្បីបើកវាឡើងវិញ។",
+    "showQr": "បង្ហាញកូដ QR",
+    "qrTitle": "កូដ QR សម្រាប់ Public Link របស់អ្នក",
+    "qrText": "ភ្ញៀវអាចស្កេនកូដនេះដោយទូរសព្ទ ដើម្បីបើកទំព័រឆាត។",
+    "downloadPng": "ទាញយក PNG",
+    "feedback": {
+      "generated": "បានបង្កើត Link សម្រាប់ភ្ញៀវ និងបានបើកវា។",
+      "saved": "បានរក្សាទុកការកំណត់ Link។",
+      "copied": "បានចម្លង Link។",
+      "enabled": "បានបើក Link។ ភ្ញៀវអាចបើកវាបានឥឡូវនេះ។",
+      "enabledOffline": "បានបើក Link។ {{note}}",
+      "disabled": "បានបិទ Link។ ឥឡូវភ្ញៀវនឹងឃើញ “This link is not available”។",
+      "regenerated": "បានបង្កើត Link ថ្មី។ Link ចាស់លែងដំណើរការហើយ។",
+      "expired": "Link នេះបានផុតកំណត់ហើយ។ សូមជ្រើសរើសកាលបរិច្ឆេទផុតកំណត់ថ្មី (ឬលុបវាចេញ) រួចរក្សាទុកជាមុនសិន។"
+    }
+  },
+  "widget": {
+    "settings": "ការកំណត់ Widget",
+    "title": "ចំណងជើង Widget",
+    "primaryColor": "ពណ៌ចម្បង",
+    "brandingNote": "ភ្ញៀវឃើញព័ត៌មានទាំងនេះនៅក្នុងប៊ូតុងឆាត។ រក្សាទុក ដើម្បីអនុវត្ត។",
+    "allowedDomains": "Domain ដែលអនុញ្ញាត",
+    "addDomain": "បន្ថែម Domain",
+    "domainsHint": "លេខច្រក (port) មិនសំខាន់ទេ ដូច្នេះ Domain មួយគ្របដណ្ដប់គ្រប់ច្រក។ ដើម្បីសាកល្បងលើកុំព្យូទ័ររបស់អ្នក សូមបន្ថែម lvh.me រួចបើកគេហទំព័ររបស់អ្នកតាម lvh.me:3000។",
+    "noDomains": "មិនទាន់មាន Domain ដែលអនុញ្ញាតទេ។",
+    "removeDomain": "ដក {{domain}} ចេញ",
+    "save": "រក្សាទុក និងបង្កើតកូដ Widget",
+    "embedCode": "Embed code",
+    "noEmbedCode": "បន្ថែម Domain ដែលអនុញ្ញាតយ៉ាងហោចណាស់មួយ រួចរក្សាទុក ដើម្បីបង្កើតកូដ JavaScript។",
+    "embedPreparing": "កំពុងរៀបចំ Embed code…",
+    "copyCode": "ចម្លងកូដ",
+    "enableBeforePaste": "សូមចុច បើក មុននឹងដាក់កូដនេះ។ ពេល Widget នៅបិទ រាល់ការឆាតនៅលើគេហទំព័ររបស់អ្នកនឹងត្រូវបដិសេធ។",
+    "disabledNote": "Widget នេះត្រូវបានបិទ។ វានឹងមិនបង្ហាញនៅលើគេហទំព័ររបស់អ្នកទេ រហូតដល់អ្នកបើកវាឡើងវិញ។",
+    "liveNote": "ដាក់កូដនេះនៅពីមុខ </body> នៅលើគេហទំព័ររបស់អ្នក។ Widget បង្ហាញតែនៅលើ Domain ដែលអនុញ្ញាតប៉ុណ្ណោះ។",
+    "preview": {
+      "title": "មើលផ្ទាល់",
+      "text": "ផ្លាស់ប្ដូរភ្លាមៗ ពេលអ្នកកែការកំណត់",
+      "note": "ពណ៌ចម្បង {{color}} · ទីតាំង៖ {{position}}",
+      "bottomRight": "ខាងក្រោមស្ដាំ",
+      "textLive": "ចុចលើពពុះ ដើម្បីជជែកជាមួយ Widget របស់អ្នក ដូចភ្ញៀវធ្វើ។",
+      "frameTitle": "មើល Widget សាកល្បង",
+      "open": "បើកការមើល Widget សាកល្បង",
+      "close": "បិទការមើល Widget សាកល្បង",
+      "needsCode": "រក្សាទុក និងបង្កើតកូដ Widget ដើម្បីជជែកនៅទីនេះ។",
+      "needsEnable": "បើក Widget ដើម្បីជជែកនៅទីនេះ។",
+      "needsDomain": "បន្ថែមដូមែនដែលអនុញ្ញាត រួចរក្សាទុក បន្ទាប់មកអ្នកអាចជជែកនៅទីនេះ។",
+      "textTry": "សាកល្បងជជែកជាមួយ Widget នៅទីនេះ មុនពេលដាក់លើគេហទំព័រ។ សារសាកល្បងត្រូវរាប់ជា Playground។",
+      "notReady": "បោះពុម្ពផ្សាយ Chatbot នេះ ដើម្បីសាកល្បងនៅទីនេះ។",
+      "loadFailed": "មិនអាចផ្ទុកការមើលជាមុនបានទេ។ សូមផ្ទុកទំព័រឡើងវិញ។",
+      "loading": "កំពុងផ្ទុក…"
+    },
+    "install": {
+      "title": "របៀបដំឡើង",
+      "summaryOpen": "{{count, number}} ជំហាន · ប្រហែល 2 នាទី",
+      "summaryClosed": "{{count, number}} ជំហាន · ដាក់កូដនៅពីមុខ </body> នៅលើគេហទំព័ររបស់អ្នក",
+      "hide": "លាក់ជំហាន",
+      "show": "បង្ហាញជំហាន",
+      "steps": {
+        "copy": {
+          "title": "ចម្លង Embed code",
+          "text": "ចុច ចម្លងកូដ ខាងលើ។ កូដនេះមាន ID Chatbot របស់អ្នករួចហើយ — សូមកុំកែវា។"
+        },
+        "paste": {
+          "title": "ដាក់វានៅពីមុខស្លាកបិទ body",
+          "text": "បន្ថែមកូដនេះទៅគ្រប់ទំព័រដែលចង់ឱ្យប៊ូតុងឆាតបង្ហាញ នៅពីមុខ </body>។"
+        },
+        "domain": {
+          "title": "ពិនិត្យថា Domain របស់អ្នកត្រូវបានអនុញ្ញាត",
+          "text": "Widget ដំណើរការតែលើ Domain ដែលមានក្នុង Domain ដែលអនុញ្ញាត ប៉ុណ្ណោះ (ឧ. shop.example.com)។ បន្ថែម Domain សាកល្បងផងដែរ បើអ្នកសាកល្បងនៅទីនោះ។"
+        },
+        "publish": {
+          "title": "Publish និងសាកល្បង",
+          "text": "រក្សាទុកគេហទំព័ររបស់អ្នក រួចផ្ទុកឡើងវិញ។ ប៊ូតុងឆាតនឹងបង្ហាញនៅទីតាំងដែលអ្នកបានជ្រើសរើស។"
+        }
+      }
+    },
+    "feedback": {
+      "generated": "បានបង្កើតកូដ Widget។",
+      "saved": "បានរក្សាទុកការកំណត់ Widget។",
+      "codeCopied": "បានចម្លង Embed code។",
+      "enabled": "បានបើក Widget។ អាចចំណាយពេលប៉ុន្មាននាទី មុនពេលគេហទំព័ររបស់អ្នកចាប់ផ្ដើមឆ្លើយ។",
+      "enabledOffline": "បានបើក Widget។ {{note}}",
+      "disabled": "បានបិទ Widget។ គេហទំព័ររបស់អ្នកអាចបន្តឆ្លើយប៉ុន្មាននាទីទៀត មុននឹងឈប់។",
+      "domainAdded": "{{domain}} នឹងត្រូវបន្ថែម ពេលអ្នករក្សាទុក។",
+      "domainRemoved": "{{domain}} នឹងត្រូវដកចេញ ពេលអ្នករក្សាទុក។"
+    }
+  },
+  "telegram": {
+    "settings": "ការកំណត់ Telegram",
+    "statusConnected": "ស្ថានភាព៖ បានភ្ជាប់ — webhook បានភ្ជាប់ដោយស្វ័យប្រវត្តិ។",
+    "statusDisconnected": "ស្ថានភាព៖ មិនទាន់ភ្ជាប់",
+    "statusError": "ស្ថានភាព៖ មានបញ្ហា — {{error}} សូមពិនិត្យ Token រួចបញ្ចូលម្ដងទៀត។",
+    "token": "Telegram Bot Token",
+    "tokenPlaceholder": "ដាក់ Token ប៊តរបស់អ្នកនៅទីនេះ",
+    "connect": "ភ្ជាប់",
+    "disconnect": "ផ្ដាច់",
+    "disconnectTitle": "ផ្ដាច់ Telegram?",
+    "disconnectText": "ប៊តរបស់អ្នកនឹងឈប់ឆ្លើយសារនៅលើ Telegram ភ្លាមៗ។ Token ប៊តនឹងត្រូវលុបចេញ។ ដើម្បីភ្ជាប់ម្ដងទៀត សូមដាក់ Token ម្ដងទៀត។",
+    "howToConnect": "របៀបភ្ជាប់",
+    "steps": {
+      "create": "បង្កើតប៊តដោយប្រើ @BotFather។",
+      "copy": "ចម្លង Token ប៊ត។",
+      "paste": "ដាក់ Token នៅទីនេះ រួចចុច ភ្ជាប់។",
+      "webhook": "webhook នឹងភ្ជាប់ដោយស្វ័យប្រវត្តិ។"
+    },
+    "showQr": "បង្ហាញកូដ QR"
+  },
+  "feedback": {
+    "copyFailed": "មិនអាចចម្លងបានទេ។ សូមជ្រើសរើសអត្ថបទ រួចចម្លងដោយខ្លួនឯង។"
+  },
+  "errors": {
+    "domainInvalid": "បញ្ចូល Domain ដូចជា example.com, www.example.com ឬ *.example.com។",
+    "domainLocalhost": "មិនអាចបន្ថែម localhost បានទេ។ ដើម្បីសាកល្បងលើកុំព្យូទ័ររបស់អ្នក សូមបន្ថែម lvh.me រួចបើកគេហទំព័ររបស់អ្នកតាម lvh.me:3000 ជំនួសវិញ។",
+    "domainRequired": "បញ្ចូល Domain ដែលត្រូវបន្ថែម។",
+    "domainSpaces": "Domain មិនអាចមានដកឃ្លាបានទេ។",
+    "domainWww": "សរសេរ www. ដោយប្រើអក្សរ w បី ឬមិនបាច់ដាក់វា។",
+    "domainDuplicate": "Domain នេះមានក្នុងបញ្ជីរួចហើយ។",
+    "domainsRequired": "បន្ថែម Domain យ៉ាងហោចណាស់មួយ។ Widget ដំណើរការតែលើ Domain ដែលអ្នកដាក់នៅទីនេះប៉ុណ្ណោះ។",
+    "expiryInPast": "ជ្រើសរើសកាលបរិច្ឆេទផុតកំណត់នៅពេលអនាគត ឬទុកវាឱ្យទទេ ដើម្បីឱ្យ Link មិនផុតកំណត់។",
+    "titleRequired": "បញ្ចូលចំណងជើងទំព័រ។ ភ្ញៀវឃើញវានៅផ្នែកខាងលើនៃទំព័រឆាត។",
+    "titleCharacters": "ប្រើតែអក្សរ លេខ និងដកឃ្លាប៉ុណ្ណោះ។",
+    "titleTooLong": "ចំណងជើងទំព័រត្រូវមានត្រឹម {{max, number}} តួអក្សរ ឬតិចជាងនេះ។",
+    "tokenFormat": "នេះមិនដូចជា Token ប៊តទេ។",
+    "colorInvalid": "ជ្រើសរើសពណ៌ដូចជា #1a73e8។",
+    "brandingNoLink": "សូមបង្កើត Link ជាមុនសិន ទើបអាចរក្សាទុកចំណងជើងទំព័រ និងពណ៌របស់វាបាន។",
+    "brandingSaveFailed": "យើងមិនអាចរក្សាទុកចំណងជើងទំព័រ និងពណ៌បានទេ។ សូមព្យាយាមម្ដងទៀត។"
+  },
+  "actionErrors": {
+    "INVALID_STATUS_TRANSITION": "មិនអាចធ្វើបានទេ ក្នុងស្ថានភាពបច្ចុប្បន្នរបស់ Chatbot។ សូមផ្ទុកទំព័រឡើងវិញ រួចព្យាយាមម្ដងទៀត។",
+    "CHATBOT_NOT_FOUND": "Chatbot នេះលែងមានហើយ។",
+    "CHANNEL_NOT_FOUND": "Channel នេះមិនទាន់បានរៀបចំនៅឡើយទេ។",
+    "ALLOWED_DOMAIN_INVALID": "មាន Domain មួយមិនត្រឹមត្រូវ។ សូមប្រើ Domain ដូចជា help.example.com។",
+    "TELEGRAM_TOKEN_INVALID": "Telegram មិនទទួល Token នេះទេ។ សូមពិនិត្យវានៅក្នុង BotFather រួចដាក់ម្ដងទៀត។",
+    "TELEGRAM_ALREADY_CONNECTED": "Chatbot នេះមានប៊ត Telegram រួចហើយ។ សូមផ្ដាច់វាជាមុនសិន។",
+    "TELEGRAM_CONNECT_SUPERSEDED": "មានការភ្ជាប់មួយផ្សេងទៀតបានកើតឡើង ខណៈពេលកំពុងរក្សាទុក។ សូមផ្ទុកទំព័រឡើងវិញ។",
+    "ACCOUNT_SERVICE_UNAVAILABLE": "យើងមិនអាចពិនិត្យ Plan របស់អ្នកបានទេនៅពេលនេះ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "VALIDATION_FAILED": "សូមពិនិត្យការកំណត់ រួចរក្សាទុកម្ដងទៀត។",
+    "NETWORK_ERROR": "មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INTERNAL_ERROR": "ម៉ាស៊ីនមេមិនអាចបញ្ចប់សំណើនេះបានទេ។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "INVALID_RESPONSE": "ម៉ាស៊ីនមេបានផ្ញើចម្លើយដែលយើងមិនអាចអានបាន។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។",
+    "UNAUTHENTICATED": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "UNAUTHORIZED": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "HTTP_401": "Session របស់អ្នកបានបញ្ចប់។ សូមចូលគណនីម្ដងទៀត។",
+    "USER_NOT_REGISTERED": "គណនីរបស់អ្នកមិនទាន់បានរៀបចំនៅឡើយទេ។ សូមចាកចេញ រួចចូលគណនីម្ដងទៀត។",
+    "fallback": "មានបញ្ហានៅខាងយើង។ សូមព្យាយាមម្ដងទៀតបន្តិចទៀត។"
+  }
+}
