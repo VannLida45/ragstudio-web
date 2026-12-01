@@ -24,6 +24,15 @@ export class ApiError extends Error {
 }
 
 /**
+ * By default every call is answered by the mock backend in lib/mock-api/
+ * and the Gateway is never called. API_MOCK=off uses the real backend.
+ */
+const useMockApi = () => process.env.API_MOCK !== "off";
+
+/** Loaded only when API_MOCK=on, so the mock code never runs otherwise. */
+const mockApi = () => import("@/lib/mock-api");
+
+/**
  * The signed-in user's access token. Undefined when there is none.
  * Exported for services that call Keycloak with the user's own token.
  */
@@ -48,6 +57,10 @@ async function request<T>(
   body?: unknown,
   { params, headers: extraHeaders, ...init }: ApiOptions = {},
 ): Promise<T> {
+  if (useMockApi()) {
+    return (await mockApi()).mockRequest(method, path, body, params) as Promise<T>;
+  }
+
   const requestHeaders = new Headers(extraHeaders);
 
   // /public/... paths need no sign in
@@ -131,6 +144,10 @@ export async function streamPost(
   body: unknown,
   options: ApiOptions = {},
 ): Promise<Response> {
+  if (useMockApi()) {
+    return (await mockApi()).mockStream(path, body, options.signal ?? undefined);
+  }
+
   const { params, headers: extraHeaders, ...init } = options;
   const requestHeaders = new Headers(extraHeaders);
   requestHeaders.set("Content-Type", "application/json");
@@ -177,6 +194,8 @@ export async function getFile(
   path: string,
   options: ApiOptions = {},
 ): Promise<Response> {
+  if (useMockApi()) return (await mockApi()).mockFileOrRedirect();
+
   const { params, headers: extraHeaders, ...init } = options;
   const requestHeaders = new Headers(extraHeaders);
 
@@ -223,6 +242,8 @@ export async function getRedirect(
   path: string,
   options: ApiOptions = {},
 ): Promise<string> {
+  if (useMockApi()) return (await mockApi()).mockFileOrRedirect();
+
   const { params, headers: extraHeaders, ...init } = options;
   const requestHeaders = new Headers(extraHeaders);
 

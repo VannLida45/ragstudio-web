@@ -16,7 +16,7 @@ function redirectTo(path: string) {
 // "Sign out" button. POST only, so another site cannot sign the user out
 // with a simple link. The Keycloak session is ended in src/auth.ts (events.signOut).
 export async function POST(request: NextRequest) {
-  // AUTH_UI=nextjs: end the demo session, back to the demo sign-in page
+  // demo mode (default, AUTH_UI not "keycloak"): end the demo session, back to the demo sign-in page
   if (isAuthDemo) {
     const isAdmin = readDemoSession(request.cookies)?.role === "admin";
     const response = redirectTo(

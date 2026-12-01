@@ -51,7 +51,7 @@ export function DeleteAccountView({
   profile: AccountProfile;
   /** Null when it failed to load: the card shows "—". */
   workspace: WorkspaceSummary | null;
-  /** AUTH_UI=nextjs: also remember the deletion for the demo sign-in screens. */
+  /** demo mode (default, AUTH_UI not "keycloak"): also remember the deletion for the demo sign-in screens. */
   isDemo: boolean;
 }) {
   const t = useTranslations("account");

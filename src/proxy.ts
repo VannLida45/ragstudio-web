@@ -71,7 +71,7 @@ function roleRedirect(request: NextRequest, isAdmin: boolean) {
 }
 
 /**
- * Demo auth screens (AUTH_UI=nextjs): same rules, but the session is the
+ * Demo auth screens (demo mode (default, AUTH_UI not "keycloak")): same rules, but the session is the
  * demo cookie and signed-out visitors go to the demo sign-in pages.
  * Always on in demo mode, so the demo works like the real sign in.
  */

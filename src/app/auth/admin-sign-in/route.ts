@@ -19,7 +19,7 @@ export async function GET(request: NextRequest) {
   const next =
     request.nextUrl.searchParams.get(RETURN_TO_PARAM) ?? ADMIN_HOME_URL;
 
-  // AUTH_UI=nextjs: the demo Admin sign-in page in this app instead of Keycloak
+  // demo mode (default, AUTH_UI not "keycloak"): the demo Admin sign-in page in this app instead of Keycloak
   if (isAuthDemo) {
     redirect(
       `${DEMO_URLS.adminSignIn}?${RETURN_TO_PARAM}=${encodeURIComponent(next)}`,

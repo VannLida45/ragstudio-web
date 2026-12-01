@@ -12,7 +12,7 @@ import { isAuthDemo } from "@/features/auth-demo/config";
 // "Sign up" button: opens the Keycloak sign-up page directly
 // (prompt=create needs Keycloak 24 or newer).
 export async function GET() {
-  // AUTH_UI=nextjs: the demo Sign Up page in this app instead of Keycloak
+  // demo mode (default, AUTH_UI not "keycloak"): the demo Sign Up page in this app instead of Keycloak
   if (isAuthDemo) redirect(DEMO_URLS.signUp);
 
   await signIn(

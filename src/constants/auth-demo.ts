@@ -1,5 +1,5 @@
 // Demo auth screens (/demo/...): a Next.js copy of the Keycloak theme screens,
-// used only when AUTH_UI=nextjs (see src/features/auth-demo/config.ts).
+// used only when demo mode (default, AUTH_UI not "keycloak") (see src/features/auth-demo/config.ts).
 // MOCK: demo accounts and fixed values, no real sign in.
 
 export const DEMO_URLS = {

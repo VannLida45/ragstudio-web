@@ -349,7 +349,7 @@ function roleOf(roles: string[]): AccountRole {
 }
 
 async function getSessionUser() {
-  // AUTH_UI=nextjs: the demo account signed in on the demo screens
+  // demo mode (default, AUTH_UI not "keycloak"): the demo account signed in on the demo screens
   if (isAuthDemo) {
     const demo = readDemoSession(await cookies());
     if (!demo) return null;

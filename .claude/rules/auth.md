@@ -12,7 +12,7 @@ paths:
 
 # Sign in: how the code works today
 
-- **Two sign-in modes.** Normal mode uses Auth.js with Keycloak. When `AUTH_UI=nextjs`, sign in uses the demo screens under `/demo/...` and a demo cookie instead. Anyone can make a demo session, so demo mode is only for mock data. Do not add the demo screens to normal mode.
+- **Two sign-in modes.** By default sign in uses the demo screens under `/demo/...` and a demo cookie. `AUTH_UI=keycloak` uses Auth.js with Keycloak instead. Anyone can make a demo session, so demo mode is only for mock data. Do not add the demo screens to normal mode.
 - **Route guard.** `src/proxy.ts` protects every page by default. Public pages are listed in `PUBLIC_PATHS` in `src/constants/auth.ts`. Only add a path there if signed-out people must open it. `ROUTE_GUARD_ENABLED = false` opens every page, so never commit that.
 - **Roles.** Keycloak realm roles are uppercase (`USER`, `ADMIN`). Admins use `/admin`, and users are kept out of it.
 - **Two Keycloak clients.** The user client is always needed. The admin client (`AUTH_KEYCLOAK_ADMIN_ID`) is optional, and without it admins use the normal sign in.

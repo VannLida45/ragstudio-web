@@ -129,7 +129,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
  * while the route guard is off).
  */
 export async function getSignedInUser() {
-  // AUTH_UI=nextjs: the demo account signed in on the demo screens
+  // demo mode (default, AUTH_UI not "keycloak"): the demo account signed in on the demo screens
   if (isAuthDemo) {
     const demo = readDemoSession(await cookies());
     return demo ? { name: demo.name, email: demo.email } : undefined;

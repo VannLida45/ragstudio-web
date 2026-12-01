@@ -29,7 +29,7 @@ export async function GET(request: NextRequest) {
     redirect(`${AUTH_ERROR_URL}?error=${encodeURIComponent(error)}`);
   }
 
-  // AUTH_UI=nextjs: the demo Sign In page in this app instead of Keycloak
+  // demo mode (default, AUTH_UI not "keycloak"): the demo Sign In page in this app instead of Keycloak
   if (isAuthDemo) {
     redirect(
       next

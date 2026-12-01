@@ -232,7 +232,7 @@ Guest messages (exact text, keep from `constants/`):
 
 ## Decided conventions
 
-- **Mock data:** mocks live in `features/<domain>/mocks.ts`. Replace them one screen at a time, with no env flag. Demo mode (`AUTH_UI=nextjs`) stays as it is.
+- **Mock data:** the app runs without the backend by default. Every API call is answered by the mock backend in `src/lib/mock-api/` (`API_MOCK=off` uses the real backend), and sign in uses the demo screens (`AUTH_UI=keycloak` uses Keycloak). When you add an API call, add its path to `src/lib/mock-api/index.ts` too.
 - **Environment variables:** the base URL is `API_BASE_URL`, and it is server only. Use the dev URL until the team moves to prod. `.env.example` lists the variables.
 - **API errors:** error responses include an `errorCode`, such as `CHATBOT_NOT_FOUND`. The `lib/` client and error screens use it.
 - **Days and times:** the API sends times in UTC. Show them in the time zone of the viewer's computer (for our admins today, `Asia/Phnom_Penh`, UTC+7). Read it in the browser with `Intl.DateTimeFormat().resolvedOptions().timeZone`. Never add a fixed +7.
